@@ -1,36 +1,152 @@
 {
  "source": "the-odds-api.com",
  "regions": "eu",
- "fetchedAt": "2026-12-02T21:45:25.836095+09:00",
+ "fetchedAt": "2026-12-03T08:10:20.197557+09:00",
  "accounts": 2,
  "accountOffset": 1,
- "creditsRemaining": 990,
+ "creditsRemaining": 984,
  "creditsByAccount": {
-  "account-1": 496,
-  "account-2": 494
+  "account-1": 494,
+  "account-2": 490
  },
  "refreshIntervalMinutes": 630,
  "maxSportsPerRun": 7,
- "estimatedCreditsPerRun": 8,
+ "estimatedCreditsPerRun": 6,
  "activeLeagues": [
-  "라리가",
   "MLS",
   "NBA",
   "J1리그"
  ],
  "fetchedLeagues": [
-  "라리가",
   "MLS",
   "NBA",
   "J1리그"
  ],
  "leagueFetchedAt": {
-  "NBA": "2026-12-02T21:45:25.836095+09:00",
-  "라리가": "2026-12-02T21:45:25.836095+09:00",
-  "MLS": "2026-12-02T21:45:25.836095+09:00",
-  "J1리그": "2026-12-02T21:45:25.836095+09:00"
+  "NBA": "2026-12-03T08:10:20.197557+09:00",
+  "MLS": "2026-12-03T08:10:20.197557+09:00",
+  "J1리그": "2026-12-03T08:10:20.197557+09:00"
  },
  "leagues": {
+  "MLS": [
+   {
+    "id": "4e268555616b85f94cede3ec3c3f855c",
+    "sportKey": "soccer_usa_mls",
+    "commenceUtc": "2026-12-03T00:00:00Z",
+    "homeEn": "New England Revolution",
+    "awayEn": "Philadelphia Union",
+    "books": 23,
+    "consensus": {
+     "home": 2.8,
+     "draw": 3.4,
+     "away": 2.4
+    },
+    "pinnacle": {
+     "home": 2.83,
+     "away": 2.58,
+     "draw": 3.46
+    },
+    "totals": {
+     "point": 2.5,
+     "consensus": {
+      "over": 1.71,
+      "under": 2.08
+     },
+     "pinnacle": {},
+     "books": 14
+    }
+   },
+   {
+    "id": "3774e9d166bf244dff3b36a77d128780",
+    "sportKey": "soccer_usa_mls",
+    "commenceUtc": "2026-12-03T01:30:00Z",
+    "homeEn": "St. Louis City SC",
+    "awayEn": "Los Angeles FC",
+    "books": 23,
+    "consensus": {
+     "home": 2.8,
+     "draw": 3.3,
+     "away": 2.46
+    },
+    "pinnacle": {
+     "away": 2.53,
+     "home": 2.94,
+     "draw": 3.38
+    },
+    "totals": {
+     "point": 2.5,
+     "consensus": {
+      "over": 1.78,
+      "under": 2.0
+     },
+     "pinnacle": {
+      "over": 1.85,
+      "under": 2.04
+     },
+     "books": 17
+    }
+   },
+   {
+    "id": "a6702828a0bbc145fc7bbe318f0896a5",
+    "sportKey": "soccer_usa_mls",
+    "commenceUtc": "2026-12-03T03:00:00Z",
+    "homeEn": "San Jose Earthquakes",
+    "awayEn": "Houston Dynamo",
+    "books": 23,
+    "consensus": {
+     "home": 2.05,
+     "draw": 3.4,
+     "away": 3.6
+    },
+    "pinnacle": {
+     "away": 3.95,
+     "home": 2.05,
+     "draw": 3.44
+    },
+    "totals": {
+     "point": 2.5,
+     "consensus": {
+      "over": 1.93,
+      "under": 1.84
+     },
+     "pinnacle": {
+      "over": 2.02,
+      "under": 1.88
+     },
+     "books": 17
+    }
+   },
+   {
+    "id": "27758f2fbeb9ab2951a5af9572fa4047",
+    "sportKey": "soccer_usa_mls",
+    "commenceUtc": "2026-12-06T17:00:00Z",
+    "homeEn": "Charlotte FC",
+    "awayEn": "FC Cincinnati",
+    "books": 21,
+    "consensus": {
+     "home": 2.02,
+     "draw": 3.95,
+     "away": 3.08
+    },
+    "pinnacle": {
+     "home": 2.1,
+     "away": 3.1,
+     "draw": 4.01
+    },
+    "totals": {
+     "point": 3.5,
+     "consensus": {
+      "over": 1.86,
+      "under": 1.9
+     },
+     "pinnacle": {
+      "over": 1.93,
+      "under": 1.91
+     },
+     "books": 12
+    }
+   }
+  ],
   "NBA": [
    {
     "id": "553f927b33101f213f02080af0b0aa8f",
@@ -40,23 +156,20 @@
     "awayEn": "Denver Nuggets",
     "books": 25,
     "consensus": {
-     "home": 2.95,
-     "away": 1.41
+     "home": 3.35,
+     "away": 1.33
     },
     "pinnacle": {
-     "away": 1.41,
-     "home": 3.07
+     "away": 1.37,
+     "home": 3.42
     },
     "totals": {
-     "point": 226.5,
+     "point": 227.5,
      "consensus": {
-      "over": 1.91,
-      "under": 1.9
+      "over": 1.85,
+      "under": 1.92
      },
-     "pinnacle": {
-      "over": 1.97,
-      "under": 1.9
-     },
+     "pinnacle": {},
      "books": 9
     }
    },
@@ -68,24 +181,21 @@
     "awayEn": "Memphis Grizzlies",
     "books": 25,
     "consensus": {
-     "home": 1.37,
-     "away": 3.13
+     "home": 1.62,
+     "away": 2.35
     },
     "pinnacle": {
-     "home": 1.4,
-     "away": 3.13
+     "home": 1.68,
+     "away": 2.37
     },
     "totals": {
-     "point": 216.5,
+     "point": 214.5,
      "consensus": {
-      "over": 1.88,
-      "under": 1.91
+      "over": 1.86,
+      "under": 1.905
      },
-     "pinnacle": {
-      "over": 1.88,
-      "under": 1.99
-     },
-     "books": 16
+     "pinnacle": {},
+     "books": 8
     }
    },
    {
@@ -97,23 +207,23 @@
     "books": 25,
     "consensus": {
      "home": 1.16,
-     "away": 5.37
+     "away": 5.3
     },
     "pinnacle": {
-     "home": 1.17,
-     "away": 5.35
+     "home": 1.18,
+     "away": 5.54
     },
     "totals": {
-     "point": 206.5,
+     "point": 205.0,
      "consensus": {
-      "over": 1.9,
+      "over": 1.91,
       "under": 1.91
      },
      "pinnacle": {
-      "over": 1.88,
-      "under": 2.0
+      "over": 1.95,
+      "under": 1.93
      },
-     "books": 11
+     "books": 7
     }
    },
    {
@@ -124,21 +234,21 @@
     "awayEn": "Indiana Pacers",
     "books": 25,
     "consensus": {
-     "home": 1.42,
-     "away": 2.9
+     "home": 1.41,
+     "away": 2.93
     },
     "pinnacle": {
      "home": 1.44,
-     "away": 3.02
+     "away": 3.06
     },
     "totals": {
-     "point": 229.5,
+     "point": 227.5,
      "consensus": {
       "over": 1.91,
       "under": 1.91
      },
      "pinnacle": {},
-     "books": 8
+     "books": 12
     }
    },
    {
@@ -149,24 +259,21 @@
     "awayEn": "Brooklyn Nets",
     "books": 25,
     "consensus": {
-     "home": 1.15,
-     "away": 5.3
+     "home": 1.17,
+     "away": 5.2
     },
     "pinnacle": {
-     "away": 5.26,
-     "home": 1.18
+     "away": 5.19,
+     "home": 1.2
     },
     "totals": {
-     "point": 221.5,
+     "point": 223.5,
      "consensus": {
       "over": 1.91,
       "under": 1.91
      },
-     "pinnacle": {
-      "over": 1.89,
-      "under": 1.98
-     },
-     "books": 16
+     "pinnacle": {},
+     "books": 7
     }
    },
    {
@@ -177,21 +284,21 @@
     "awayEn": "Orlando Magic",
     "books": 25,
     "consensus": {
-     "home": 1.83,
-     "away": 2.0
+     "home": 1.87,
+     "away": 1.95
     },
     "pinnacle": {
-     "home": 1.82,
-     "away": 2.08
+     "home": 1.94,
+     "away": 1.97
     },
     "totals": {
      "point": 218.5,
      "consensus": {
-      "over": 1.905,
-      "under": 1.88
+      "over": 1.9,
+      "under": 1.9
      },
      "pinnacle": {},
-     "books": 10
+     "books": 9
     }
    },
    {
@@ -202,24 +309,21 @@
     "awayEn": "Los Angeles Lakers",
     "books": 25,
     "consensus": {
-     "home": 4.0,
-     "away": 1.25
+     "home": 3.62,
+     "away": 1.3
     },
     "pinnacle": {
-     "away": 1.27,
-     "home": 4.03
+     "away": 1.3,
+     "home": 3.94
     },
     "totals": {
-     "point": 229.5,
+     "point": 230.5,
      "consensus": {
       "over": 1.91,
-      "under": 1.88
+      "under": 1.91
      },
-     "pinnacle": {
-      "over": 1.99,
-      "under": 1.88
-     },
-     "books": 15
+     "pinnacle": {},
+     "books": 14
     }
    },
    {
@@ -230,24 +334,21 @@
     "awayEn": "New York Knicks",
     "books": 25,
     "consensus": {
-     "home": 3.5,
-     "away": 1.3
+     "home": 3.37,
+     "away": 1.33
     },
     "pinnacle": {
-     "home": 3.43,
-     "away": 1.35
+     "home": 3.57,
+     "away": 1.33
     },
     "totals": {
-     "point": 220.5,
+     "point": 222.5,
      "consensus": {
       "over": 1.91,
-      "under": 1.915
+      "under": 1.92
      },
-     "pinnacle": {
-      "over": 1.93,
-      "under": 1.94
-     },
-     "books": 10
+     "pinnacle": {},
+     "books": 9
     }
    },
    {
@@ -258,21 +359,21 @@
     "awayEn": "Toronto Raptors",
     "books": 25,
     "consensus": {
-     "home": 1.15,
-     "away": 5.7
+     "home": 1.11,
+     "away": 6.75
     },
     "pinnacle": {
-     "home": 1.16,
-     "away": 5.91
+     "home": 1.12,
+     "away": 6.96
     },
     "totals": {
-     "point": 216.5,
+     "point": 214.5,
      "consensus": {
-      "over": 1.9,
-      "under": 1.89
+      "over": 1.91,
+      "under": 1.9
      },
      "pinnacle": {},
-     "books": 7
+     "books": 13
     }
    },
    {
@@ -283,21 +384,24 @@
     "awayEn": "Sacramento Kings",
     "books": 25,
     "consensus": {
-     "home": 1.24,
-     "away": 4.1
+     "home": 1.28,
+     "away": 3.8
     },
     "pinnacle": {
-     "home": 1.25,
-     "away": 4.23
+     "home": 1.29,
+     "away": 3.84
     },
     "totals": {
-     "point": 223.5,
+     "point": 221.5,
      "consensus": {
-      "over": 1.905,
-      "under": 1.905
+      "over": 1.91,
+      "under": 1.91
      },
-     "pinnacle": {},
-     "books": 12
+     "pinnacle": {
+      "over": 1.9,
+      "under": 1.96
+     },
+     "books": 16
     }
    },
    {
@@ -308,24 +412,21 @@
     "awayEn": "Minnesota Timberwolves",
     "books": 25,
     "consensus": {
-     "home": 2.63,
-     "away": 1.5
+     "home": 2.55,
+     "away": 1.53
     },
     "pinnacle": {
-     "home": 2.74,
-     "away": 1.5
+     "home": 2.59,
+     "away": 1.55
     },
     "totals": {
      "point": 216.5,
      "consensus": {
-      "over": 1.91,
-      "under": 1.91
+      "over": 1.915,
+      "under": 1.86
      },
-     "pinnacle": {
-      "over": 1.93,
-      "under": 1.93
-     },
-     "books": 16
+     "pinnacle": {},
+     "books": 12
     }
    },
    {
@@ -336,18 +437,18 @@
     "awayEn": "Philadelphia 76ers",
     "books": 17,
     "consensus": {
-     "home": 1.95,
-     "away": 1.81
+     "home": 1.965,
+     "away": 1.8
     },
     "pinnacle": {},
     "totals": {
-     "point": 228.5,
+     "point": 227.5,
      "consensus": {
-      "over": 1.86,
-      "under": 1.9
+      "over": 1.91,
+      "under": 1.905
      },
      "pinnacle": {},
-     "books": 5
+     "books": 6
     }
    },
    {
@@ -358,7 +459,7 @@
     "awayEn": "San Antonio Spurs",
     "books": 17,
     "consensus": {
-     "home": 3.4,
+     "home": 3.5,
      "away": 1.29
     },
     "pinnacle": {},
@@ -366,10 +467,10 @@
      "point": 222.5,
      "consensus": {
       "over": 1.91,
-      "under": 1.91
+      "under": 1.9
      },
      "pinnacle": {},
-     "books": 5
+     "books": 7
     }
    },
    {
@@ -380,8 +481,8 @@
     "awayEn": "Boston Celtics",
     "books": 17,
     "consensus": {
-     "home": 2.085,
-     "away": 1.7
+     "home": 2.1,
+     "away": 1.68
     },
     "pinnacle": {},
     "totals": {
@@ -402,748 +503,18 @@
     "awayEn": "Memphis Grizzlies",
     "books": 17,
     "consensus": {
-     "home": 1.425,
-     "away": 2.735
+     "home": 1.43,
+     "away": 2.6
     },
     "pinnacle": {},
     "totals": {
-     "point": 225.5,
+     "point": 224.5,
      "consensus": {
-      "over": 1.88,
-      "under": 1.88
-     },
-     "pinnacle": {},
-     "books": 5
-    }
-   }
-  ],
-  "라리가": [
-   {
-    "id": "dc10f5ff4125d724e0fbfe7efe6d86aa",
-    "sportKey": "soccer_spain_la_liga",
-    "commenceUtc": "2026-12-02T18:00:00Z",
-    "homeEn": "Real Sociedad",
-    "awayEn": "Real Madrid",
-    "books": 21,
-    "consensus": {
-     "home": 6.35,
-     "draw": 5.555,
-     "away": 1.405
-    },
-    "pinnacle": {
-     "away": 1.43,
-     "home": 6.42,
-     "draw": 5.56
-    },
-    "totals": {
-     "point": 3.5,
-     "consensus": {
-      "over": 1.71,
-      "under": 2.1
-     },
-     "pinnacle": {},
-     "books": 9
-    }
-   },
-   {
-    "id": "b8a455b28ca30fd95640228161c7c5c5",
-    "sportKey": "soccer_spain_la_liga",
-    "commenceUtc": "2026-12-02T20:30:00Z",
-    "homeEn": "Barcelona",
-    "awayEn": "Atlético Madrid",
-    "books": 20,
-    "consensus": {
-     "home": 1.36,
-     "draw": 5.6,
-     "away": 6.8
-    },
-    "pinnacle": {
-     "away": 6.72,
-     "home": 1.41,
-     "draw": 5.81
-    },
-    "totals": {
-     "point": 3.5,
-     "consensus": {
-      "over": 1.82,
-      "under": 2.02
-     },
-     "pinnacle": {
-      "over": 1.94,
-      "under": 1.96
-     },
-     "books": 11
-    }
-   },
-   {
-    "id": "ae879dadcd548f1a496b6751b4d85bff",
-    "sportKey": "soccer_spain_la_liga",
-    "commenceUtc": "2026-12-04T20:00:00Z",
-    "homeEn": "Alavés",
-    "awayEn": "Espanyol",
-    "books": 21,
-    "consensus": {
-     "home": 1.95,
-     "draw": 3.4,
-     "away": 4.0
-    },
-    "pinnacle": {
-     "home": 1.98,
-     "away": 4.26,
-     "draw": 3.44
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 2.055,
-      "under": 1.775
-     },
-     "pinnacle": {},
-     "books": 14
-    }
-   },
-   {
-    "id": "48c892928774ec33befa04f76c52cb4a",
-    "sportKey": "soccer_spain_la_liga",
-    "commenceUtc": "2026-12-05T13:00:00Z",
-    "homeEn": "Real Racing Club de Santander",
-    "awayEn": "Deportivo La Coruña",
-    "books": 21,
-    "consensus": {
-     "home": 2.3,
-     "draw": 3.65,
-     "away": 2.85
-    },
-    "pinnacle": {
-     "away": 2.91,
-     "home": 2.34,
-     "draw": 3.85
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.52,
-      "under": 2.45
-     },
-     "pinnacle": {},
-     "books": 7
-    }
-   },
-   {
-    "id": "188e30796d25595e117480df1cfb19b8",
-    "sportKey": "soccer_spain_la_liga",
-    "commenceUtc": "2026-12-05T15:15:00Z",
-    "homeEn": "Rayo Vallecano",
-    "awayEn": "Levante",
-    "books": 21,
-    "consensus": {
-     "home": 1.75,
-     "draw": 3.85,
-     "away": 4.33
-    },
-    "pinnacle": {
-     "away": 4.56,
-     "home": 1.78,
-     "draw": 3.99
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.7,
-      "under": 2.13
-     },
-     "pinnacle": {},
-     "books": 13
-    }
-   },
-   {
-    "id": "378d4432ce400c83859123281c1189de",
-    "sportKey": "soccer_spain_la_liga",
-    "commenceUtc": "2026-12-05T17:30:00Z",
-    "homeEn": "Villarreal",
-    "awayEn": "Real Sociedad",
-    "books": 21,
-    "consensus": {
-     "home": 1.72,
-     "draw": 4.25,
-     "away": 4.0
-    },
-    "pinnacle": {
-     "away": 3.99,
-     "home": 1.79,
-     "draw": 4.49
-    },
-    "totals": {
-     "point": 3.5,
-     "consensus": {
-      "over": 1.95,
-      "under": 1.81
-     },
-     "pinnacle": {},
-     "books": 11
-    }
-   },
-   {
-    "id": "a6378d2226c38068085412dcfe6ed2c9",
-    "sportKey": "soccer_spain_la_liga",
-    "commenceUtc": "2026-12-05T20:00:00Z",
-    "homeEn": "Barcelona",
-    "awayEn": "Celta Vigo",
-    "books": 21,
-    "consensus": {
-     "home": 1.11,
-     "draw": 10.5,
-     "away": 17.0
-    },
-    "pinnacle": {
-     "home": 1.14,
-     "away": 15.2,
-     "draw": 10.77
-    },
-    "totals": {
-     "point": 4.5,
-     "consensus": {
-      "over": 2.16,
-      "under": 1.65
-     },
-     "pinnacle": {},
-     "books": 9
-    }
-   },
-   {
-    "id": "b3ecf4f05571a5c613459857c9b3f7b0",
-    "sportKey": "soccer_spain_la_liga",
-    "commenceUtc": "2026-12-06T13:00:00Z",
-    "homeEn": "CA Osasuna",
-    "awayEn": "Elche CF",
-    "books": 21,
-    "consensus": {
-     "home": 2.08,
-     "draw": 3.4,
-     "away": 3.52
-    },
-    "pinnacle": {
-     "home": 2.1,
-     "away": 3.65,
-     "draw": 3.56
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 2.015,
-      "under": 1.775
-     },
-     "pinnacle": {},
-     "books": 14
-    }
-   },
-   {
-    "id": "59e9722830fbf906910c1526eddf110c",
-    "sportKey": "soccer_spain_la_liga",
-    "commenceUtc": "2026-12-06T15:15:00Z",
-    "homeEn": "Athletic Bilbao",
-    "awayEn": "Real Madrid",
-    "books": 21,
-    "consensus": {
-     "home": 4.7,
-     "draw": 4.4,
-     "away": 1.62
-    },
-    "pinnacle": {
-     "home": 4.66,
-     "away": 1.67,
-     "draw": 4.56
-    },
-    "totals": {
-     "point": 3.5,
-     "consensus": {
-      "over": 2.23,
-      "under": 1.63
-     },
-     "pinnacle": {},
-     "books": 9
-    }
-   },
-   {
-    "id": "93deed2cc6f80d75270abbb13437c51c",
-    "sportKey": "soccer_spain_la_liga",
-    "commenceUtc": "2026-12-06T17:30:00Z",
-    "homeEn": "Getafe",
-    "awayEn": "Valencia",
-    "books": 21,
-    "consensus": {
-     "home": 2.45,
-     "draw": 2.95,
-     "away": 3.2
-    },
-    "pinnacle": {
-     "home": 2.59,
-     "away": 3.26,
-     "draw": 2.97
-    },
-    "totals": {
-     "point": 1.5,
-     "consensus": {
-      "over": 1.5,
-      "under": 2.49
-     },
-     "pinnacle": {},
-     "books": 9
-    }
-   },
-   {
-    "id": "24d5861f7f820bd4e070deaaa063fac9",
-    "sportKey": "soccer_spain_la_liga",
-    "commenceUtc": "2026-12-06T20:00:00Z",
-    "homeEn": "Atlético Madrid",
-    "awayEn": "Real Betis",
-    "books": 20,
-    "consensus": {
-     "home": 1.62,
-     "draw": 4.395,
-     "away": 4.775
-    },
-    "pinnacle": {
-     "home": 1.67,
-     "away": 4.82,
-     "draw": 4.39
-    },
-    "totals": {
-     "point": 3.5,
-     "consensus": {
-      "over": 2.2,
-      "under": 1.63
-     },
-     "pinnacle": {},
-     "books": 9
-    }
-   },
-   {
-    "id": "dce7c3c907eb304c1884dc9f87ecda2f",
-    "sportKey": "soccer_spain_la_liga",
-    "commenceUtc": "2026-12-07T20:00:00Z",
-    "homeEn": "Sevilla",
-    "awayEn": "Málaga",
-    "books": 20,
-    "consensus": {
-     "home": 1.435,
-     "draw": 4.475,
-     "away": 7.0
-    },
-    "pinnacle": {
-     "away": 7.47,
-     "home": 1.45,
-     "draw": 4.71
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.755,
-      "under": 2.055
-     },
-     "pinnacle": {
-      "over": 1.81,
-      "under": 2.09
-     },
-     "books": 14
-    }
-   },
-   {
-    "id": "47bfe91f9fbf172b58a05ba2416f2f32",
-    "sportKey": "soccer_spain_la_liga",
-    "commenceUtc": "2026-12-11T20:00:00Z",
-    "homeEn": "Elche CF",
-    "awayEn": "Sevilla",
-    "books": 16,
-    "consensus": {
-     "home": 3.245,
-     "draw": 3.325,
-     "away": 2.21
-    },
-    "pinnacle": {
-     "home": 3.33,
-     "away": 2.22,
-     "draw": 3.37
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.97,
-      "under": 1.81
-     },
-     "pinnacle": {
-      "over": 2.03,
-      "under": 1.82
-     },
-     "books": 11
-    }
-   },
-   {
-    "id": "1f5686124b17d6802d5f8ed5cbbfa1b1",
-    "sportKey": "soccer_spain_la_liga",
-    "commenceUtc": "2026-12-12T13:00:00Z",
-    "homeEn": "Levante",
-    "awayEn": "Alavés",
-    "books": 15,
-    "consensus": {
-     "home": 2.65,
-     "draw": 3.3,
-     "away": 2.6
-    },
-    "pinnacle": {
-     "away": 2.64,
-     "home": 2.7,
-     "draw": 3.37
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.91,
-      "under": 1.88
-     },
-     "pinnacle": {
-      "over": 1.9,
-      "under": 1.93
-     },
-     "books": 11
-    }
-   },
-   {
-    "id": "b98705db1a69c7166527803c3fb333fb",
-    "sportKey": "soccer_spain_la_liga",
-    "commenceUtc": "2026-12-12T15:15:00Z",
-    "homeEn": "Villarreal",
-    "awayEn": "Rayo Vallecano",
-    "books": 15,
-    "consensus": {
-     "home": 1.62,
-     "draw": 4.2,
-     "away": 4.8
-    },
-    "pinnacle": {
-     "away": 4.83,
-     "home": 1.64,
-     "draw": 4.26
-    },
-    "totals": {
-     "point": 3.5,
-     "consensus": {
-      "over": 2.38,
-      "under": 1.56
+      "over": 1.855,
+      "under": 1.935
      },
      "pinnacle": {},
      "books": 6
-    }
-   },
-   {
-    "id": "a0779dbc294bff027431b9ab20c1ef45",
-    "sportKey": "soccer_spain_la_liga",
-    "commenceUtc": "2026-12-12T17:30:00Z",
-    "homeEn": "Málaga",
-    "awayEn": "Barcelona",
-    "books": 15,
-    "consensus": {
-     "home": 13.0,
-     "draw": 8.3,
-     "away": 1.14
-    },
-    "pinnacle": {
-     "away": 1.14,
-     "home": 12.63,
-     "draw": 9.72
-    },
-    "totals": {
-     "point": 4.5,
-     "consensus": {
-      "over": 2.23,
-      "under": 1.62
-     },
-     "pinnacle": {},
-     "books": 7
-    }
-   },
-   {
-    "id": "52a005e23716872fc40b6471bdfcc80f",
-    "sportKey": "soccer_spain_la_liga",
-    "commenceUtc": "2026-12-12T20:00:00Z",
-    "homeEn": "Real Betis",
-    "awayEn": "Real Racing Club de Santander",
-    "books": 15,
-    "consensus": {
-     "home": 1.37,
-     "draw": 5.35,
-     "away": 6.5
-    },
-    "pinnacle": {
-     "home": 1.39,
-     "away": 6.48,
-     "draw": 5.51
-    },
-    "totals": {
-     "point": 3.5,
-     "consensus": {
-      "over": 1.74,
-      "under": 2.05
-     },
-     "pinnacle": {},
-     "books": 7
-    }
-   },
-   {
-    "id": "6bcb14fbbc5d27f1c5554eacb02fb46e",
-    "sportKey": "soccer_spain_la_liga",
-    "commenceUtc": "2026-12-13T13:00:00Z",
-    "homeEn": "Atlético Madrid",
-    "awayEn": "Valencia",
-    "books": 15,
-    "consensus": {
-     "home": 1.3,
-     "draw": 5.4,
-     "away": 9.5
-    },
-    "pinnacle": {
-     "home": 1.32,
-     "away": 8.74,
-     "draw": 5.48
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.63,
-      "under": 2.23
-     },
-     "pinnacle": {},
-     "books": 9
-    }
-   },
-   {
-    "id": "fa2083aa036ed501e5e8290041f38046",
-    "sportKey": "soccer_spain_la_liga",
-    "commenceUtc": "2026-12-13T15:15:00Z",
-    "homeEn": "Deportivo La Coruña",
-    "awayEn": "Athletic Bilbao",
-    "books": 16,
-    "consensus": {
-     "home": 3.1,
-     "draw": 3.35,
-     "away": 2.225
-    },
-    "pinnacle": {
-     "away": 2.32,
-     "home": 3.11,
-     "draw": 3.39
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.94,
-      "under": 1.82
-     },
-     "pinnacle": {
-      "over": 1.96,
-      "under": 1.88
-     },
-     "books": 11
-    }
-   },
-   {
-    "id": "b3903b03cf419718be3c7cdb35cc803d",
-    "sportKey": "soccer_spain_la_liga",
-    "commenceUtc": "2026-12-13T17:30:00Z",
-    "homeEn": "Real Sociedad",
-    "awayEn": "Getafe",
-    "books": 16,
-    "consensus": {
-     "home": 1.56,
-     "draw": 4.1,
-     "away": 5.475
-    },
-    "pinnacle": {
-     "away": 5.54,
-     "home": 1.58,
-     "draw": 4.16
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.8,
-      "under": 1.99
-     },
-     "pinnacle": {},
-     "books": 10
-    }
-   },
-   {
-    "id": "b0e098cb07f4916a905fbc0863b15492",
-    "sportKey": "soccer_spain_la_liga",
-    "commenceUtc": "2026-12-13T20:00:00Z",
-    "homeEn": "Real Madrid",
-    "awayEn": "CA Osasuna",
-    "books": 14,
-    "consensus": {
-     "home": 1.125,
-     "draw": 8.6,
-     "away": 16.0
-    },
-    "pinnacle": {
-     "away": 13.41,
-     "home": 1.15,
-     "draw": 8.81
-    },
-    "totals": {
-     "point": 4.5,
-     "consensus": {
-      "over": 2.55,
-      "under": 1.49
-     },
-     "pinnacle": {},
-     "books": 4
-    }
-   },
-   {
-    "id": "1d1a2c119065ac2e071edcbb245bed65",
-    "sportKey": "soccer_spain_la_liga",
-    "commenceUtc": "2026-12-14T20:00:00Z",
-    "homeEn": "Espanyol",
-    "awayEn": "Celta Vigo",
-    "books": 13,
-    "consensus": {
-     "home": 2.62,
-     "draw": 3.17,
-     "away": 2.65
-    },
-    "pinnacle": {
-     "away": 2.8,
-     "home": 2.67,
-     "draw": 3.17
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 2.04,
-      "under": 1.745
-     },
-     "pinnacle": {},
-     "books": 8
-    }
-   }
-  ],
-  "MLS": [
-   {
-    "id": "4e268555616b85f94cede3ec3c3f855c",
-    "sportKey": "soccer_usa_mls",
-    "commenceUtc": "2026-12-03T00:00:00Z",
-    "homeEn": "New England Revolution",
-    "awayEn": "Philadelphia Union",
-    "books": 23,
-    "consensus": {
-     "home": 2.82,
-     "draw": 3.49,
-     "away": 2.4
-    },
-    "pinnacle": {
-     "home": 2.93,
-     "away": 2.49,
-     "draw": 3.49
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.665,
-      "under": 2.16
-     },
-     "pinnacle": {},
-     "books": 14
-    }
-   },
-   {
-    "id": "3774e9d166bf244dff3b36a77d128780",
-    "sportKey": "soccer_usa_mls",
-    "commenceUtc": "2026-12-03T01:30:00Z",
-    "homeEn": "St. Louis City SC",
-    "awayEn": "Los Angeles FC",
-    "books": 23,
-    "consensus": {
-     "home": 2.73,
-     "draw": 3.4,
-     "away": 2.5
-    },
-    "pinnacle": {
-     "away": 2.58,
-     "home": 2.86,
-     "draw": 3.35
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.74,
-      "under": 2.05
-     },
-     "pinnacle": {
-      "over": 1.85,
-      "under": 2.03
-     },
-     "books": 17
-    }
-   },
-   {
-    "id": "a6702828a0bbc145fc7bbe318f0896a5",
-    "sportKey": "soccer_usa_mls",
-    "commenceUtc": "2026-12-03T03:00:00Z",
-    "homeEn": "San Jose Earthquakes",
-    "awayEn": "Houston Dynamo",
-    "books": 23,
-    "consensus": {
-     "home": 2.02,
-     "draw": 3.52,
-     "away": 3.5
-    },
-    "pinnacle": {
-     "away": 3.79,
-     "home": 2.03,
-     "draw": 3.55
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.8,
-      "under": 1.98
-     },
-     "pinnacle": {
-      "over": 1.86,
-      "under": 2.01
-     },
-     "books": 17
-    }
-   },
-   {
-    "id": "27758f2fbeb9ab2951a5af9572fa4047",
-    "sportKey": "soccer_usa_mls",
-    "commenceUtc": "2026-12-06T17:00:00Z",
-    "homeEn": "Charlotte FC",
-    "awayEn": "FC Cincinnati",
-    "books": 21,
-    "consensus": {
-     "home": 2.0,
-     "draw": 3.95,
-     "away": 3.1
-    },
-    "pinnacle": {
-     "home": 2.06,
-     "away": 3.18,
-     "draw": 4.03
-    },
-    "totals": {
-     "point": 3.5,
-     "consensus": {
-      "over": 1.86,
-      "under": 1.9
-     },
-     "pinnacle": {
-      "over": 1.93,
-      "under": 1.91
-     },
-     "books": 12
     }
    }
   ],
@@ -1162,8 +533,8 @@
     },
     "pinnacle": {
      "home": 1.68,
-     "away": 4.49,
-     "draw": 4.31
+     "away": 4.5,
+     "draw": 4.29
     },
     "totals": {
      "point": 3.5,
@@ -1264,9 +635,9 @@
     "awayEn": "Mito HollyHock",
     "books": 19,
     "consensus": {
-     "home": 1.78,
-     "draw": 3.65,
-     "away": 3.9
+     "home": 1.79,
+     "draw": 3.7,
+     "away": 3.94
     },
     "pinnacle": {
      "home": 1.83,
@@ -1291,7 +662,7 @@
     "awayEn": "Shimizu S Pulse",
     "books": 19,
     "consensus": {
-     "home": 2.63,
+     "home": 2.62,
      "draw": 3.15,
      "away": 2.55
     },
