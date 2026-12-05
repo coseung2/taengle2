@@ -1,6 +1,6 @@
 {
  "source": "betman.co.kr",
- "fetchedAt": "2026-12-05T08:27:27.496938+09:00",
+ "fetchedAt": "2026-12-05T20:36:48.283353+09:00",
  "games": [
   {
    "gmId": "G101",
@@ -8,2273 +8,8 @@
    "gameType": "승부식",
    "gmTs": 260144,
    "saleEnd": 1796565600000,
-   "totalSellAmount": 12808754100,
+   "totalSellAmount": 27114871100,
    "matches": [
-    {
-     "kickoff": "2026-12-05T09:00:00+09:00",
-     "league": "NBA",
-     "home": "애틀랜타 호크스",
-     "away": "필라델피아 76s",
-     "win": 1.85,
-     "draw": null,
-     "lose": 1.64,
-     "status": "2",
-     "score": null,
-     "betType": "일반 승패",
-     "marketType": "h2h",
-     "market": {
-      "marketType": "h2h",
-      "marketId": "9a5909940102f54ed4492ad19236373b",
-      "sportKey": "basketball_nba",
-      "books": 23,
-      "homeEn": "Atlanta Hawks",
-      "awayEn": "Philadelphia 76ers",
-      "consensus": {
-       "win": 1.95,
-       "draw": null,
-       "lose": 1.865
-      },
-      "pinnacle": {
-       "win": 2.02,
-       "draw": null,
-       "lose": 1.91
-      },
-      "cutConsensus": {
-       "win": 0.0513,
-       "draw": null,
-       "lose": 0.1206
-      },
-      "cutPinnacle": {
-       "win": 0.0842,
-       "draw": null,
-       "lose": 0.1414
-      },
-      "cutAvg": 0.0859,
-      "timeDiffSec": 600,
-      "matchedBy": "time"
-     }
-    },
-    {
-     "kickoff": "2026-12-05T09:00:00+09:00",
-     "league": "NBA",
-     "home": "애틀랜타 호크스",
-     "away": "필라델피아 76s",
-     "win": 1.74,
-     "draw": null,
-     "lose": 1.74,
-     "status": "2",
-     "score": null,
-     "betType": "일반 소수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T09:00:00+09:00",
-     "league": "NBA",
-     "home": "애틀랜타 호크스",
-     "away": "필라델피아 76s",
-     "win": 1.75,
-     "draw": null,
-     "lose": 1.73,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 1.75,
-     "under": 1.73,
-     "market": {
-      "marketType": "totals",
-      "marketId": "9a5909940102f54ed4492ad19236373b",
-      "sportKey": "basketball_nba",
-      "point": 226.5,
-      "betmanPoint": 9.0,
-      "books": 11,
-      "homeEn": "Atlanta Hawks",
-      "awayEn": "Philadelphia 76ers",
-      "consensus": {
-       "over": 1.89,
-       "under": 1.91
-      },
-      "pinnacle": {
-       "over": null,
-       "under": null
-      },
-      "cutConsensus": {
-       "over": 0.0741,
-       "under": 0.0942
-      },
-      "cutPinnacle": {
-       "over": null,
-       "under": null
-      },
-      "cutAvg": 0.0842,
-      "timeDiffSec": 600,
-      "matchedBy": "time"
-     }
-    },
-    {
-     "kickoff": "2026-12-05T09:00:00+09:00",
-     "league": "NBA",
-     "home": "애틀랜타 호크스",
-     "away": "필라델피아 76s",
-     "win": 1.8,
-     "draw": null,
-     "lose": 1.8,
-     "status": "2",
-     "score": null,
-     "betType": "일반 홀짝",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T11:30:00+09:00",
-     "league": "NBA",
-     "home": "댈러스 매버릭스",
-     "away": "샌안토니오 스퍼스",
-     "win": 3.67,
-     "draw": null,
-     "lose": 1.14,
-     "status": "2",
-     "score": null,
-     "betType": "일반 승패",
-     "marketType": "h2h",
-     "market": {
-      "marketType": "h2h",
-      "marketId": "efc7c7c4a8de1f77ebb8ecd5d7282038",
-      "sportKey": "basketball_nba",
-      "books": 23,
-      "homeEn": "Dallas Mavericks",
-      "awayEn": "San Antonio Spurs",
-      "consensus": {
-       "win": 3.65,
-       "draw": null,
-       "lose": 1.295
-      },
-      "pinnacle": {
-       "win": 3.75,
-       "draw": null,
-       "lose": 1.32
-      },
-      "cutConsensus": {
-       "win": -0.0055,
-       "draw": null,
-       "lose": 0.1197
-      },
-      "cutPinnacle": {
-       "win": 0.0213,
-       "draw": null,
-       "lose": 0.1364
-      },
-      "cutAvg": 0.0571,
-      "timeDiffSec": 600,
-      "matchedBy": "time"
-     }
-    },
-    {
-     "kickoff": "2026-12-05T11:30:00+09:00",
-     "league": "NBA",
-     "home": "댈러스 매버릭스",
-     "away": "샌안토니오 스퍼스",
-     "win": 1.74,
-     "draw": null,
-     "lose": 1.74,
-     "status": "2",
-     "score": null,
-     "betType": "일반 소수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T11:30:00+09:00",
-     "league": "NBA",
-     "home": "댈러스 매버릭스",
-     "away": "샌안토니오 스퍼스",
-     "win": 1.74,
-     "draw": null,
-     "lose": 1.74,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 1.74,
-     "under": 1.74,
-     "market": {
-      "marketType": "totals",
-      "marketId": "efc7c7c4a8de1f77ebb8ecd5d7282038",
-      "sportKey": "basketball_nba",
-      "point": 224.5,
-      "betmanPoint": 9.0,
-      "books": 13,
-      "homeEn": "Dallas Mavericks",
-      "awayEn": "San Antonio Spurs",
-      "consensus": {
-       "over": 1.91,
-       "under": 1.91
-      },
-      "pinnacle": {
-       "over": null,
-       "under": null
-      },
-      "cutConsensus": {
-       "over": 0.089,
-       "under": 0.089
-      },
-      "cutPinnacle": {
-       "over": null,
-       "under": null
-      },
-      "cutAvg": 0.089,
-      "timeDiffSec": 600,
-      "matchedBy": "time"
-     }
-    },
-    {
-     "kickoff": "2026-12-05T11:30:00+09:00",
-     "league": "NBA",
-     "home": "댈러스 매버릭스",
-     "away": "샌안토니오 스퍼스",
-     "win": 1.8,
-     "draw": null,
-     "lose": 1.8,
-     "status": "2",
-     "score": null,
-     "betType": "일반 홀짝",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T13:00:00+09:00",
-     "league": "J1리그",
-     "home": "제프 유나이티드",
-     "away": "가시마 앤틀러스",
-     "win": 4.3,
-     "draw": 3.6,
-     "lose": 1.53,
-     "status": "2",
-     "score": null,
-     "betType": "승무패",
-     "marketType": "h2h",
-     "market": {
-      "marketType": "h2h",
-      "marketId": "c32e8794ff5142bb271408a42d6bc6a8",
-      "sportKey": "soccer_japan_j_league",
-      "books": 19,
-      "homeEn": "JEF United Chiba",
-      "awayEn": "Kashima Antlers",
-      "consensus": {
-       "win": 4.9,
-       "draw": 3.8,
-       "lose": 1.62
-      },
-      "pinnacle": {
-       "win": 5.44,
-       "draw": 4.09,
-       "lose": 1.65
-      },
-      "cutConsensus": {
-       "win": 0.1224,
-       "draw": 0.0526,
-       "lose": 0.0556
-      },
-      "cutPinnacle": {
-       "win": 0.2096,
-       "draw": 0.1198,
-       "lose": 0.0727
-      },
-      "cutAvg": 0.0769,
-      "timeDiffSec": 0,
-      "matchedBy": "name"
-     }
-    },
-    {
-     "kickoff": "2026-12-05T13:00:00+09:00",
-     "league": "J1리그",
-     "home": "제프 유나이티드",
-     "away": "가시마 앤틀러스",
-     "win": 2.13,
-     "draw": 3.25,
-     "lose": 2.6,
-     "status": "2",
-     "score": null,
-     "betType": "일반 정수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T13:00:00+09:00",
-     "league": "J1리그",
-     "home": "제프 유나이티드",
-     "away": "가시마 앤틀러스",
-     "win": 1.87,
-     "draw": null,
-     "lose": 1.63,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 1.87,
-     "under": 1.63,
-     "market": {
-      "marketType": "totals",
-      "marketId": "c32e8794ff5142bb271408a42d6bc6a8",
-      "sportKey": "soccer_japan_j_league",
-      "point": 2.5,
-      "betmanPoint": 9.0,
-      "books": 12,
-      "homeEn": "JEF United Chiba",
-      "awayEn": "Kashima Antlers",
-      "consensus": {
-       "over": 1.75,
-       "under": 1.985
-      },
-      "pinnacle": {
-       "over": null,
-       "under": null
-      },
-      "cutConsensus": {
-       "over": -0.0686,
-       "under": 0.1788
-      },
-      "cutPinnacle": {
-       "over": null,
-       "under": null
-      },
-      "cutAvg": 0.0551,
-      "timeDiffSec": 0,
-      "matchedBy": "name"
-     }
-    },
-    {
-     "kickoff": "2026-12-05T13:00:00+09:00",
-     "league": "J1리그",
-     "home": "제프 유나이티드",
-     "away": "가시마 앤틀러스",
-     "win": 1.81,
-     "draw": null,
-     "lose": 1.79,
-     "status": "2",
-     "score": null,
-     "betType": "일반 홀짝",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J1리그",
-     "home": "우라와 레드",
-     "away": "나고야 그램퍼스",
-     "win": 1.98,
-     "draw": 3.4,
-     "lose": 2.75,
-     "status": "2",
-     "score": null,
-     "betType": "승무패",
-     "marketType": "h2h",
-     "market": {
-      "marketType": "h2h",
-      "marketId": "23fc6dbae30708d768371ade17cb97e7",
-      "sportKey": "soccer_japan_j_league",
-      "books": 20,
-      "homeEn": "Urawa Red Diamonds",
-      "awayEn": "Nagoya Grampus",
-      "consensus": {
-       "win": 2.15,
-       "draw": 3.575,
-       "lose": 3.08
-      },
-      "pinnacle": {
-       "win": 2.19,
-       "draw": 3.82,
-       "lose": 3.2
-      },
-      "cutConsensus": {
-       "win": 0.0791,
-       "draw": 0.049,
-       "lose": 0.1071
-      },
-      "cutPinnacle": {
-       "win": 0.0959,
-       "draw": 0.1099,
-       "lose": 0.1406
-      },
-      "cutAvg": 0.0784,
-      "timeDiffSec": 0,
-      "matchedBy": "name"
-     }
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J1리그",
-     "home": "우라와 레드",
-     "away": "나고야 그램퍼스",
-     "win": 3.7,
-     "draw": 3.7,
-     "lose": 1.61,
-     "status": "2",
-     "score": null,
-     "betType": "일반 정수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J1리그",
-     "home": "우라와 레드",
-     "away": "나고야 그램퍼스",
-     "win": 2.02,
-     "draw": null,
-     "lose": 1.53,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 2.02,
-     "under": 1.53,
-     "market": {
-      "marketType": "totals",
-      "marketId": "23fc6dbae30708d768371ade17cb97e7",
-      "sportKey": "soccer_japan_j_league",
-      "point": 2.5,
-      "betmanPoint": 9.0,
-      "books": 10,
-      "homeEn": "Urawa Red Diamonds",
-      "awayEn": "Nagoya Grampus",
-      "consensus": {
-       "over": 1.64,
-       "under": 2.15
-      },
-      "pinnacle": {
-       "over": null,
-       "under": null
-      },
-      "cutConsensus": {
-       "over": -0.2317,
-       "under": 0.2884
-      },
-      "cutPinnacle": {
-       "over": null,
-       "under": null
-      },
-      "cutAvg": 0.0284,
-      "timeDiffSec": 0,
-      "matchedBy": "name"
-     }
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J1리그",
-     "home": "우라와 레드",
-     "away": "나고야 그램퍼스",
-     "win": 1.8,
-     "draw": null,
-     "lose": 1.8,
-     "status": "2",
-     "score": null,
-     "betType": "일반 홀짝",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J1리그",
-     "home": "도쿄 베르디",
-     "away": "교토 상가FC",
-     "win": 2.5,
-     "draw": 3.0,
-     "lose": 2.33,
-     "status": "2",
-     "score": null,
-     "betType": "승무패",
-     "marketType": "h2h",
-     "market": {
-      "marketType": "h2h",
-      "marketId": "a5fd47a7ec2e6c8376cc9c79763c7a89",
-      "sportKey": "soccer_japan_j_league",
-      "books": 20,
-      "homeEn": "Tokyo Verdy",
-      "awayEn": "Kyoto Purple Sanga",
-      "consensus": {
-       "win": 2.9,
-       "draw": 3.1,
-       "lose": 2.44
-      },
-      "pinnacle": {
-       "win": 3.08,
-       "draw": 3.27,
-       "lose": 2.5
-      },
-      "cutConsensus": {
-       "win": 0.1379,
-       "draw": 0.0323,
-       "lose": 0.0451
-      },
-      "cutPinnacle": {
-       "win": 0.1883,
-       "draw": 0.0826,
-       "lose": 0.068
-      },
-      "cutAvg": 0.0718,
-      "timeDiffSec": 0,
-      "matchedBy": "name"
-     }
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J1리그",
-     "home": "도쿄 베르디",
-     "away": "교토 상가FC",
-     "win": 1.43,
-     "draw": 3.65,
-     "lose": 5.3,
-     "status": "2",
-     "score": null,
-     "betType": "일반 정수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J1리그",
-     "home": "도쿄 베르디",
-     "away": "교토 상가FC",
-     "win": 1.52,
-     "draw": null,
-     "lose": 2.03,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 1.52,
-     "under": 2.03,
-     "market": {
-      "marketType": "totals",
-      "marketId": "a5fd47a7ec2e6c8376cc9c79763c7a89",
-      "sportKey": "soccer_japan_j_league",
-      "point": 2.5,
-      "betmanPoint": 9.0,
-      "books": 10,
-      "homeEn": "Tokyo Verdy",
-      "awayEn": "Kyoto Purple Sanga",
-      "consensus": {
-       "over": 2.2,
-       "under": 1.58
-      },
-      "pinnacle": {
-       "over": null,
-       "under": null
-      },
-      "cutConsensus": {
-       "over": 0.3091,
-       "under": -0.2848
-      },
-      "cutPinnacle": {
-       "over": null,
-       "under": null
-      },
-      "cutAvg": 0.0121,
-      "timeDiffSec": 0,
-      "matchedBy": "name"
-     }
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J1리그",
-     "home": "도쿄 베르디",
-     "away": "교토 상가FC",
-     "win": 1.81,
-     "draw": null,
-     "lose": 1.79,
-     "status": "2",
-     "score": null,
-     "betType": "일반 홀짝",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J2리그",
-     "home": "콘사도레 삿포로",
-     "away": "알비렉스 니가타",
-     "win": 2.08,
-     "draw": 3.15,
-     "lose": 2.75,
-     "status": "2",
-     "score": null,
-     "betType": "승무패",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J2리그",
-     "home": "콘사도레 삿포로",
-     "away": "알비렉스 니가타",
-     "win": 4.25,
-     "draw": 3.55,
-     "lose": 1.55,
-     "status": "2",
-     "score": null,
-     "betType": "일반 정수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J2리그",
-     "home": "콘사도레 삿포로",
-     "away": "알비렉스 니가타",
-     "win": 1.69,
-     "draw": null,
-     "lose": 1.79,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 1.69,
-     "under": 1.79
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J2리그",
-     "home": "콘사도레 삿포로",
-     "away": "알비렉스 니가타",
-     "win": 1.81,
-     "draw": null,
-     "lose": 1.79,
-     "status": "2",
-     "score": null,
-     "betType": "일반 홀짝",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J2리그",
-     "home": "도치기 시티FC",
-     "away": "테게바자로 미야자키",
-     "win": 4.1,
-     "draw": 3.65,
-     "lose": 1.55,
-     "status": "2",
-     "score": null,
-     "betType": "승무패",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J2리그",
-     "home": "도치기 시티FC",
-     "away": "테게바자로 미야자키",
-     "win": 2.1,
-     "draw": 3.3,
-     "lose": 2.6,
-     "status": "2",
-     "score": null,
-     "betType": "일반 정수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J2리그",
-     "home": "도치기 시티FC",
-     "away": "테게바자로 미야자키",
-     "win": 1.98,
-     "draw": null,
-     "lose": 1.55,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 1.98,
-     "under": 1.55
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J2리그",
-     "home": "도치기 시티FC",
-     "away": "테게바자로 미야자키",
-     "win": 1.81,
-     "draw": null,
-     "lose": 1.79,
-     "status": "2",
-     "score": null,
-     "betType": "일반 홀짝",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J2리그",
-     "home": "요코하마FC",
-     "away": "반라우레 하치노헤FC",
-     "win": 1.58,
-     "draw": 3.4,
-     "lose": 4.25,
-     "status": "2",
-     "score": null,
-     "betType": "승무패",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J2리그",
-     "home": "요코하마FC",
-     "away": "반라우레 하치노헤FC",
-     "win": 2.8,
-     "draw": 3.15,
-     "lose": 2.05,
-     "status": "2",
-     "score": null,
-     "betType": "일반 정수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J2리그",
-     "home": "요코하마FC",
-     "away": "반라우레 하치노헤FC",
-     "win": 1.66,
-     "draw": null,
-     "lose": 1.83,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 1.66,
-     "under": 1.83
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J2리그",
-     "home": "요코하마FC",
-     "away": "반라우레 하치노헤FC",
-     "win": 1.81,
-     "draw": null,
-     "lose": 1.79,
-     "status": "2",
-     "score": null,
-     "betType": "일반 홀짝",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J2리그",
-     "home": "반포레 고후",
-     "away": "사간 도스",
-     "win": 5.4,
-     "draw": 3.85,
-     "lose": 1.39,
-     "status": "2",
-     "score": null,
-     "betType": "승무패",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J2리그",
-     "home": "반포레 고후",
-     "away": "사간 도스",
-     "win": 2.5,
-     "draw": 3.15,
-     "lose": 2.25,
-     "status": "2",
-     "score": null,
-     "betType": "일반 정수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J2리그",
-     "home": "반포레 고후",
-     "away": "사간 도스",
-     "win": 1.89,
-     "draw": null,
-     "lose": 1.61,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 1.89,
-     "under": 1.61
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J2리그",
-     "home": "반포레 고후",
-     "away": "사간 도스",
-     "win": 1.81,
-     "draw": null,
-     "lose": 1.79,
-     "status": "2",
-     "score": null,
-     "betType": "일반 홀짝",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J2리그",
-     "home": "후지에다 MYFC",
-     "away": "블라우블리츠 아키타",
-     "win": 2.33,
-     "draw": 3.0,
-     "lose": 2.5,
-     "status": "2",
-     "score": null,
-     "betType": "승무패",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J2리그",
-     "home": "후지에다 MYFC",
-     "away": "블라우블리츠 아키타",
-     "win": 5.3,
-     "draw": 3.65,
-     "lose": 1.43,
-     "status": "2",
-     "score": null,
-     "betType": "일반 정수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J2리그",
-     "home": "후지에다 MYFC",
-     "away": "블라우블리츠 아키타",
-     "win": 1.52,
-     "draw": null,
-     "lose": 2.03,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 1.52,
-     "under": 2.03
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J2리그",
-     "home": "후지에다 MYFC",
-     "away": "블라우블리츠 아키타",
-     "win": 1.81,
-     "draw": null,
-     "lose": 1.79,
-     "status": "2",
-     "score": null,
-     "betType": "일반 홀짝",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J2리그",
-     "home": "도쿠시마 보르티스",
-     "away": "주빌로 이와타",
-     "win": 2.7,
-     "draw": 3.05,
-     "lose": 2.15,
-     "status": "2",
-     "score": null,
-     "betType": "승무패",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J2리그",
-     "home": "도쿠시마 보르티스",
-     "away": "주빌로 이와타",
-     "win": 1.51,
-     "draw": 3.55,
-     "lose": 4.55,
-     "status": "2",
-     "score": null,
-     "betType": "일반 정수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J2리그",
-     "home": "도쿠시마 보르티스",
-     "away": "주빌로 이와타",
-     "win": 1.57,
-     "draw": null,
-     "lose": 1.95,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 1.57,
-     "under": 1.95
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "J2리그",
-     "home": "도쿠시마 보르티스",
-     "away": "주빌로 이와타",
-     "win": 1.81,
-     "draw": null,
-     "lose": 1.79,
-     "status": "2",
-     "score": null,
-     "betType": "일반 홀짝",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "K리그1",
-     "home": "제주 SKFC",
-     "away": "부천FC 1995",
-     "win": 1.66,
-     "draw": 3.35,
-     "lose": 3.8,
-     "status": "2",
-     "score": null,
-     "betType": "승무패",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "K리그1",
-     "home": "제주 SKFC",
-     "away": "부천FC 1995",
-     "win": 3.05,
-     "draw": 3.25,
-     "lose": 1.9,
-     "status": "2",
-     "score": null,
-     "betType": "일반 정수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "K리그1",
-     "home": "제주 SKFC",
-     "away": "부천FC 1995",
-     "win": 6.4,
-     "draw": 4.85,
-     "lose": 1.25,
-     "status": "2",
-     "score": null,
-     "betType": "일반 정수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "K리그1",
-     "home": "제주 SKFC",
-     "away": "부천FC 1995",
-     "win": 1.71,
-     "draw": null,
-     "lose": 1.77,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 1.71,
-     "under": 1.77
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "K리그1",
-     "home": "제주 SKFC",
-     "away": "부천FC 1995",
-     "win": 1.81,
-     "draw": null,
-     "lose": 1.79,
-     "status": "2",
-     "score": null,
-     "betType": "일반 홀짝",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "K리그1",
-     "home": "제주 SKFC",
-     "away": "부천FC 1995",
-     "win": 2.25,
-     "draw": 2.0,
-     "lose": 4.6,
-     "status": "2",
-     "score": null,
-     "betType": "승무패",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "K리그1",
-     "home": "제주 SKFC",
-     "away": "부천FC 1995",
-     "win": 6.1,
-     "draw": 3.3,
-     "lose": 1.44,
-     "status": "2",
-     "score": null,
-     "betType": "일반 정수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "K리그1",
-     "home": "제주 SKFC",
-     "away": "부천FC 1995",
-     "win": 1.34,
-     "draw": null,
-     "lose": 2.48,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 1.34,
-     "under": 2.48
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "K리그1",
-     "home": "FC안양",
-     "away": "광주FC",
-     "win": 1.77,
-     "draw": 3.45,
-     "lose": 3.25,
-     "status": "2",
-     "score": null,
-     "betType": "승무패",
-     "marketType": "h2h",
-     "market": {
-      "marketType": "h2h",
-      "marketId": "d10ad91d0d614791669843e53973b6d0",
-      "sportKey": "soccer_korea_kleague1",
-      "books": 17,
-      "homeEn": "FC Anyang",
-      "awayEn": "Gwangju FC",
-      "consensus": {
-       "win": 1.83,
-       "draw": 3.48,
-       "lose": 3.65
-      },
-      "pinnacle": {
-       "win": 1.89,
-       "draw": 3.77,
-       "lose": 4.08
-      },
-      "cutConsensus": {
-       "win": 0.0328,
-       "draw": 0.0086,
-       "lose": 0.1096
-      },
-      "cutPinnacle": {
-       "win": 0.0635,
-       "draw": 0.0849,
-       "lose": 0.2034
-      },
-      "cutAvg": 0.0503,
-      "timeDiffSec": 0,
-      "matchedBy": "name"
-     }
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "K리그1",
-     "home": "FC안양",
-     "away": "광주FC",
-     "win": 3.2,
-     "draw": 3.45,
-     "lose": 1.78,
-     "status": "2",
-     "score": null,
-     "betType": "일반 정수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "K리그1",
-     "home": "FC안양",
-     "away": "광주FC",
-     "win": 6.6,
-     "draw": 5.2,
-     "lose": 1.22,
-     "status": "2",
-     "score": null,
-     "betType": "일반 정수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "K리그1",
-     "home": "FC안양",
-     "away": "광주FC",
-     "win": 1.98,
-     "draw": null,
-     "lose": 1.55,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 1.98,
-     "under": 1.55,
-     "market": {
-      "marketType": "totals",
-      "marketId": "d10ad91d0d614791669843e53973b6d0",
-      "sportKey": "soccer_korea_kleague1",
-      "point": 2.5,
-      "betmanPoint": 9.0,
-      "books": 10,
-      "homeEn": "FC Anyang",
-      "awayEn": "Gwangju FC",
-      "consensus": {
-       "over": 1.72,
-       "under": 2.06
-      },
-      "pinnacle": {
-       "over": null,
-       "under": null
-      },
-      "cutConsensus": {
-       "over": -0.1512,
-       "under": 0.2476
-      },
-      "cutPinnacle": {
-       "over": null,
-       "under": null
-      },
-      "cutAvg": 0.0482,
-      "timeDiffSec": 0,
-      "matchedBy": "name"
-     }
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "K리그1",
-     "home": "FC안양",
-     "away": "광주FC",
-     "win": 1.81,
-     "draw": null,
-     "lose": 1.79,
-     "status": "2",
-     "score": null,
-     "betType": "일반 홀짝",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "K리그1",
-     "home": "FC안양",
-     "away": "광주FC",
-     "win": 2.35,
-     "draw": 2.11,
-     "lose": 3.8,
-     "status": "2",
-     "score": null,
-     "betType": "승무패",
-     "marketType": "h2h",
-     "market": {
-      "marketType": "h2h",
-      "marketId": "d10ad91d0d614791669843e53973b6d0",
-      "sportKey": "soccer_korea_kleague1",
-      "books": 17,
-      "homeEn": "FC Anyang",
-      "awayEn": "Gwangju FC",
-      "consensus": {
-       "win": 1.83,
-       "draw": 3.48,
-       "lose": 3.65
-      },
-      "pinnacle": {
-       "win": 1.89,
-       "draw": 3.77,
-       "lose": 4.08
-      },
-      "cutConsensus": {
-       "win": -0.2842,
-       "draw": 0.3937,
-       "lose": -0.0411
-      },
-      "cutPinnacle": {
-       "win": -0.2434,
-       "draw": 0.4403,
-       "lose": 0.0686
-      },
-      "cutAvg": 0.0228,
-      "timeDiffSec": 0,
-      "matchedBy": "name"
-     }
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "K리그1",
-     "home": "FC안양",
-     "away": "광주FC",
-     "win": 6.1,
-     "draw": 3.45,
-     "lose": 1.41,
-     "status": "2",
-     "score": null,
-     "betType": "일반 정수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "K리그1",
-     "home": "FC안양",
-     "away": "광주FC",
-     "win": 1.45,
-     "draw": null,
-     "lose": 2.18,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 1.45,
-     "under": 2.18,
-     "market": {
-      "marketType": "totals",
-      "marketId": "d10ad91d0d614791669843e53973b6d0",
-      "sportKey": "soccer_korea_kleague1",
-      "point": 2.5,
-      "betmanPoint": 9.0,
-      "books": 10,
-      "homeEn": "FC Anyang",
-      "awayEn": "Gwangju FC",
-      "consensus": {
-       "over": 1.72,
-       "under": 2.06
-      },
-      "pinnacle": {
-       "over": null,
-       "under": null
-      },
-      "cutConsensus": {
-       "over": 0.157,
-       "under": -0.0583
-      },
-      "cutPinnacle": {
-       "over": null,
-       "under": null
-      },
-      "cutAvg": 0.0494,
-      "timeDiffSec": 0,
-      "matchedBy": "name"
-     }
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "K리그1",
-     "home": "김천상무 프로축구단",
-     "away": "포항 스틸러스",
-     "win": 2.2,
-     "draw": 3.1,
-     "lose": 2.6,
-     "status": "2",
-     "score": null,
-     "betType": "승무패",
-     "marketType": "h2h",
-     "market": {
-      "marketType": "h2h",
-      "marketId": "df570796ed038c846f613831ed404617",
-      "sportKey": "soccer_korea_kleague1",
-      "books": 17,
-      "homeEn": "Sangju Sangmu FC",
-      "awayEn": "Pohang Steelers",
-      "consensus": {
-       "win": 2.4,
-       "draw": 3.17,
-       "lose": 2.8
-      },
-      "pinnacle": {
-       "win": 2.45,
-       "draw": 3.26,
-       "lose": 3.12
-      },
-      "cutConsensus": {
-       "win": 0.0833,
-       "draw": 0.0221,
-       "lose": 0.0714
-      },
-      "cutPinnacle": {
-       "win": 0.102,
-       "draw": 0.0491,
-       "lose": 0.1667
-      },
-      "cutAvg": 0.0589,
-      "timeDiffSec": 0,
-      "matchedBy": "name"
-     }
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "K리그1",
-     "home": "김천상무 프로축구단",
-     "away": "포항 스틸러스",
-     "win": 4.7,
-     "draw": 3.6,
-     "lose": 1.49,
-     "status": "2",
-     "score": null,
-     "betType": "일반 정수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "K리그1",
-     "home": "김천상무 프로축구단",
-     "away": "포항 스틸러스",
-     "win": 12.0,
-     "draw": 6.5,
-     "lose": 1.08,
-     "status": "2",
-     "score": null,
-     "betType": "일반 정수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "K리그1",
-     "home": "김천상무 프로축구단",
-     "away": "포항 스틸러스",
-     "win": 1.62,
-     "draw": null,
-     "lose": 1.88,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 1.62,
-     "under": 1.88,
-     "market": {
-      "marketType": "totals",
-      "marketId": "df570796ed038c846f613831ed404617",
-      "sportKey": "soccer_korea_kleague1",
-      "point": 2.5,
-      "betmanPoint": 9.0,
-      "books": 10,
-      "homeEn": "Sangju Sangmu FC",
-      "awayEn": "Pohang Steelers",
-      "consensus": {
-       "over": 1.98,
-       "under": 1.72
-      },
-      "pinnacle": {
-       "over": null,
-       "under": null
-      },
-      "cutConsensus": {
-       "over": 0.1818,
-       "under": -0.093
-      },
-      "cutPinnacle": {
-       "over": null,
-       "under": null
-      },
-      "cutAvg": 0.0444,
-      "timeDiffSec": 0,
-      "matchedBy": "name"
-     }
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "K리그1",
-     "home": "김천상무 프로축구단",
-     "away": "포항 스틸러스",
-     "win": 1.81,
-     "draw": null,
-     "lose": 1.79,
-     "status": "2",
-     "score": null,
-     "betType": "일반 홀짝",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "K리그1",
-     "home": "김천상무 프로축구단",
-     "away": "포항 스틸러스",
-     "win": 2.9,
-     "draw": 1.91,
-     "lose": 3.4,
-     "status": "2",
-     "score": null,
-     "betType": "승무패",
-     "marketType": "h2h",
-     "market": {
-      "marketType": "h2h",
-      "marketId": "df570796ed038c846f613831ed404617",
-      "sportKey": "soccer_korea_kleague1",
-      "books": 17,
-      "homeEn": "Sangju Sangmu FC",
-      "awayEn": "Pohang Steelers",
-      "consensus": {
-       "win": 2.4,
-       "draw": 3.17,
-       "lose": 2.8
-      },
-      "pinnacle": {
-       "win": 2.45,
-       "draw": 3.26,
-       "lose": 3.12
-      },
-      "cutConsensus": {
-       "win": -0.2083,
-       "draw": 0.3975,
-       "lose": -0.2143
-      },
-      "cutPinnacle": {
-       "win": -0.1837,
-       "draw": 0.4141,
-       "lose": -0.0897
-      },
-      "cutAvg": -0.0084,
-      "timeDiffSec": 0,
-      "matchedBy": "name"
-     }
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "K리그1",
-     "home": "김천상무 프로축구단",
-     "away": "포항 스틸러스",
-     "win": 9.1,
-     "draw": 3.85,
-     "lose": 1.26,
-     "status": "2",
-     "score": null,
-     "betType": "일반 정수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "K리그1",
-     "home": "김천상무 프로축구단",
-     "away": "포항 스틸러스",
-     "win": 1.3,
-     "draw": null,
-     "lose": 2.63,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 1.3,
-     "under": 2.63,
-     "market": {
-      "marketType": "totals",
-      "marketId": "df570796ed038c846f613831ed404617",
-      "sportKey": "soccer_korea_kleague1",
-      "point": 2.5,
-      "betmanPoint": 9.0,
-      "books": 10,
-      "homeEn": "Sangju Sangmu FC",
-      "awayEn": "Pohang Steelers",
-      "consensus": {
-       "over": 1.98,
-       "under": 1.72
-      },
-      "pinnacle": {
-       "over": null,
-       "under": null
-      },
-      "cutConsensus": {
-       "over": 0.3434,
-       "under": -0.5291
-      },
-      "cutPinnacle": {
-       "over": null,
-       "under": null
-      },
-      "cutAvg": -0.0929,
-      "timeDiffSec": 0,
-      "matchedBy": "name"
-     }
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "KBL",
-     "home": "고양소노 스카이거너스",
-     "away": "안양정관장 레드부스터스",
-     "win": 2.05,
-     "draw": null,
-     "lose": 1.51,
-     "status": "2",
-     "score": null,
-     "betType": "일반 승패",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "KBL",
-     "home": "고양소노 스카이거너스",
-     "away": "안양정관장 레드부스터스",
-     "win": 3.2,
-     "draw": 2.65,
-     "lose": 2.11,
-     "status": "2",
-     "score": null,
-     "betType": "승N패",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "KBL",
-     "home": "고양소노 스카이거너스",
-     "away": "안양정관장 레드부스터스",
-     "win": 1.77,
-     "draw": null,
-     "lose": 1.71,
-     "status": "2",
-     "score": null,
-     "betType": "일반 소수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "KBL",
-     "home": "고양소노 스카이거너스",
-     "away": "안양정관장 레드부스터스",
-     "win": 1.76,
-     "draw": null,
-     "lose": 1.72,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 1.76,
-     "under": 1.72
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "KBL",
-     "home": "고양소노 스카이거너스",
-     "away": "안양정관장 레드부스터스",
-     "win": 1.8,
-     "draw": null,
-     "lose": 1.8,
-     "status": "2",
-     "score": null,
-     "betType": "일반 홀짝",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "KBL",
-     "home": "창원LG 세이커스",
-     "away": "대구한국가스공사 페가수스",
-     "win": 1.45,
-     "draw": null,
-     "lose": 2.18,
-     "status": "2",
-     "score": null,
-     "betType": "일반 승패",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "KBL",
-     "home": "창원LG 세이커스",
-     "away": "대구한국가스공사 페가수스",
-     "win": 1.99,
-     "draw": 2.7,
-     "lose": 3.45,
-     "status": "2",
-     "score": null,
-     "betType": "승N패",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "KBL",
-     "home": "창원LG 세이커스",
-     "away": "대구한국가스공사 페가수스",
-     "win": 1.74,
-     "draw": null,
-     "lose": 1.74,
-     "status": "2",
-     "score": null,
-     "betType": "일반 소수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "KBL",
-     "home": "창원LG 세이커스",
-     "away": "대구한국가스공사 페가수스",
-     "win": 1.76,
-     "draw": null,
-     "lose": 1.72,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 1.76,
-     "under": 1.72
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "KBL",
-     "home": "창원LG 세이커스",
-     "away": "대구한국가스공사 페가수스",
-     "win": 1.8,
-     "draw": null,
-     "lose": 1.8,
-     "status": "2",
-     "score": null,
-     "betType": "일반 홀짝",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "WKBL",
-     "home": "신한은행 에스버드",
-     "away": "BNK 썸",
-     "win": 2.38,
-     "draw": null,
-     "lose": 1.37,
-     "status": "2",
-     "score": null,
-     "betType": "일반 승패",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "WKBL",
-     "home": "신한은행 에스버드",
-     "away": "BNK 썸",
-     "win": 4.25,
-     "draw": 2.4,
-     "lose": 1.96,
-     "status": "2",
-     "score": null,
-     "betType": "승N패",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "WKBL",
-     "home": "신한은행 에스버드",
-     "away": "BNK 썸",
-     "win": 1.8,
-     "draw": null,
-     "lose": 1.68,
-     "status": "2",
-     "score": null,
-     "betType": "일반 소수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "WKBL",
-     "home": "신한은행 에스버드",
-     "away": "BNK 썸",
-     "win": 1.76,
-     "draw": null,
-     "lose": 1.72,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 1.76,
-     "under": 1.72
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "WKBL",
-     "home": "신한은행 에스버드",
-     "away": "BNK 썸",
-     "win": 1.8,
-     "draw": null,
-     "lose": 1.8,
-     "status": "2",
-     "score": null,
-     "betType": "일반 홀짝",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "KOVO남",
-     "home": "우리카드 우리WON",
-     "away": "OK저축은행 읏맨",
-     "win": 1.64,
-     "draw": null,
-     "lose": 1.85,
-     "status": "2",
-     "score": null,
-     "betType": "일반 승패",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "KOVO남",
-     "home": "우리카드 우리WON",
-     "away": "OK저축은행 읏맨",
-     "win": 2.35,
-     "draw": null,
-     "lose": 1.38,
-     "status": "2",
-     "score": null,
-     "betType": "일반 세트핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "KOVO남",
-     "home": "우리카드 우리WON",
-     "away": "OK저축은행 읏맨",
-     "win": 1.74,
-     "draw": null,
-     "lose": 1.74,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 1.74,
-     "under": 1.74
-    },
-    {
-     "kickoff": "2026-12-05T14:00:00+09:00",
-     "league": "KOVO남",
-     "home": "우리카드 우리WON",
-     "away": "OK저축은행 읏맨",
-     "win": 1.8,
-     "draw": null,
-     "lose": 1.8,
-     "status": "2",
-     "score": null,
-     "betType": "일반 홀짝",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T15:00:00+09:00",
-     "league": "J1리그",
-     "home": "세레소 오사카",
-     "away": "미토 홀리호크",
-     "win": 1.72,
-     "draw": 3.45,
-     "lose": 3.45,
-     "status": "2",
-     "score": null,
-     "betType": "승무패",
-     "marketType": "h2h",
-     "market": {
-      "marketType": "h2h",
-      "marketId": "85a58bf1ad106922870f469c688e8c96",
-      "sportKey": "soccer_japan_j_league",
-      "books": 20,
-      "homeEn": "Cerezo Osaka",
-      "awayEn": "Mito HollyHock",
-      "consensus": {
-       "win": 1.805,
-       "draw": 3.65,
-       "lose": 3.92
-      },
-      "pinnacle": {
-       "win": 1.92,
-       "draw": 3.89,
-       "lose": 3.95
-      },
-      "cutConsensus": {
-       "win": 0.0471,
-       "draw": 0.0548,
-       "lose": 0.1199
-      },
-      "cutPinnacle": {
-       "win": 0.1042,
-       "draw": 0.1131,
-       "lose": 0.1266
-      },
-      "cutAvg": 0.0739,
-      "timeDiffSec": 0,
-      "matchedBy": "name"
-     }
-    },
-    {
-     "kickoff": "2026-12-05T15:00:00+09:00",
-     "league": "J1리그",
-     "home": "세레소 오사카",
-     "away": "미토 홀리호크",
-     "win": 3.1,
-     "draw": 3.35,
-     "lose": 1.85,
-     "status": "2",
-     "score": null,
-     "betType": "일반 정수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T15:00:00+09:00",
-     "league": "J1리그",
-     "home": "세레소 오사카",
-     "away": "미토 홀리호크",
-     "win": 1.89,
-     "draw": null,
-     "lose": 1.61,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 1.89,
-     "under": 1.61,
-     "market": {
-      "marketType": "totals",
-      "marketId": "85a58bf1ad106922870f469c688e8c96",
-      "sportKey": "soccer_japan_j_league",
-      "point": 2.5,
-      "betmanPoint": 9.0,
-      "books": 11,
-      "homeEn": "Cerezo Osaka",
-      "awayEn": "Mito HollyHock",
-      "consensus": {
-       "over": 1.74,
-       "under": 2.02
-      },
-      "pinnacle": {
-       "over": null,
-       "under": null
-      },
-      "cutConsensus": {
-       "over": -0.0862,
-       "under": 0.203
-      },
-      "cutPinnacle": {
-       "over": null,
-       "under": null
-      },
-      "cutAvg": 0.0584,
-      "timeDiffSec": 0,
-      "matchedBy": "name"
-     }
-    },
-    {
-     "kickoff": "2026-12-05T15:00:00+09:00",
-     "league": "J1리그",
-     "home": "세레소 오사카",
-     "away": "미토 홀리호크",
-     "win": 1.81,
-     "draw": null,
-     "lose": 1.79,
-     "status": "2",
-     "score": null,
-     "betType": "일반 홀짝",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T15:00:00+09:00",
-     "league": "J1리그",
-     "home": "V바렌 나가사키",
-     "away": "시미즈 에스펄스",
-     "win": 2.45,
-     "draw": 3.05,
-     "lose": 2.34,
-     "status": "2",
-     "score": null,
-     "betType": "승무패",
-     "marketType": "h2h",
-     "market": {
-      "marketType": "h2h",
-      "marketId": "9909cc02529f7ec891c25cffe0c509a0",
-      "sportKey": "soccer_japan_j_league",
-      "books": 20,
-      "homeEn": "V-Varen Nagasaki",
-      "awayEn": "Shimizu S Pulse",
-      "consensus": {
-       "win": 2.765,
-       "draw": 3.125,
-       "lose": 2.53
-      },
-      "pinnacle": {
-       "win": 3.0,
-       "draw": 3.2,
-       "lose": 2.6
-      },
-      "cutConsensus": {
-       "win": 0.1139,
-       "draw": 0.024,
-       "lose": 0.0751
-      },
-      "cutPinnacle": {
-       "win": 0.1833,
-       "draw": 0.0469,
-       "lose": 0.1
-      },
-      "cutAvg": 0.071,
-      "timeDiffSec": 0,
-      "matchedBy": "name"
-     }
-    },
-    {
-     "kickoff": "2026-12-05T15:00:00+09:00",
-     "league": "J1리그",
-     "home": "V바렌 나가사키",
-     "away": "시미즈 에스펄스",
-     "win": 1.43,
-     "draw": 3.75,
-     "lose": 5.1,
-     "status": "2",
-     "score": null,
-     "betType": "일반 정수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T15:00:00+09:00",
-     "league": "J1리그",
-     "home": "V바렌 나가사키",
-     "away": "시미즈 에스펄스",
-     "win": 1.58,
-     "draw": null,
-     "lose": 1.94,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 1.58,
-     "under": 1.94,
-     "market": {
-      "marketType": "totals",
-      "marketId": "9909cc02529f7ec891c25cffe0c509a0",
-      "sportKey": "soccer_japan_j_league",
-      "point": 2.5,
-      "betmanPoint": 9.0,
-      "books": 11,
-      "homeEn": "V-Varen Nagasaki",
-      "awayEn": "Shimizu S Pulse",
-      "consensus": {
-       "over": 2.08,
-       "under": 1.68
-      },
-      "pinnacle": {
-       "over": null,
-       "under": null
-      },
-      "cutConsensus": {
-       "over": 0.2404,
-       "under": -0.1548
-      },
-      "cutPinnacle": {
-       "over": null,
-       "under": null
-      },
-      "cutAvg": 0.0428,
-      "timeDiffSec": 0,
-      "matchedBy": "name"
-     }
-    },
-    {
-     "kickoff": "2026-12-05T15:00:00+09:00",
-     "league": "J1리그",
-     "home": "V바렌 나가사키",
-     "away": "시미즈 에스펄스",
-     "win": 1.81,
-     "draw": null,
-     "lose": 1.79,
-     "status": "2",
-     "score": null,
-     "betType": "일반 홀짝",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T16:00:00+09:00",
-     "league": "WKBL",
-     "home": "KB 스타즈",
-     "away": "하나은행",
-     "win": 1.18,
-     "draw": null,
-     "lose": 3.31,
-     "status": "2",
-     "score": null,
-     "betType": "일반 승패",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T16:00:00+09:00",
-     "league": "WKBL",
-     "home": "KB 스타즈",
-     "away": "하나은행",
-     "win": 1.52,
-     "draw": 2.85,
-     "lose": 6.5,
-     "status": "2",
-     "score": null,
-     "betType": "승N패",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T16:00:00+09:00",
-     "league": "WKBL",
-     "home": "KB 스타즈",
-     "away": "하나은행",
-     "win": 1.77,
-     "draw": null,
-     "lose": 1.71,
-     "status": "2",
-     "score": null,
-     "betType": "일반 소수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T16:00:00+09:00",
-     "league": "WKBL",
-     "home": "KB 스타즈",
-     "away": "하나은행",
-     "win": 1.76,
-     "draw": null,
-     "lose": 1.72,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 1.76,
-     "under": 1.72
-    },
-    {
-     "kickoff": "2026-12-05T16:00:00+09:00",
-     "league": "WKBL",
-     "home": "KB 스타즈",
-     "away": "하나은행",
-     "win": 1.8,
-     "draw": null,
-     "lose": 1.8,
-     "status": "2",
-     "score": null,
-     "betType": "일반 홀짝",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T16:00:00+09:00",
-     "league": "KOVO여",
-     "home": "정관장 레드스파크스",
-     "away": "현대건설 힐스테이트",
-     "win": 1.73,
-     "draw": null,
-     "lose": 1.75,
-     "status": "2",
-     "score": null,
-     "betType": "일반 승패",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T16:00:00+09:00",
-     "league": "KOVO여",
-     "home": "정관장 레드스파크스",
-     "away": "현대건설 힐스테이트",
-     "win": 2.41,
-     "draw": null,
-     "lose": 1.36,
-     "status": "2",
-     "score": null,
-     "betType": "일반 세트핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T16:00:00+09:00",
-     "league": "KOVO여",
-     "home": "정관장 레드스파크스",
-     "away": "현대건설 힐스테이트",
-     "win": 1.74,
-     "draw": null,
-     "lose": 1.74,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 1.74,
-     "under": 1.74
-    },
-    {
-     "kickoff": "2026-12-05T16:00:00+09:00",
-     "league": "KOVO여",
-     "home": "정관장 레드스파크스",
-     "away": "현대건설 힐스테이트",
-     "win": 1.8,
-     "draw": null,
-     "lose": 1.8,
-     "status": "2",
-     "score": null,
-     "betType": "일반 홀짝",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T16:30:00+09:00",
-     "league": "K리그2",
-     "home": "서울 이랜드",
-     "away": "대구FC",
-     "win": 2.15,
-     "draw": 3.35,
-     "lose": 2.5,
-     "status": "2",
-     "score": null,
-     "betType": "승무패",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T16:30:00+09:00",
-     "league": "K리그2",
-     "home": "서울 이랜드",
-     "away": "대구FC",
-     "win": 4.0,
-     "draw": 3.85,
-     "lose": 1.53,
-     "status": "2",
-     "score": null,
-     "betType": "일반 정수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T16:30:00+09:00",
-     "league": "K리그2",
-     "home": "서울 이랜드",
-     "away": "대구FC",
-     "win": 1.38,
-     "draw": null,
-     "lose": 2.35,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 1.38,
-     "under": 2.35
-    },
-    {
-     "kickoff": "2026-12-05T16:30:00+09:00",
-     "league": "K리그2",
-     "home": "서울 이랜드",
-     "away": "대구FC",
-     "win": 1.8,
-     "draw": null,
-     "lose": 1.8,
-     "status": "2",
-     "score": null,
-     "betType": "일반 홀짝",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T16:30:00+09:00",
-     "league": "KBL",
-     "home": "원주DB 프로미",
-     "away": "서울SK 나이츠",
-     "win": 1.5,
-     "draw": null,
-     "lose": 2.07,
-     "status": "2",
-     "score": null,
-     "betType": "일반 승패",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T16:30:00+09:00",
-     "league": "KBL",
-     "home": "원주DB 프로미",
-     "away": "서울SK 나이츠",
-     "win": 2.09,
-     "draw": 2.65,
-     "lose": 3.25,
-     "status": "2",
-     "score": null,
-     "betType": "승N패",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T16:30:00+09:00",
-     "league": "KBL",
-     "home": "원주DB 프로미",
-     "away": "서울SK 나이츠",
-     "win": 1.7,
-     "draw": null,
-     "lose": 1.78,
-     "status": "2",
-     "score": null,
-     "betType": "일반 소수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T16:30:00+09:00",
-     "league": "KBL",
-     "home": "원주DB 프로미",
-     "away": "서울SK 나이츠",
-     "win": 1.75,
-     "draw": null,
-     "lose": 1.73,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 1.75,
-     "under": 1.73
-    },
-    {
-     "kickoff": "2026-12-05T16:30:00+09:00",
-     "league": "KBL",
-     "home": "원주DB 프로미",
-     "away": "서울SK 나이츠",
-     "win": 1.8,
-     "draw": null,
-     "lose": 1.8,
-     "status": "2",
-     "score": null,
-     "betType": "일반 홀짝",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T17:40:00+09:00",
-     "league": "A리그",
-     "home": "웨스턴시드니 원더러스",
-     "away": "퍼스 글로리",
-     "win": 1.43,
-     "draw": 4.1,
-     "lose": 4.55,
-     "status": "2",
-     "score": null,
-     "betType": "승무패",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T17:40:00+09:00",
-     "league": "A리그",
-     "home": "웨스턴시드니 원더러스",
-     "away": "퍼스 글로리",
-     "win": 2.24,
-     "draw": 3.45,
-     "lose": 2.35,
-     "status": "2",
-     "score": null,
-     "betType": "일반 정수핸디캡",
-     "marketType": "h2h"
-    },
-    {
-     "kickoff": "2026-12-05T17:40:00+09:00",
-     "league": "A리그",
-     "home": "웨스턴시드니 원더러스",
-     "away": "퍼스 글로리",
-     "win": 1.57,
-     "draw": null,
-     "lose": 1.95,
-     "status": "2",
-     "score": null,
-     "betType": "일반 언더오버",
-     "marketType": "totals",
-     "totalPoint": 9.0,
-     "over": 1.57,
-     "under": 1.95
-    },
-    {
-     "kickoff": "2026-12-05T17:40:00+09:00",
-     "league": "A리그",
-     "home": "웨스턴시드니 원더러스",
-     "away": "퍼스 글로리",
-     "win": 1.8,
-     "draw": null,
-     "lose": 1.8,
-     "status": "2",
-     "score": null,
-     "betType": "일반 홀짝",
-     "marketType": "h2h"
-    },
     {
      "kickoff": "2026-12-05T21:30:00+09:00",
      "league": "EFL챔",
@@ -2295,26 +30,26 @@
       "homeEn": "Bolton Wanderers",
       "awayEn": "Blackburn Rovers",
       "consensus": {
-       "win": 2.3,
+       "win": 2.2,
        "draw": 3.5,
-       "lose": 2.83
+       "lose": 3.05
       },
       "pinnacle": {
-       "win": 2.37,
-       "draw": 3.55,
-       "lose": 3.0
+       "win": 2.22,
+       "draw": 3.62,
+       "lose": 3.28
       },
       "cutConsensus": {
-       "win": 0.087,
+       "win": 0.0455,
        "draw": 0.0286,
-       "lose": 0.0989
+       "lose": 0.1639
       },
       "cutPinnacle": {
-       "win": 0.1139,
-       "draw": 0.0423,
-       "lose": 0.15
+       "win": 0.0541,
+       "draw": 0.0608,
+       "lose": 0.2226
       },
-      "cutAvg": 0.0715,
+      "cutAvg": 0.0793,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -2357,22 +92,22 @@
       "homeEn": "Bolton Wanderers",
       "awayEn": "Blackburn Rovers",
       "consensus": {
-       "over": 1.695,
-       "under": 2.095
+       "over": 1.685,
+       "under": 2.075
       },
       "pinnacle": {
        "over": null,
        "under": null
       },
       "cutConsensus": {
-       "over": -0.1917,
-       "under": 0.2697
+       "over": -0.1988,
+       "under": 0.2627
       },
       "cutPinnacle": {
        "over": null,
        "under": null
       },
-      "cutAvg": 0.039,
+      "cutAvg": 0.0319,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -2415,9 +150,9 @@
        "lose": 2.55
       },
       "pinnacle": {
-       "win": 2.6,
+       "win": 2.67,
        "draw": 3.6,
-       "lose": 2.68
+       "lose": 2.64
       },
       "cutConsensus": {
        "win": 0.0923,
@@ -2425,9 +160,9 @@
        "lose": 0.0588
       },
       "cutPinnacle": {
-       "win": 0.0923,
+       "win": 0.1161,
        "draw": 0.1389,
-       "lose": 0.1045
+       "lose": 0.0909
       },
       "cutAvg": 0.0798,
       "timeDiffSec": 0,
@@ -2472,22 +207,22 @@
       "homeEn": "Bristol City",
       "awayEn": "Swansea City",
       "consensus": {
-       "over": 1.82,
+       "over": 1.8,
        "under": 1.97
       },
       "pinnacle": {
-       "over": 1.83,
-       "under": 2.05
+       "over": 1.84,
+       "under": 2.06
       },
       "cutConsensus": {
-       "over": 0.033,
+       "over": 0.0222,
        "under": 0.1269
       },
       "cutPinnacle": {
-       "over": 0.0383,
-       "under": 0.161
+       "over": 0.0435,
+       "under": 0.165
       },
-      "cutAvg": 0.08,
+      "cutAvg": 0.0746,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -2525,26 +260,26 @@
       "homeEn": "Middlesbrough",
       "awayEn": "Derby County",
       "consensus": {
-       "win": 1.2,
-       "draw": 6.5,
-       "lose": 12.0
+       "win": 1.23,
+       "draw": 6.19,
+       "lose": 11.0
       },
       "pinnacle": {
-       "win": 1.23,
-       "draw": 6.81,
-       "lose": 11.41
+       "win": 1.26,
+       "draw": 6.56,
+       "lose": 10.88
       },
       "cutConsensus": {
-       "win": 0.025,
-       "draw": 0.1846,
-       "lose": 0.3
+       "win": 0.0488,
+       "draw": 0.1438,
+       "lose": 0.2364
       },
       "cutPinnacle": {
-       "win": 0.0488,
-       "draw": 0.2217,
-       "lose": 0.2638
+       "win": 0.0714,
+       "draw": 0.1921,
+       "lose": 0.2279
       },
-      "cutAvg": 0.1699,
+      "cutAvg": 0.143,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -2554,9 +289,9 @@
      "league": "EFL챔",
      "home": "미들즈브러",
      "away": "더비 카운티",
-     "win": 1.64,
-     "draw": 3.55,
-     "lose": 3.7,
+     "win": 1.55,
+     "draw": 3.7,
+     "lose": 4.05,
      "status": "2",
      "score": null,
      "betType": "일반 정수핸디캡",
@@ -2613,7 +348,7 @@
       "homeEn": "Middlesbrough",
       "awayEn": "Derby County",
       "consensus": {
-       "over": 2.03,
+       "over": 2.05,
        "under": 1.72
       },
       "pinnacle": {
@@ -2621,14 +356,14 @@
        "under": null
       },
       "cutConsensus": {
-       "over": 0.2217,
+       "over": 0.2293,
        "under": -0.1279
       },
       "cutPinnacle": {
        "over": null,
        "under": null
       },
-      "cutAvg": 0.0469,
+      "cutAvg": 0.0507,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -2666,26 +401,26 @@
       "homeEn": "Watford",
       "awayEn": "Millwall",
       "consensus": {
-       "win": 2.955,
+       "win": 3.1,
        "draw": 3.4,
-       "lose": 2.29
+       "lose": 2.24
       },
       "pinnacle": {
-       "win": 3.15,
-       "draw": 3.49,
-       "lose": 2.31
+       "win": 3.28,
+       "draw": 3.53,
+       "lose": 2.26
       },
       "cutConsensus": {
-       "win": 0.1201,
+       "win": 0.1613,
        "draw": 0.0294,
-       "lose": 0.083
+       "lose": 0.0625
       },
       "cutPinnacle": {
-       "win": 0.1746,
-       "draw": 0.0544,
-       "lose": 0.0909
+       "win": 0.2073,
+       "draw": 0.0652,
+       "lose": 0.0708
       },
-      "cutAvg": 0.0775,
+      "cutAvg": 0.0844,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -2728,22 +463,22 @@
       "homeEn": "Watford",
       "awayEn": "Millwall",
       "consensus": {
-       "over": 1.78,
-       "under": 1.95
+       "over": 1.81,
+       "under": 1.96
       },
       "pinnacle": {
-       "over": 1.85,
-       "under": 2.02
+       "over": 1.84,
+       "under": 2.06
       },
       "cutConsensus": {
-       "over": -0.0393,
-       "under": 0.159
+       "over": -0.0221,
+       "under": 0.1633
       },
       "cutPinnacle": {
-       "over": 0.0,
-       "under": 0.1881
+       "over": -0.0054,
+       "under": 0.2039
       },
-      "cutAvg": 0.0599,
+      "cutAvg": 0.0706,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -2766,9 +501,9 @@
      "league": "EPL",
      "home": "첼시",
      "away": "리버풀",
-     "win": 2.8,
-     "draw": 3.65,
-     "lose": 1.88,
+     "win": 3.0,
+     "draw": 3.55,
+     "lose": 1.83,
      "status": "2",
      "score": null,
      "betType": "승무패",
@@ -2779,9 +514,9 @@
      "league": "EPL",
      "home": "첼시",
      "away": "리버풀",
-     "win": 1.66,
-     "draw": 3.75,
-     "lose": 3.4,
+     "win": 1.71,
+     "draw": 3.6,
+     "lose": 3.35,
      "status": "2",
      "score": null,
      "betType": "일반 정수핸디캡",
@@ -2834,9 +569,9 @@
      "league": "라리가",
      "home": "라싱 산탄데르",
      "away": "데포르티보 아코루냐",
-     "win": 2.11,
+     "win": 2.05,
      "draw": 3.55,
-     "lose": 2.45,
+     "lose": 2.55,
      "status": "2",
      "score": null,
      "betType": "승무패",
@@ -2849,26 +584,26 @@
       "homeEn": "Real Racing Club de Santander",
       "awayEn": "Deportivo La Coruña",
       "consensus": {
-       "win": 2.35,
-       "draw": 3.7,
-       "lose": 2.825
+       "win": 2.31,
+       "draw": 3.675,
+       "lose": 2.9
       },
       "pinnacle": {
-       "win": 2.41,
-       "draw": 3.75,
-       "lose": 2.87
+       "win": 2.35,
+       "draw": 3.76,
+       "lose": 3.01
       },
       "cutConsensus": {
-       "win": 0.1021,
-       "draw": 0.0405,
-       "lose": 0.1327
+       "win": 0.1126,
+       "draw": 0.034,
+       "lose": 0.1207
       },
       "cutPinnacle": {
-       "win": 0.1245,
-       "draw": 0.0533,
-       "lose": 0.1463
+       "win": 0.1277,
+       "draw": 0.0559,
+       "lose": 0.1528
       },
-      "cutAvg": 0.0918,
+      "cutAvg": 0.0891,
       "timeDiffSec": 0,
       "matchedBy": "time"
      }
@@ -2878,9 +613,9 @@
      "league": "라리가",
      "home": "라싱 산탄데르",
      "away": "데포르티보 아코루냐",
-     "win": 3.95,
-     "draw": 3.9,
-     "lose": 1.53,
+     "win": 3.85,
+     "draw": 3.7,
+     "lose": 1.58,
      "status": "2",
      "score": null,
      "betType": "일반 정수핸디캡",
@@ -2911,22 +646,22 @@
       "homeEn": "Real Racing Club de Santander",
       "awayEn": "Deportivo La Coruña",
       "consensus": {
-       "over": 2.3,
-       "under": 1.57
+       "over": 2.255,
+       "under": 1.62
       },
       "pinnacle": {
        "over": null,
        "under": null
       },
       "cutConsensus": {
-       "over": 0.3435,
-       "under": -0.3057
+       "over": 0.3304,
+       "under": -0.2654
       },
       "cutPinnacle": {
        "over": null,
        "under": null
       },
-      "cutAvg": 0.0189,
+      "cutAvg": 0.0325,
       "timeDiffSec": 0,
       "matchedBy": "time"
      }
@@ -2962,9 +697,9 @@
      "league": "세리에A",
      "home": "AC몬차",
      "away": "코모1907",
-     "win": 2.85,
-     "draw": 3.45,
-     "lose": 1.92,
+     "win": 2.7,
+     "draw": 3.55,
+     "lose": 1.96,
      "status": "2",
      "score": null,
      "betType": "일반 정수핸디캡",
@@ -3043,16 +778,16 @@
      "league": "분데스리",
      "home": "RB라이프치히",
      "away": "FSV마인츠05",
-     "win": 1.88,
+     "win": 1.73,
      "draw": null,
-     "lose": 1.62,
+     "lose": 1.75,
      "status": "2",
      "score": null,
      "betType": "일반 언더오버",
      "marketType": "totals",
      "totalPoint": 9.0,
-     "over": 1.88,
-     "under": 1.62
+     "over": 1.73,
+     "under": 1.75
     },
     {
      "kickoff": "2026-12-05T23:30:00+09:00",
@@ -3153,9 +888,9 @@
      "league": "분데스리",
      "home": "SC프라이부르크",
      "away": "TSG1899 호펜하임",
-     "win": 1.7,
-     "draw": 3.7,
-     "lose": 3.3,
+     "win": 1.65,
+     "draw": 3.75,
+     "lose": 3.45,
      "status": "2",
      "score": null,
      "betType": "승무패",
@@ -3166,9 +901,9 @@
      "league": "분데스리",
      "home": "SC프라이부르크",
      "away": "TSG1899 호펜하임",
-     "win": 2.9,
-     "draw": 3.55,
-     "lose": 1.86,
+     "win": 2.8,
+     "draw": 3.5,
+     "lose": 1.92,
      "status": "2",
      "score": null,
      "betType": "일반 정수핸디캡",
@@ -3179,9 +914,9 @@
      "league": "분데스리",
      "home": "SC프라이부르크",
      "away": "TSG1899 호펜하임",
-     "win": 5.7,
-     "draw": 5.0,
-     "lose": 1.27,
+     "win": 5.2,
+     "draw": 4.85,
+     "lose": 1.31,
      "status": "2",
      "score": null,
      "betType": "일반 정수핸디캡",
@@ -3427,26 +1162,26 @@
       "homeEn": "Charlton Athletic",
       "awayEn": "Birmingham City",
       "consensus": {
-       "win": 3.91,
-       "draw": 3.48,
-       "lose": 1.88
+       "win": 3.72,
+       "draw": 3.51,
+       "lose": 1.9
       },
       "pinnacle": {
-       "win": 4.08,
+       "win": 3.85,
        "draw": 3.7,
-       "lose": 1.92
+       "lose": 1.99
       },
       "cutConsensus": {
-       "win": 0.1176,
-       "draw": 0.0374,
-       "lose": 0.0745
+       "win": 0.0726,
+       "draw": 0.0456,
+       "lose": 0.0842
       },
       "cutPinnacle": {
-       "win": 0.1544,
+       "win": 0.1039,
        "draw": 0.0946,
-       "lose": 0.0938
+       "lose": 0.1256
       },
-      "cutAvg": 0.0765,
+      "cutAvg": 0.0675,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -3485,26 +1220,26 @@
       "sportKey": "soccer_efl_champ",
       "point": 2.5,
       "betmanPoint": 9.0,
-      "books": 15,
+      "books": 13,
       "homeEn": "Charlton Athletic",
       "awayEn": "Birmingham City",
       "consensus": {
-       "over": 1.89,
-       "under": 1.87
+       "over": 1.75,
+       "under": 2.02
       },
       "pinnacle": {
-       "over": 1.97,
-       "under": 1.9
+       "over": null,
+       "under": null
       },
       "cutConsensus": {
-       "over": 0.0688,
-       "under": 0.0802
+       "over": -0.0057,
+       "under": 0.1485
       },
       "cutPinnacle": {
-       "over": 0.1066,
-       "under": 0.0947
+       "over": null,
+       "under": null
       },
-      "cutAvg": 0.0745,
+      "cutAvg": 0.0714,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -3542,26 +1277,26 @@
       "homeEn": "Norwich City",
       "awayEn": "Wrexham AFC",
       "consensus": {
-       "win": 1.75,
-       "draw": 3.75,
+       "win": 1.76,
+       "draw": 3.7,
        "lose": 4.3
       },
       "pinnacle": {
-       "win": 1.78,
-       "draw": 3.87,
-       "lose": 4.55
+       "win": 1.79,
+       "draw": 3.9,
+       "lose": 4.56
       },
       "cutConsensus": {
-       "win": 0.0571,
-       "draw": 0.0667,
+       "win": 0.0625,
+       "draw": 0.0541,
        "lose": 0.1395
       },
       "cutPinnacle": {
-       "win": 0.073,
-       "draw": 0.0956,
-       "lose": 0.1868
+       "win": 0.0782,
+       "draw": 0.1026,
+       "lose": 0.1886
       },
-      "cutAvg": 0.0878,
+      "cutAvg": 0.0854,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -3609,7 +1344,7 @@
       },
       "pinnacle": {
        "over": 1.85,
-       "under": 2.03
+       "under": 2.05
       },
       "cutConsensus": {
        "over": -0.08,
@@ -3617,7 +1352,7 @@
       },
       "cutPinnacle": {
        "over": -0.0216,
-       "under": 0.2069
+       "under": 0.2146
       },
       "cutAvg": 0.0595,
       "timeDiffSec": 0,
@@ -3657,26 +1392,26 @@
       "homeEn": "Portsmouth",
       "awayEn": "West Bromwich Albion",
       "consensus": {
-       "win": 3.25,
-       "draw": 3.22,
-       "lose": 2.18
+       "win": 3.4,
+       "draw": 3.25,
+       "lose": 2.12
       },
       "pinnacle": {
-       "win": 3.56,
-       "draw": 3.33,
-       "lose": 2.2
+       "win": 3.74,
+       "draw": 3.35,
+       "lose": 2.15
       },
       "cutConsensus": {
-       "win": 0.1385,
-       "draw": 0.0373,
-       "lose": 0.0505
+       "win": 0.1765,
+       "draw": 0.0462,
+       "lose": 0.0236
       },
       "cutPinnacle": {
-       "win": 0.2135,
-       "draw": 0.0691,
-       "lose": 0.0591
+       "win": 0.2513,
+       "draw": 0.0746,
+       "lose": 0.0372
       },
-      "cutAvg": 0.0754,
+      "cutAvg": 0.0821,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -3772,26 +1507,26 @@
       "homeEn": "Stoke City",
       "awayEn": "Queens Park Rangers",
       "consensus": {
-       "win": 2.48,
+       "win": 2.61,
        "draw": 3.0,
-       "lose": 2.9
+       "lose": 2.8
       },
       "pinnacle": {
-       "win": 2.78,
-       "draw": 2.98,
-       "lose": 2.95
+       "win": 2.77,
+       "draw": 3.05,
+       "lose": 2.93
       },
       "cutConsensus": {
-       "win": 0.1129,
+       "win": 0.1571,
        "draw": -0.0333,
-       "lose": 0.1034
+       "lose": 0.0714
       },
       "cutPinnacle": {
-       "win": 0.2086,
-       "draw": -0.0403,
-       "lose": 0.1186
+       "win": 0.2058,
+       "draw": -0.0164,
+       "lose": 0.1126
       },
-      "cutAvg": 0.061,
+      "cutAvg": 0.0651,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -3835,7 +1570,7 @@
       "awayEn": "Queens Park Rangers",
       "consensus": {
        "over": 2.12,
-       "under": 1.665
+       "under": 1.66
       },
       "pinnacle": {
        "over": null,
@@ -3843,13 +1578,13 @@
       },
       "cutConsensus": {
        "over": 0.2264,
-       "under": -0.1111
+       "under": -0.1145
       },
       "cutPinnacle": {
        "over": null,
        "under": null
       },
-      "cutAvg": 0.0576,
+      "cutAvg": 0.0559,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -3887,26 +1622,26 @@
       "homeEn": "Wolverhampton Wanderers",
       "awayEn": "Southampton",
       "consensus": {
-       "win": 1.76,
-       "draw": 3.85,
-       "lose": 4.2
+       "win": 1.71,
+       "draw": 3.94,
+       "lose": 4.4
       },
       "pinnacle": {
-       "win": 1.78,
-       "draw": 4.11,
-       "lose": 4.3
+       "win": 1.74,
+       "draw": 4.2,
+       "lose": 4.57
       },
       "cutConsensus": {
-       "win": 0.0398,
-       "draw": 0.0909,
-       "lose": 0.1667
+       "win": 0.0117,
+       "draw": 0.1117,
+       "lose": 0.2045
       },
       "cutPinnacle": {
-       "win": 0.0506,
-       "draw": 0.1484,
-       "lose": 0.186
+       "win": 0.0287,
+       "draw": 0.1667,
+       "lose": 0.2341
       },
-      "cutAvg": 0.0991,
+      "cutAvg": 0.1093,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -3945,26 +1680,26 @@
       "sportKey": "soccer_efl_champ",
       "point": 2.5,
       "betmanPoint": 9.0,
-      "books": 13,
+      "books": 12,
       "homeEn": "Wolverhampton Wanderers",
       "awayEn": "Southampton",
       "consensus": {
-       "over": 1.68,
-       "under": 2.1
+       "over": 1.65,
+       "under": 2.14
       },
       "pinnacle": {
        "over": null,
        "under": null
       },
       "cutConsensus": {
-       "over": -0.1429,
-       "under": 0.2429
+       "over": -0.1636,
+       "under": 0.257
       },
       "cutPinnacle": {
        "over": null,
        "under": null
       },
-      "cutAvg": 0.05,
+      "cutAvg": 0.0467,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -4274,26 +2009,26 @@
       "homeEn": "Rayo Vallecano",
       "awayEn": "Levante",
       "consensus": {
-       "win": 1.755,
-       "draw": 3.825,
-       "lose": 4.38
+       "win": 1.775,
+       "draw": 3.875,
+       "lose": 4.33
       },
       "pinnacle": {
        "win": 1.81,
-       "draw": 3.9,
-       "lose": 4.49
+       "draw": 3.93,
+       "lose": 4.51
       },
       "cutConsensus": {
-       "win": 0.0655,
-       "draw": 0.0719,
-       "lose": 0.1553
+       "win": 0.0761,
+       "draw": 0.0839,
+       "lose": 0.1455
       },
       "cutPinnacle": {
        "win": 0.0939,
-       "draw": 0.0897,
-       "lose": 0.1759
+       "draw": 0.0967,
+       "lose": 0.1796
       },
-      "cutAvg": 0.0976,
+      "cutAvg": 0.1018,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -4332,26 +2067,26 @@
       "sportKey": "soccer_spain_la_liga",
       "point": 2.5,
       "betmanPoint": 9.0,
-      "books": 12,
+      "books": 11,
       "homeEn": "Rayo Vallecano",
       "awayEn": "Levante",
       "consensus": {
-       "over": 1.715,
-       "under": 2.115
+       "over": 1.68,
+       "under": 2.16
       },
       "pinnacle": {
        "over": null,
        "under": null
       },
       "cutConsensus": {
-       "over": -0.1312,
-       "under": 0.253
+       "over": -0.1548,
+       "under": 0.2685
       },
       "cutPinnacle": {
        "over": null,
        "under": null
       },
-      "cutAvg": 0.0609,
+      "cutAvg": 0.0569,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -4389,26 +2124,26 @@
       "homeEn": "Willem II",
       "awayEn": "Feyenoord",
       "consensus": {
-       "win": 10.62,
+       "win": 11.0,
        "draw": 6.65,
-       "lose": 1.21
+       "lose": 1.2
       },
       "pinnacle": {
-       "win": 10.62,
-       "draw": 7.31,
-       "lose": 1.23
+       "win": 11.41,
+       "draw": 7.45,
+       "lose": 1.22
       },
       "cutConsensus": {
-       "win": 0.1902,
+       "win": 0.2182,
        "draw": 0.1128,
-       "lose": 0.0579
+       "lose": 0.05
       },
       "cutPinnacle": {
-       "win": 0.1902,
-       "draw": 0.1929,
-       "lose": 0.0732
+       "win": 0.2463,
+       "draw": 0.2081,
+       "lose": 0.0656
       },
-      "cutAvg": 0.1203,
+      "cutAvg": 0.127,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -4473,26 +2208,26 @@
       "sportKey": "soccer_netherlands_eredivisie",
       "point": 3.5,
       "betmanPoint": 9.0,
-      "books": 13,
+      "books": 12,
       "homeEn": "Willem II",
       "awayEn": "Feyenoord",
       "consensus": {
-       "over": 1.87,
-       "under": 1.89
+       "over": 1.905,
+       "under": 1.855
       },
       "pinnacle": {
-       "over": 1.98,
-       "under": 1.88
+       "over": null,
+       "under": null
       },
       "cutConsensus": {
-       "over": 0.0428,
-       "under": 0.1058
+       "over": 0.0604,
+       "under": 0.0889
       },
       "cutPinnacle": {
-       "over": 0.096,
-       "under": 0.1011
+       "over": null,
+       "under": null
       },
-      "cutAvg": 0.0743,
+      "cutAvg": 0.0747,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -4745,9 +2480,9 @@
      "league": "라리가",
      "home": "비야레알",
      "away": "레알 소시에다드",
-     "win": 1.72,
-     "draw": 3.7,
-     "lose": 3.2,
+     "win": 1.88,
+     "draw": 3.65,
+     "lose": 2.8,
      "status": "2",
      "score": null,
      "betType": "승무패",
@@ -4760,26 +2495,26 @@
       "homeEn": "Villarreal",
       "awayEn": "Real Sociedad",
       "consensus": {
-       "win": 1.87,
-       "draw": 4.1,
-       "lose": 3.6
+       "win": 1.99,
+       "draw": 4.015,
+       "lose": 3.3
       },
       "pinnacle": {
-       "win": 1.92,
-       "draw": 4.29,
-       "lose": 3.59
+       "win": 2.08,
+       "draw": 4.13,
+       "lose": 3.32
       },
       "cutConsensus": {
-       "win": 0.0802,
-       "draw": 0.0976,
-       "lose": 0.1111
+       "win": 0.0553,
+       "draw": 0.0909,
+       "lose": 0.1515
       },
       "cutPinnacle": {
-       "win": 0.1042,
-       "draw": 0.1375,
-       "lose": 0.1086
+       "win": 0.0962,
+       "draw": 0.1162,
+       "lose": 0.1566
       },
-      "cutAvg": 0.0963,
+      "cutAvg": 0.0992,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -4789,9 +2524,9 @@
      "league": "라리가",
      "home": "비야레알",
      "away": "레알 소시에다드",
-     "win": 2.9,
+     "win": 3.3,
      "draw": 3.7,
-     "lose": 1.83,
+     "lose": 1.7,
      "status": "2",
      "score": null,
      "betType": "일반 정수핸디캡",
@@ -4822,22 +2557,22 @@
       "homeEn": "Villarreal",
       "awayEn": "Real Sociedad",
       "consensus": {
-       "over": 1.99,
-       "under": 1.81
+       "over": 2.01,
+       "under": 1.79
       },
       "pinnacle": {
        "over": null,
        "under": null
       },
       "cutConsensus": {
-       "over": 0.1608,
-       "under": -0.0055
+       "over": 0.1692,
+       "under": -0.0168
       },
       "cutPinnacle": {
        "over": null,
        "under": null
       },
-      "cutAvg": 0.0776,
+      "cutAvg": 0.0762,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -4943,26 +2678,26 @@
       "homeEn": "Sparta Rotterdam",
       "awayEn": "NEC Nijmegen",
       "consensus": {
-       "win": 3.25,
+       "win": 2.85,
        "draw": 3.95,
-       "lose": 1.99
+       "lose": 2.16
       },
       "pinnacle": {
-       "win": 3.27,
-       "draw": 4.3,
-       "lose": 2.0
+       "win": 3.02,
+       "draw": 4.17,
+       "lose": 2.17
       },
       "cutConsensus": {
-       "win": 0.1846,
+       "win": 0.0702,
        "draw": 0.0506,
-       "lose": 0.0302
+       "lose": 0.1065
       },
       "cutPinnacle": {
-       "win": 0.1896,
-       "draw": 0.1279,
-       "lose": 0.035
+       "win": 0.1225,
+       "draw": 0.1007,
+       "lose": 0.1106
       },
-      "cutAvg": 0.0885,
+      "cutAvg": 0.0758,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -5005,20 +2740,20 @@
       "homeEn": "Sparta Rotterdam",
       "awayEn": "NEC Nijmegen",
       "consensus": {
-       "over": 1.98,
-       "under": 1.79
+       "over": 1.93,
+       "under": 1.83
       },
       "pinnacle": {
-       "over": 2.01,
-       "under": 1.86
+       "over": 1.93,
+       "under": 1.95
       },
       "cutConsensus": {
-       "over": 0.1515,
-       "under": -0.0056
+       "over": 0.1295,
+       "under": 0.0164
       },
       "cutPinnacle": {
-       "over": 0.1642,
-       "under": 0.0323
+       "over": 0.1295,
+       "under": 0.0769
       },
       "cutAvg": 0.073,
       "timeDiffSec": 0,
@@ -5058,26 +2793,26 @@
       "homeEn": "AZ Alkmaar",
       "awayEn": "PSV Eindhoven",
       "consensus": {
-       "win": 2.65,
+       "win": 2.85,
        "draw": 3.85,
-       "lose": 2.34
+       "lose": 2.2
       },
       "pinnacle": {
-       "win": 2.72,
-       "draw": 3.98,
-       "lose": 2.4
+       "win": 3.0,
+       "draw": 4.01,
+       "lose": 2.23
       },
       "cutConsensus": {
-       "win": 0.0755,
+       "win": 0.1404,
        "draw": 0.039,
-       "lose": 0.1197
+       "lose": 0.0636
       },
       "cutPinnacle": {
-       "win": 0.0993,
-       "draw": 0.0704,
-       "lose": 0.1417
+       "win": 0.1833,
+       "draw": 0.0773,
+       "lose": 0.0762
       },
-      "cutAvg": 0.0781,
+      "cutAvg": 0.081,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -5120,22 +2855,22 @@
       "homeEn": "AZ Alkmaar",
       "awayEn": "PSV Eindhoven",
       "consensus": {
-       "over": 1.87,
-       "under": 1.88
+       "over": 1.9,
+       "under": 1.87
       },
       "pinnacle": {
        "over": 2.0,
-       "under": 1.88
+       "under": 1.89
       },
       "cutConsensus": {
-       "over": 0.0428,
-       "under": 0.1011
+       "over": 0.0579,
+       "under": 0.0963
       },
       "cutPinnacle": {
        "over": 0.105,
-       "under": 0.1011
+       "under": 0.1058
       },
-      "cutAvg": 0.072,
+      "cutAvg": 0.0771,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -5620,26 +3355,26 @@
       "homeEn": "Barcelona",
       "awayEn": "Celta Vigo",
       "consensus": {
-       "win": 1.15,
-       "draw": 9.0,
-       "lose": 13.41
+       "win": 1.18,
+       "draw": 8.0,
+       "lose": 13.575
       },
       "pinnacle": {
-       "win": 1.16,
-       "draw": 9.59,
-       "lose": 13.57
+       "win": 1.2,
+       "draw": 8.16,
+       "lose": 12.89
       },
       "cutConsensus": {
-       "win": 0.0522,
-       "draw": 0.2778,
-       "lose": 0.1797
+       "win": 0.0763,
+       "draw": 0.1875,
+       "lose": 0.1897
       },
       "cutPinnacle": {
-       "win": 0.0603,
-       "draw": 0.3222,
-       "lose": 0.1894
+       "win": 0.0917,
+       "draw": 0.2034,
+       "lose": 0.1466
       },
-      "cutAvg": 0.1699,
+      "cutAvg": 0.1512,
       "timeDiffSec": 0,
       "matchedBy": "time"
      }
@@ -5650,8 +3385,8 @@
      "home": "바르셀로나",
      "away": "RC셀타데비고",
      "win": 1.41,
-     "draw": 4.1,
-     "lose": 4.75,
+     "draw": 4.4,
+     "lose": 4.4,
      "status": "2",
      "score": null,
      "betType": "일반 정수핸디캡",
@@ -5662,9 +3397,9 @@
      "league": "라리가",
      "home": "바르셀로나",
      "away": "RC셀타데비고",
-     "win": 1.96,
-     "draw": 3.75,
-     "lose": 2.6,
+     "win": 1.98,
+     "draw": 4.0,
+     "lose": 2.45,
      "status": "2",
      "score": null,
      "betType": "일반 정수핸디캡",
@@ -5688,42 +3423,42 @@
      "league": "라리가",
      "home": "바르셀로나",
      "away": "RC셀타데비고",
-     "win": 2.0,
+     "win": 1.82,
      "draw": null,
-     "lose": 1.54,
+     "lose": 1.67,
      "status": "2",
      "score": null,
      "betType": "일반 언더오버",
      "marketType": "totals",
      "totalPoint": 9.0,
-     "over": 2.0,
-     "under": 1.54,
+     "over": 1.82,
+     "under": 1.67,
      "market": {
       "marketType": "totals",
       "marketId": "a6378d2226c38068085412dcfe6ed2c9",
       "sportKey": "soccer_spain_la_liga",
       "point": 3.5,
       "betmanPoint": 9.0,
-      "books": 7,
+      "books": 12,
       "homeEn": "Barcelona",
       "awayEn": "Celta Vigo",
       "consensus": {
-       "over": 1.66,
-       "under": 2.17
+       "over": 1.925,
+       "under": 1.91
       },
       "pinnacle": {
-       "over": null,
-       "under": null
+       "over": 2.03,
+       "under": 1.87
       },
       "cutConsensus": {
-       "over": -0.2048,
-       "under": 0.2903
+       "over": 0.0545,
+       "under": 0.1257
       },
       "cutPinnacle": {
-       "over": null,
-       "under": null
+       "over": 0.1034,
+       "under": 0.107
       },
-      "cutAvg": 0.0427,
+      "cutAvg": 0.0901,
       "timeDiffSec": 0,
       "matchedBy": "time"
      }
@@ -5761,26 +3496,26 @@
       "homeEn": "Fortuna Sittard",
       "awayEn": "FC Zwolle",
       "consensus": {
-       "win": 2.16,
+       "win": 2.25,
        "draw": 3.5,
-       "lose": 3.13
+       "lose": 2.95
       },
       "pinnacle": {
-       "win": 2.19,
-       "draw": 3.63,
-       "lose": 3.29
+       "win": 2.39,
+       "draw": 3.6,
+       "lose": 3.0
       },
       "cutConsensus": {
-       "win": 0.1065,
+       "win": 0.1422,
        "draw": 0.0286,
-       "lose": 0.0895
+       "lose": 0.0339
       },
       "cutPinnacle": {
-       "win": 0.1187,
-       "draw": 0.0634,
-       "lose": 0.1337
+       "win": 0.1925,
+       "draw": 0.0556,
+       "lose": 0.05
       },
-      "cutAvg": 0.0749,
+      "cutAvg": 0.0682,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -5823,22 +3558,22 @@
       "homeEn": "Fortuna Sittard",
       "awayEn": "FC Zwolle",
       "consensus": {
-       "over": 1.65,
-       "under": 2.2
+       "over": 1.68,
+       "under": 2.12
       },
       "pinnacle": {
        "over": null,
        "under": null
       },
       "cutConsensus": {
-       "over": -0.2303,
-       "under": 0.3091
+       "over": -0.2083,
+       "under": 0.283
       },
       "cutPinnacle": {
        "over": null,
        "under": null
       },
-      "cutAvg": 0.0394,
+      "cutAvg": 0.0373,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -5876,26 +3611,26 @@
       "homeEn": "New England Revolution",
       "awayEn": "Columbus Crew SC",
       "consensus": {
-       "win": 2.4,
-       "draw": 3.405,
-       "lose": 2.8
+       "win": 2.525,
+       "draw": 3.385,
+       "lose": 2.715
       },
       "pinnacle": {
-       "win": 2.5,
-       "draw": 3.41,
-       "lose": 2.83
+       "win": 2.65,
+       "draw": 3.39,
+       "lose": 2.75
       },
       "cutConsensus": {
-       "win": 0.0958,
-       "draw": -0.0279,
-       "lose": 0.1429
+       "win": 0.1406,
+       "draw": -0.034,
+       "lose": 0.116
       },
       "cutPinnacle": {
-       "win": 0.132,
-       "draw": -0.0264,
-       "lose": 0.1519
+       "win": 0.1811,
+       "draw": -0.0324,
+       "lose": 0.1273
       },
-      "cutAvg": 0.0703,
+      "cutAvg": 0.0742,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -5934,26 +3669,26 @@
       "sportKey": "soccer_usa_mls",
       "point": 2.5,
       "betmanPoint": 9.0,
-      "books": 12,
+      "books": 13,
       "homeEn": "New England Revolution",
       "awayEn": "Columbus Crew SC",
       "consensus": {
-       "over": 1.63,
-       "under": 2.19
+       "over": 1.68,
+       "under": 2.13
       },
       "pinnacle": {
        "over": null,
        "under": null
       },
       "cutConsensus": {
-       "over": 0.1043,
-       "under": 0.0183
+       "over": 0.131,
+       "under": -0.0094
       },
       "cutPinnacle": {
        "over": null,
        "under": null
       },
-      "cutAvg": 0.0613,
+      "cutAvg": 0.0608,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -5963,6 +3698,121 @@
      "league": "MLS",
      "home": "뉴잉글랜드 레벌루션",
      "away": "콜럼버스 크루",
+     "win": 1.8,
+     "draw": null,
+     "lose": 1.8,
+     "status": "2",
+     "score": null,
+     "betType": "일반 홀짝",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-06T09:30:00+09:00",
+     "league": "NBA",
+     "home": "디트로이트 피스톤스",
+     "away": "보스턴 셀틱스",
+     "win": 2.25,
+     "draw": null,
+     "lose": 1.42,
+     "status": "2",
+     "score": null,
+     "betType": "일반 승패",
+     "marketType": "h2h",
+     "market": {
+      "marketType": "h2h",
+      "marketId": "660e53501179ad96e6e960f9b259529e",
+      "sportKey": "basketball_nba",
+      "books": 23,
+      "homeEn": "Detroit Pistons",
+      "awayEn": "Boston Celtics",
+      "consensus": {
+       "win": 2.73,
+       "draw": null,
+       "lose": 1.48
+      },
+      "pinnacle": {
+       "win": 2.76,
+       "draw": null,
+       "lose": 1.5
+      },
+      "cutConsensus": {
+       "win": 0.1758,
+       "draw": null,
+       "lose": 0.0405
+      },
+      "cutPinnacle": {
+       "win": 0.1848,
+       "draw": null,
+       "lose": 0.0533
+      },
+      "cutAvg": 0.1082,
+      "timeDiffSec": 600,
+      "matchedBy": "time"
+     }
+    },
+    {
+     "kickoff": "2026-12-06T09:30:00+09:00",
+     "league": "NBA",
+     "home": "디트로이트 피스톤스",
+     "away": "보스턴 셀틱스",
+     "win": 1.79,
+     "draw": null,
+     "lose": 1.69,
+     "status": "2",
+     "score": null,
+     "betType": "일반 소수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-06T09:30:00+09:00",
+     "league": "NBA",
+     "home": "디트로이트 피스톤스",
+     "away": "보스턴 셀틱스",
+     "win": 1.76,
+     "draw": null,
+     "lose": 1.72,
+     "status": "2",
+     "score": null,
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.76,
+     "under": 1.72,
+     "market": {
+      "marketType": "totals",
+      "marketId": "660e53501179ad96e6e960f9b259529e",
+      "sportKey": "basketball_nba",
+      "point": 206.5,
+      "betmanPoint": 9.0,
+      "books": 11,
+      "homeEn": "Detroit Pistons",
+      "awayEn": "Boston Celtics",
+      "consensus": {
+       "over": 1.9,
+       "under": 1.91
+      },
+      "pinnacle": {
+       "over": null,
+       "under": null
+      },
+      "cutConsensus": {
+       "over": 0.0737,
+       "under": 0.0995
+      },
+      "cutPinnacle": {
+       "over": null,
+       "under": null
+      },
+      "cutAvg": 0.0866,
+      "timeDiffSec": 600,
+      "matchedBy": "time"
+     }
+    },
+    {
+     "kickoff": "2026-12-06T09:30:00+09:00",
+     "league": "NBA",
+     "home": "디트로이트 피스톤스",
+     "away": "보스턴 셀틱스",
      "win": 1.8,
      "draw": null,
      "lose": 1.8,
@@ -6027,6 +3877,121 @@
      "marketType": "h2h"
     },
     {
+     "kickoff": "2026-12-06T12:00:00+09:00",
+     "league": "NBA",
+     "home": "포틀랜드 트레일블레이저스",
+     "away": "멤피스 그리즐리스",
+     "win": 1.46,
+     "draw": null,
+     "lose": 2.15,
+     "status": "2",
+     "score": null,
+     "betType": "일반 승패",
+     "marketType": "h2h",
+     "market": {
+      "marketType": "h2h",
+      "marketId": "c831f17ecf92e2899770e70dd077daad",
+      "sportKey": "basketball_nba",
+      "books": 23,
+      "homeEn": "Portland Trail Blazers",
+      "awayEn": "Memphis Grizzlies",
+      "consensus": {
+       "win": 1.56,
+       "draw": null,
+       "lose": 2.45
+      },
+      "pinnacle": {
+       "win": 1.58,
+       "draw": null,
+       "lose": 2.49
+      },
+      "cutConsensus": {
+       "win": 0.0641,
+       "draw": null,
+       "lose": 0.1224
+      },
+      "cutPinnacle": {
+       "win": 0.0759,
+       "draw": null,
+       "lose": 0.1365
+      },
+      "cutAvg": 0.0932,
+      "timeDiffSec": 600,
+      "matchedBy": "time"
+     }
+    },
+    {
+     "kickoff": "2026-12-06T12:00:00+09:00",
+     "league": "NBA",
+     "home": "포틀랜드 트레일블레이저스",
+     "away": "멤피스 그리즐리스",
+     "win": 1.74,
+     "draw": null,
+     "lose": 1.74,
+     "status": "2",
+     "score": null,
+     "betType": "일반 소수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-06T12:00:00+09:00",
+     "league": "NBA",
+     "home": "포틀랜드 트레일블레이저스",
+     "away": "멤피스 그리즐리스",
+     "win": 1.71,
+     "draw": null,
+     "lose": 1.77,
+     "status": "2",
+     "score": null,
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.71,
+     "under": 1.77,
+     "market": {
+      "marketType": "totals",
+      "marketId": "c831f17ecf92e2899770e70dd077daad",
+      "sportKey": "basketball_nba",
+      "point": 224.5,
+      "betmanPoint": 9.0,
+      "books": 6,
+      "homeEn": "Portland Trail Blazers",
+      "awayEn": "Memphis Grizzlies",
+      "consensus": {
+       "over": 1.91,
+       "under": 1.905
+      },
+      "pinnacle": {
+       "over": null,
+       "under": null
+      },
+      "cutConsensus": {
+       "over": 0.1047,
+       "under": 0.0709
+      },
+      "cutPinnacle": {
+       "over": null,
+       "under": null
+      },
+      "cutAvg": 0.0878,
+      "timeDiffSec": 600,
+      "matchedBy": "time"
+     }
+    },
+    {
+     "kickoff": "2026-12-06T12:00:00+09:00",
+     "league": "NBA",
+     "home": "포틀랜드 트레일블레이저스",
+     "away": "멤피스 그리즐리스",
+     "win": 1.8,
+     "draw": null,
+     "lose": 1.8,
+     "status": "2",
+     "score": null,
+     "betType": "일반 홀짝",
+     "marketType": "h2h"
+    },
+    {
      "kickoff": "2026-12-06T14:00:00+09:00",
      "league": "J1리그",
      "home": "산프레체 히로시마",
@@ -6042,30 +4007,30 @@
       "marketType": "h2h",
       "marketId": "0abe5a8ab5643dfb2bff7e85719b59d2",
       "sportKey": "soccer_japan_j_league",
-      "books": 19,
+      "books": 20,
       "homeEn": "Hiroshima Sanfrecce FC",
       "awayEn": "Vissel Kobe",
       "consensus": {
-       "win": 1.85,
-       "draw": 3.65,
-       "lose": 3.6
+       "win": 1.865,
+       "draw": 3.64,
+       "lose": 3.65
       },
       "pinnacle": {
-       "win": 1.92,
-       "draw": 3.95,
-       "lose": 3.64
+       "win": 1.93,
+       "draw": 4.0,
+       "lose": 3.69
       },
       "cutConsensus": {
-       "win": 0.0432,
-       "draw": 0.0411,
-       "lose": 0.1111
+       "win": 0.0509,
+       "draw": 0.0385,
+       "lose": 0.1233
       },
       "cutPinnacle": {
-       "win": 0.0781,
-       "draw": 0.1139,
-       "lose": 0.1209
+       "win": 0.0829,
+       "draw": 0.125,
+       "lose": 0.1328
       },
-      "cutAvg": 0.0651,
+      "cutAvg": 0.0709,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -6104,26 +4069,26 @@
       "sportKey": "soccer_japan_j_league",
       "point": 2.5,
       "betmanPoint": 9.0,
-      "books": 9,
+      "books": 10,
       "homeEn": "Hiroshima Sanfrecce FC",
       "awayEn": "Vissel Kobe",
       "consensus": {
-       "over": 1.64,
-       "under": 2.17
+       "over": 1.65,
+       "under": 2.175
       },
       "pinnacle": {
        "over": null,
        "under": null
       },
       "cutConsensus": {
-       "over": -0.2378,
-       "under": 0.2995
+       "over": -0.2303,
+       "under": 0.3011
       },
       "cutPinnacle": {
        "over": null,
        "under": null
       },
-      "cutAvg": 0.0308,
+      "cutAvg": 0.0354,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -6267,30 +4232,30 @@
       "marketType": "h2h",
       "marketId": "215eae1339cce61b89b72ce4c487fc4c",
       "sportKey": "soccer_korea_kleague1",
-      "books": 17,
+      "books": 18,
       "homeEn": "Gangwon FC",
       "awayEn": "FC Seoul",
       "consensus": {
-       "win": 2.33,
-       "draw": 3.25,
+       "win": 2.335,
+       "draw": 3.275,
        "lose": 2.8
       },
       "pinnacle": {
-       "win": 2.34,
-       "draw": 3.57,
-       "lose": 2.91
+       "win": 2.35,
+       "draw": 3.64,
+       "lose": 2.93
       },
       "cutConsensus": {
-       "win": 0.0858,
-       "draw": 0.0,
+       "win": 0.0878,
+       "draw": 0.0076,
        "lose": 0.0714
       },
       "cutPinnacle": {
-       "win": 0.0897,
-       "draw": 0.0896,
-       "lose": 0.1065
+       "win": 0.0936,
+       "draw": 0.1071,
+       "lose": 0.1126
       },
-      "cutAvg": 0.0524,
+      "cutAvg": 0.0556,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -6346,22 +4311,22 @@
       "homeEn": "Gangwon FC",
       "awayEn": "FC Seoul",
       "consensus": {
-       "over": 1.82,
+       "over": 1.8,
        "under": 1.92
       },
       "pinnacle": {
-       "over": 1.82,
-       "under": 2.03
+       "over": null,
+       "under": null
       },
       "cutConsensus": {
-       "over": 0.0165,
+       "over": 0.0056,
        "under": 0.1198
       },
       "cutPinnacle": {
-       "over": 0.0165,
-       "under": 0.1675
+       "over": null,
+       "under": null
       },
-      "cutAvg": 0.0682,
+      "cutAvg": 0.0627,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -6395,30 +4360,30 @@
       "marketType": "h2h",
       "marketId": "215eae1339cce61b89b72ce4c487fc4c",
       "sportKey": "soccer_korea_kleague1",
-      "books": 17,
+      "books": 18,
       "homeEn": "Gangwon FC",
       "awayEn": "FC Seoul",
       "consensus": {
-       "win": 2.33,
-       "draw": 3.25,
+       "win": 2.335,
+       "draw": 3.275,
        "lose": 2.8
       },
       "pinnacle": {
-       "win": 2.34,
-       "draw": 3.57,
-       "lose": 2.91
+       "win": 2.35,
+       "draw": 3.64,
+       "lose": 2.93
       },
       "cutConsensus": {
-       "win": -0.1803,
-       "draw": 0.3846,
+       "win": -0.1777,
+       "draw": 0.3893,
        "lose": -0.1964
       },
       "cutPinnacle": {
-       "win": -0.1752,
-       "draw": 0.4398,
-       "lose": -0.1512
+       "win": -0.1702,
+       "draw": 0.4505,
+       "lose": -0.1433
       },
-      "cutAvg": 0.0026,
+      "cutAvg": 0.0051,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -6461,22 +4426,22 @@
       "homeEn": "Gangwon FC",
       "awayEn": "FC Seoul",
       "consensus": {
-       "over": 1.82,
+       "over": 1.8,
        "under": 1.92
       },
       "pinnacle": {
-       "over": 1.82,
-       "under": 2.03
+       "over": null,
+       "under": null
       },
       "cutConsensus": {
-       "over": 0.2418,
+       "over": 0.2333,
        "under": -0.224
       },
       "cutPinnacle": {
-       "over": 0.2418,
-       "under": -0.1576
+       "over": null,
+       "under": null
       },
-      "cutAvg": 0.0089,
+      "cutAvg": 0.0047,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -6497,30 +4462,30 @@
       "marketType": "h2h",
       "marketId": "56ffd2eb28e3322e034fcaeb1207d95e",
       "sportKey": "soccer_korea_kleague1",
-      "books": 17,
+      "books": 18,
       "homeEn": "Jeonbuk Hyundai Motors",
       "awayEn": "Incheon United",
       "consensus": {
-       "win": 2.2,
-       "draw": 3.2,
-       "lose": 3.0
+       "win": 2.18,
+       "draw": 3.3,
+       "lose": 2.995
       },
       "pinnacle": {
        "win": 2.27,
-       "draw": 3.55,
-       "lose": 3.03
+       "draw": 3.67,
+       "lose": 3.04
       },
       "cutConsensus": {
-       "win": 0.1091,
-       "draw": -0.0156,
-       "lose": 0.0333
+       "win": 0.1009,
+       "draw": 0.0152,
+       "lose": 0.0317
       },
       "cutPinnacle": {
        "win": 0.1366,
-       "draw": 0.0845,
-       "lose": 0.0429
+       "draw": 0.1144,
+       "lose": 0.0461
       },
-      "cutAvg": 0.0423,
+      "cutAvg": 0.0493,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -6576,22 +4541,22 @@
       "homeEn": "Jeonbuk Hyundai Motors",
       "awayEn": "Incheon United",
       "consensus": {
-       "over": 1.835,
-       "under": 1.88
+       "over": 1.78,
+       "under": 1.95
       },
       "pinnacle": {
-       "over": 1.85,
-       "under": 1.98
+       "over": null,
+       "under": null
       },
       "cutConsensus": {
-       "over": 0.0409,
-       "under": 0.0851
+       "over": 0.0112,
+       "under": 0.1179
       },
       "cutPinnacle": {
-       "over": 0.0486,
-       "under": 0.1313
+       "over": null,
+       "under": null
       },
-      "cutAvg": 0.063,
+      "cutAvg": 0.0645,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -6625,30 +4590,30 @@
       "marketType": "h2h",
       "marketId": "56ffd2eb28e3322e034fcaeb1207d95e",
       "sportKey": "soccer_korea_kleague1",
-      "books": 17,
+      "books": 18,
       "homeEn": "Jeonbuk Hyundai Motors",
       "awayEn": "Incheon United",
       "consensus": {
-       "win": 2.2,
-       "draw": 3.2,
-       "lose": 3.0
+       "win": 2.18,
+       "draw": 3.3,
+       "lose": 2.995
       },
       "pinnacle": {
        "win": 2.27,
-       "draw": 3.55,
-       "lose": 3.03
+       "draw": 3.67,
+       "lose": 3.04
       },
       "cutConsensus": {
-       "win": -0.1818,
-       "draw": 0.375,
-       "lose": -0.2
+       "win": -0.1927,
+       "draw": 0.3939,
+       "lose": -0.202
       },
       "cutPinnacle": {
        "win": -0.1454,
-       "draw": 0.4366,
-       "lose": -0.1881
+       "draw": 0.455,
+       "lose": -0.1842
       },
-      "cutAvg": -0.0023,
+      "cutAvg": -0.0003,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -6691,22 +4656,22 @@
       "homeEn": "Jeonbuk Hyundai Motors",
       "awayEn": "Incheon United",
       "consensus": {
-       "over": 1.835,
-       "under": 1.88
+       "over": 1.78,
+       "under": 1.95
       },
       "pinnacle": {
-       "over": 1.85,
-       "under": 1.98
+       "over": null,
+       "under": null
       },
       "cutConsensus": {
-       "over": 0.2589,
-       "under": -0.2819
+       "over": 0.236,
+       "under": -0.2359
       },
       "cutPinnacle": {
-       "over": 0.2649,
-       "under": -0.2172
+       "over": null,
+       "under": null
       },
-      "cutAvg": -0.0115,
+      "cutAvg": 0.0,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -6782,30 +4747,30 @@
       "marketType": "h2h",
       "marketId": "9b218de86e6d0c26138426f64c0624ad",
       "sportKey": "soccer_japan_j_league",
-      "books": 19,
+      "books": 20,
       "homeEn": "Gamba Osaka",
       "awayEn": "Yokohama F Marinos",
       "consensus": {
-       "win": 2.23,
+       "win": 2.225,
        "draw": 3.5,
-       "lose": 2.85
+       "lose": 2.865
       },
       "pinnacle": {
-       "win": 2.3,
-       "draw": 3.62,
-       "lose": 2.97
+       "win": 2.32,
+       "draw": 3.67,
+       "lose": 3.0
       },
       "cutConsensus": {
-       "win": 0.0807,
+       "win": 0.0787,
        "draw": 0.0429,
-       "lose": 0.0702
+       "lose": 0.075
       },
       "cutPinnacle": {
-       "win": 0.1087,
-       "draw": 0.0746,
-       "lose": 0.1077
+       "win": 0.1164,
+       "draw": 0.0872,
+       "lose": 0.1167
       },
-      "cutAvg": 0.0646,
+      "cutAvg": 0.0655,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -6844,7 +4809,7 @@
       "sportKey": "soccer_japan_j_league",
       "point": 2.5,
       "betmanPoint": 9.0,
-      "books": 9,
+      "books": 10,
       "homeEn": "Gamba Osaka",
       "awayEn": "Yokohama F Marinos",
       "consensus": {
@@ -6897,30 +4862,30 @@
       "marketType": "h2h",
       "marketId": "e5393c7990a6b35fda08024eaac72f51",
       "sportKey": "soccer_japan_j_league",
-      "books": 19,
+      "books": 20,
       "homeEn": "Kashiwa Reysol",
       "awayEn": "Avispa Fukuoka",
       "consensus": {
-       "win": 1.51,
+       "win": 1.505,
        "draw": 4.05,
-       "lose": 6.01
+       "lose": 6.25
       },
       "pinnacle": {
-       "win": 1.52,
-       "draw": 4.18,
-       "lose": 6.44
+       "win": 1.51,
+       "draw": 4.31,
+       "lose": 6.85
       },
       "cutConsensus": {
-       "win": 0.0728,
+       "win": 0.0698,
        "draw": 0.0741,
-       "lose": 0.0849
+       "lose": 0.12
       },
       "cutPinnacle": {
-       "win": 0.0789,
-       "draw": 0.1029,
-       "lose": 0.146
+       "win": 0.0728,
+       "draw": 0.1299,
+       "lose": 0.1971
       },
-      "cutAvg": 0.0773,
+      "cutAvg": 0.088,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -6959,26 +4924,26 @@
       "sportKey": "soccer_japan_j_league",
       "point": 2.5,
       "betmanPoint": 9.0,
-      "books": 13,
+      "books": 14,
       "homeEn": "Kashiwa Reysol",
       "awayEn": "Avispa Fukuoka",
       "consensus": {
-       "over": 1.85,
-       "under": 1.87
+       "over": 1.855,
+       "under": 1.88
       },
       "pinnacle": {
        "over": 1.93,
-       "under": 1.93
+       "under": 1.94
       },
       "cutConsensus": {
-       "over": 0.0541,
-       "under": 0.0749
+       "over": 0.0566,
+       "under": 0.0798
       },
       "cutPinnacle": {
        "over": 0.0933,
-       "under": 0.1036
+       "under": 0.1082
       },
-      "cutAvg": 0.0645,
+      "cutAvg": 0.0682,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -7067,30 +5032,30 @@
       "marketType": "h2h",
       "marketId": "77532da89d3808d31296c0cb40c1e936",
       "sportKey": "soccer_netherlands_eredivisie",
-      "books": 20,
+      "books": 21,
       "homeEn": "Heerenveen",
       "awayEn": "SC Cambuur",
       "consensus": {
-       "win": 1.54,
+       "win": 1.55,
        "draw": 4.6,
-       "lose": 4.925
+       "lose": 4.9
       },
       "pinnacle": {
        "win": 1.57,
-       "draw": 4.64,
-       "lose": 5.0
+       "draw": 4.76,
+       "lose": 5.14
       },
       "cutConsensus": {
-       "win": 0.0584,
+       "win": 0.0645,
        "draw": 0.0652,
-       "lose": 0.1574
+       "lose": 0.1531
       },
       "cutPinnacle": {
        "win": 0.0764,
-       "draw": 0.0733,
-       "lose": 0.17
+       "draw": 0.0966,
+       "lose": 0.1926
       },
-      "cutAvg": 0.0937,
+      "cutAvg": 0.0943,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -7129,7 +5094,7 @@
       "sportKey": "soccer_netherlands_eredivisie",
       "point": 3.5,
       "betmanPoint": 9.0,
-      "books": 12,
+      "books": 13,
       "homeEn": "Heerenveen",
       "awayEn": "SC Cambuur",
       "consensus": {
@@ -7137,16 +5102,16 @@
        "under": 1.93
       },
       "pinnacle": {
-       "over": 1.85,
-       "under": 1.99
+       "over": 1.86,
+       "under": 2.01
       },
       "cutConsensus": {
        "over": 0.011,
        "under": 0.1295
       },
       "cutPinnacle": {
-       "over": 0.027,
-       "under": 0.1558
+       "over": 0.0323,
+       "under": 0.1642
       },
       "cutAvg": 0.0703,
       "timeDiffSec": 0,
@@ -7247,8 +5212,8 @@
       },
       "pinnacle": {
        "win": 1.68,
-       "draw": 4.1,
-       "lose": 4.71
+       "draw": 4.14,
+       "lose": 4.69
       },
       "cutConsensus": {
        "win": 0.0778,
@@ -7257,8 +5222,8 @@
       },
       "cutPinnacle": {
        "win": 0.0833,
-       "draw": 0.0854,
-       "lose": 0.1401
+       "draw": 0.0942,
+       "lose": 0.1365
       },
       "cutAvg": 0.0866,
       "timeDiffSec": 0,
@@ -7299,26 +5264,26 @@
       "sportKey": "soccer_efl_champ",
       "point": 2.5,
       "betmanPoint": 9.0,
-      "books": 11,
+      "books": 12,
       "homeEn": "Burnley",
       "awayEn": "Preston North End",
       "consensus": {
-       "over": 1.61,
-       "under": 2.2
+       "over": 1.62,
+       "under": 2.19
       },
       "pinnacle": {
        "over": null,
        "under": null
       },
       "cutConsensus": {
-       "over": -0.2857,
-       "under": 0.3182
+       "over": -0.2778,
+       "under": 0.3151
       },
       "cutPinnacle": {
        "over": null,
        "under": null
       },
-      "cutAvg": 0.0162,
+      "cutAvg": 0.0186,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -7356,26 +5321,26 @@
       "homeEn": "CA Osasuna",
       "awayEn": "Elche CF",
       "consensus": {
-       "win": 1.99,
-       "draw": 3.475,
+       "win": 2.0,
+       "draw": 3.45,
        "lose": 3.8
       },
       "pinnacle": {
-       "win": 2.01,
-       "draw": 3.62,
+       "win": 2.02,
+       "draw": 3.59,
        "lose": 3.87
       },
       "cutConsensus": {
-       "win": 0.0452,
-       "draw": 0.1079,
+       "win": 0.05,
+       "draw": 0.1014,
        "lose": 0.1579
       },
       "cutPinnacle": {
-       "win": 0.0547,
-       "draw": 0.1436,
+       "win": 0.0594,
+       "draw": 0.1365,
        "lose": 0.1731
       },
-      "cutAvg": 0.1037,
+      "cutAvg": 0.1031,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -7418,7 +5383,7 @@
       "homeEn": "CA Osasuna",
       "awayEn": "Elche CF",
       "consensus": {
-       "over": 2.05,
+       "over": 2.09,
        "under": 1.76
       },
       "pinnacle": {
@@ -7426,14 +5391,14 @@
        "under": null
       },
       "cutConsensus": {
-       "over": 0.2293,
+       "over": 0.244,
        "under": -0.1023
       },
       "cutPinnacle": {
        "over": null,
        "under": null
       },
-      "cutAvg": 0.0635,
+      "cutAvg": 0.0708,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -7473,7 +5438,7 @@
       "consensus": {
        "win": 1.3,
        "draw": 5.7,
-       "lose": 7.5
+       "lose": 7.7
       },
       "pinnacle": {
        "win": 1.32,
@@ -7483,14 +5448,14 @@
       "cutConsensus": {
        "win": 0.0692,
        "draw": 0.0877,
-       "lose": 0.08
+       "lose": 0.1039
       },
       "cutPinnacle": {
        "win": 0.0833,
        "draw": 0.1475,
        "lose": 0.0688
       },
-      "cutAvg": 0.079,
+      "cutAvg": 0.0869,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -7612,7 +5577,7 @@
       "homeEn": "Go Ahead Eagles",
       "awayEn": "FC Twente Enschede",
       "consensus": {
-       "win": 4.9,
+       "win": 4.86,
        "draw": 4.465,
        "lose": 1.565
       },
@@ -7622,7 +5587,7 @@
        "lose": 1.59
       },
       "cutConsensus": {
-       "win": 0.1633,
+       "win": 0.1564,
        "draw": 0.0817,
        "lose": 0.0543
       },
@@ -7631,7 +5596,7 @@
        "draw": 0.0745,
        "lose": 0.0692
       },
-      "cutAvg": 0.0998,
+      "cutAvg": 0.0975,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -7674,22 +5639,22 @@
       "homeEn": "Go Ahead Eagles",
       "awayEn": "FC Twente Enschede",
       "consensus": {
-       "over": 1.885,
+       "over": 1.9,
        "under": 1.85
       },
       "pinnacle": {
-       "over": 1.96,
+       "over": 1.97,
        "under": 1.88
       },
       "cutConsensus": {
-       "over": 0.0451,
+       "over": 0.0526,
        "under": 0.0919
       },
       "cutPinnacle": {
-       "over": 0.0816,
+       "over": 0.0863,
        "under": 0.1064
       },
-      "cutAvg": 0.0685,
+      "cutAvg": 0.0722,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -7727,26 +5692,26 @@
       "homeEn": "Charlotte FC",
       "awayEn": "FC Cincinnati",
       "consensus": {
-       "win": 2.13,
-       "draw": 3.79,
-       "lose": 2.95
+       "win": 2.2,
+       "draw": 3.735,
+       "lose": 2.875
       },
       "pinnacle": {
-       "win": 2.2,
+       "win": 2.28,
        "draw": 3.78,
-       "lose": 3.04
+       "lose": 2.91
       },
       "cutConsensus": {
-       "win": 0.0751,
-       "draw": 0.0501,
-       "lose": 0.1017
+       "win": 0.1045,
+       "draw": 0.0361,
+       "lose": 0.0783
       },
       "cutPinnacle": {
-       "win": 0.1045,
+       "win": 0.136,
        "draw": 0.0476,
-       "lose": 0.1283
+       "lose": 0.0893
       },
-      "cutAvg": 0.0756,
+      "cutAvg": 0.073,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -7789,7 +5754,7 @@
       "homeEn": "Charlotte FC",
       "awayEn": "FC Cincinnati",
       "consensus": {
-       "over": 2.03,
+       "over": 2.07,
        "under": 1.73
       },
       "pinnacle": {
@@ -7797,14 +5762,14 @@
        "under": null
       },
       "cutConsensus": {
-       "over": 0.1773,
+       "over": 0.1932,
        "under": -0.052
       },
       "cutPinnacle": {
        "over": null,
        "under": null
       },
-      "cutAvg": 0.0627,
+      "cutAvg": 0.0706,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -8157,25 +6122,25 @@
       "awayEn": "St. Louis City SC",
       "consensus": {
        "win": 1.945,
-       "draw": 3.64,
-       "lose": 3.61
+       "draw": 3.665,
+       "lose": 3.64
       },
       "pinnacle": {
-       "win": 1.92,
-       "draw": 3.77,
-       "lose": 3.79
+       "win": 1.97,
+       "draw": 3.65,
+       "lose": 3.75
       },
       "cutConsensus": {
        "win": 0.0746,
-       "draw": 0.0522,
-       "lose": 0.1274
+       "draw": 0.0587,
+       "lose": 0.1346
       },
       "cutPinnacle": {
-       "win": 0.0625,
-       "draw": 0.0849,
-       "lose": 0.1689
+       "win": 0.0863,
+       "draw": 0.0548,
+       "lose": 0.16
       },
-      "cutAvg": 0.0847,
+      "cutAvg": 0.0893,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -8218,22 +6183,22 @@
       "homeEn": "FC Dallas",
       "awayEn": "St. Louis City SC",
       "consensus": {
-       "over": 1.64,
-       "under": 2.2
+       "over": 1.655,
+       "under": 2.17
       },
       "pinnacle": {
        "over": null,
        "under": null
       },
       "cutConsensus": {
-       "over": 0.1159,
-       "under": 0.0091
+       "over": 0.1239,
+       "under": -0.0046
       },
       "cutPinnacle": {
        "over": null,
        "under": null
       },
-      "cutAvg": 0.0625,
+      "cutAvg": 0.0596,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -8267,30 +6232,30 @@
       "marketType": "h2h",
       "marketId": "347e24149335b30b21e64e3e81d3a23e",
       "sportKey": "soccer_usa_mls",
-      "books": 21,
+      "books": 22,
       "homeEn": "Vancouver Whitecaps FC",
       "awayEn": "San Jose Earthquakes",
       "consensus": {
-       "win": 1.38,
+       "win": 1.395,
        "draw": 5.0,
-       "lose": 6.7
+       "lose": 6.79
       },
       "pinnacle": {
-       "win": 1.39,
-       "draw": 5.25,
-       "lose": 6.84
+       "win": 1.4,
+       "draw": 5.24,
+       "lose": 6.83
       },
       "cutConsensus": {
-       "win": 0.0435,
+       "win": 0.0538,
        "draw": 0.09,
-       "lose": 0.194
+       "lose": 0.2047
       },
       "cutPinnacle": {
-       "win": 0.0504,
-       "draw": 0.1333,
-       "lose": 0.2105
+       "win": 0.0571,
+       "draw": 0.1317,
+       "lose": 0.2094
       },
-      "cutAvg": 0.1092,
+      "cutAvg": 0.1162,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -8329,26 +6294,26 @@
       "sportKey": "soccer_usa_mls",
       "point": 3.5,
       "betmanPoint": 9.0,
-      "books": 9,
+      "books": 10,
       "homeEn": "Vancouver Whitecaps FC",
       "awayEn": "San Jose Earthquakes",
       "consensus": {
-       "over": 2.14,
-       "under": 1.68
+       "over": 2.15,
+       "under": 1.685
       },
       "pinnacle": {
        "over": null,
        "under": null
       },
       "cutConsensus": {
-       "over": 0.243,
-       "under": -0.119
+       "over": 0.2465,
+       "under": -0.1157
       },
       "cutPinnacle": {
        "over": null,
        "under": null
       },
-      "cutAvg": 0.062,
+      "cutAvg": 0.0654,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -8386,26 +6351,26 @@
       "homeEn": "Athletic Bilbao",
       "awayEn": "Real Madrid",
       "consensus": {
-       "win": 5.295,
-       "draw": 4.6,
-       "lose": 1.545
+       "win": 5.4,
+       "draw": 4.61,
+       "lose": 1.535
       },
       "pinnacle": {
-       "win": 5.44,
-       "draw": 4.87,
+       "win": 5.42,
+       "draw": 4.91,
        "lose": 1.55
       },
       "cutConsensus": {
-       "win": 0.1879,
-       "draw": 0.1304,
-       "lose": 0.0485
+       "win": 0.2037,
+       "draw": 0.1323,
+       "lose": 0.0423
       },
       "cutPinnacle": {
-       "win": 0.2096,
-       "draw": 0.1786,
+       "win": 0.2066,
+       "draw": 0.1853,
        "lose": 0.0516
       },
-      "cutAvg": 0.1223,
+      "cutAvg": 0.1261,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -8444,26 +6409,26 @@
       "sportKey": "soccer_spain_la_liga",
       "point": 3.5,
       "betmanPoint": 9.0,
-      "books": 9,
+      "books": 10,
       "homeEn": "Athletic Bilbao",
       "awayEn": "Real Madrid",
       "consensus": {
-       "over": 2.2,
-       "under": 1.65
+       "over": 2.19,
+       "under": 1.675
       },
       "pinnacle": {
        "over": null,
        "under": null
       },
       "cutConsensus": {
-       "over": 0.3136,
-       "under": -0.2424
+       "over": 0.3105,
+       "under": -0.2239
       },
       "cutPinnacle": {
        "over": null,
        "under": null
       },
-      "cutAvg": 0.0356,
+      "cutAvg": 0.0433,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -8564,7 +6529,7 @@
       "awayEn": "Excelsior",
       "consensus": {
        "over": 1.62,
-       "under": 2.18
+       "under": 2.2
       },
       "pinnacle": {
        "over": null,
@@ -8572,13 +6537,13 @@
       },
       "cutConsensus": {
        "over": -0.2901,
-       "under": 0.3165
+       "under": 0.3227
       },
       "cutPinnacle": {
        "over": null,
        "under": null
       },
-      "cutAvg": 0.0132,
+      "cutAvg": 0.0163,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -8888,26 +6853,26 @@
       "homeEn": "Getafe",
       "awayEn": "Valencia",
       "consensus": {
-       "win": 2.465,
+       "win": 2.635,
        "draw": 2.9,
-       "lose": 3.175
+       "lose": 3.065
       },
       "pinnacle": {
-       "win": 2.6,
+       "win": 2.72,
        "draw": 2.92,
-       "lose": 3.3
+       "lose": 3.13
       },
       "cutConsensus": {
-       "win": 0.0832,
+       "win": 0.1423,
        "draw": 0.0517,
-       "lose": 0.1181
+       "lose": 0.0865
       },
       "cutPinnacle": {
-       "win": 0.1308,
+       "win": 0.1691,
        "draw": 0.0582,
-       "lose": 0.1515
+       "lose": 0.1054
       },
-      "cutAvg": 0.0843,
+      "cutAvg": 0.0935,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -9141,24 +7106,24 @@
       "consensus": {
        "win": 1.6,
        "draw": 4.45,
-       "lose": 5.05
+       "lose": 5.1
       },
       "pinnacle": {
        "win": 1.6,
-       "draw": 4.59,
-       "lose": 5.19
+       "draw": 4.64,
+       "lose": 5.21
       },
       "cutConsensus": {
        "win": 0.0563,
        "draw": 0.1236,
-       "lose": 0.1881
+       "lose": 0.1961
       },
       "cutPinnacle": {
        "win": 0.0563,
-       "draw": 0.1503,
-       "lose": 0.21
+       "draw": 0.1595,
+       "lose": 0.2131
       },
-      "cutAvg": 0.1227,
+      "cutAvg": 0.1253,
       "timeDiffSec": 0,
       "matchedBy": "name"
      }
@@ -9934,6 +7899,116 @@
      "marketType": "h2h"
     },
     {
+     "kickoff": "2026-12-05T09:00:00+09:00",
+     "league": "NBA",
+     "home": "애틀랜타 호크스",
+     "away": "필라델피아 76s",
+     "win": 1.85,
+     "draw": null,
+     "lose": 1.64,
+     "status": "4",
+     "score": "107:98",
+     "betType": "일반 승패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T09:00:00+09:00",
+     "league": "NBA",
+     "home": "애틀랜타 호크스",
+     "away": "필라델피아 76s",
+     "win": 1.74,
+     "draw": null,
+     "lose": 1.74,
+     "status": "4",
+     "score": "108.5:98",
+     "betType": "일반 소수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T09:00:00+09:00",
+     "league": "NBA",
+     "home": "애틀랜타 호크스",
+     "away": "필라델피아 76s",
+     "win": 1.75,
+     "draw": null,
+     "lose": 1.73,
+     "status": "4",
+     "score": "205:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.75,
+     "under": 1.73
+    },
+    {
+     "kickoff": "2026-12-05T09:00:00+09:00",
+     "league": "NBA",
+     "home": "애틀랜타 호크스",
+     "away": "필라델피아 76s",
+     "win": 1.8,
+     "draw": null,
+     "lose": 1.8,
+     "status": "4",
+     "score": "205:0",
+     "betType": "일반 홀짝",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T11:30:00+09:00",
+     "league": "NBA",
+     "home": "댈러스 매버릭스",
+     "away": "샌안토니오 스퍼스",
+     "win": 3.39,
+     "draw": null,
+     "lose": 1.17,
+     "status": "4",
+     "score": "122:129",
+     "betType": "일반 승패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T11:30:00+09:00",
+     "league": "NBA",
+     "home": "댈러스 매버릭스",
+     "away": "샌안토니오 스퍼스",
+     "win": 1.74,
+     "draw": null,
+     "lose": 1.74,
+     "status": "4",
+     "score": "130.5:129",
+     "betType": "일반 소수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T11:30:00+09:00",
+     "league": "NBA",
+     "home": "댈러스 매버릭스",
+     "away": "샌안토니오 스퍼스",
+     "win": 1.79,
+     "draw": null,
+     "lose": 1.69,
+     "status": "4",
+     "score": "251:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.79,
+     "under": 1.69
+    },
+    {
+     "kickoff": "2026-12-05T11:30:00+09:00",
+     "league": "NBA",
+     "home": "댈러스 매버릭스",
+     "away": "샌안토니오 스퍼스",
+     "win": 1.8,
+     "draw": null,
+     "lose": 1.8,
+     "status": "4",
+     "score": "251:0",
+     "betType": "일반 홀짝",
+     "marketType": "h2h"
+    },
+    {
      "kickoff": "2026-12-05T04:00:00+09:00",
      "league": "에레디비",
      "home": "텔스타",
@@ -10314,31 +8389,1526 @@
      "score": "4:0",
      "betType": "일반 홀짝",
      "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T13:00:00+09:00",
+     "league": "J1리그",
+     "home": "제프 유나이티드",
+     "away": "가시마 앤틀러스",
+     "win": 3.8,
+     "draw": 3.35,
+     "lose": 1.66,
+     "status": "4",
+     "score": "3:2",
+     "betType": "승무패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T13:00:00+09:00",
+     "league": "J1리그",
+     "home": "제프 유나이티드",
+     "away": "가시마 앤틀러스",
+     "win": 1.83,
+     "draw": 3.15,
+     "lose": 3.35,
+     "status": "4",
+     "score": "4:2",
+     "betType": "일반 정수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T13:00:00+09:00",
+     "league": "J1리그",
+     "home": "제프 유나이티드",
+     "away": "가시마 앤틀러스",
+     "win": 1.87,
+     "draw": null,
+     "lose": 1.63,
+     "status": "4",
+     "score": "5:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.87,
+     "under": 1.63
+    },
+    {
+     "kickoff": "2026-12-05T13:00:00+09:00",
+     "league": "J1리그",
+     "home": "제프 유나이티드",
+     "away": "가시마 앤틀러스",
+     "win": 1.81,
+     "draw": null,
+     "lose": 1.79,
+     "status": "4",
+     "score": "5:0",
+     "betType": "일반 홀짝",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J1리그",
+     "home": "우라와 레드",
+     "away": "나고야 그램퍼스",
+     "win": 1.98,
+     "draw": 3.4,
+     "lose": 2.75,
+     "status": "4",
+     "score": "0:0",
+     "betType": "승무패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J1리그",
+     "home": "우라와 레드",
+     "away": "나고야 그램퍼스",
+     "win": 4.05,
+     "draw": 3.55,
+     "lose": 1.58,
+     "status": "4",
+     "score": "-1:0",
+     "betType": "일반 정수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J1리그",
+     "home": "우라와 레드",
+     "away": "나고야 그램퍼스",
+     "win": 2.02,
+     "draw": null,
+     "lose": 1.53,
+     "status": "4",
+     "score": "0:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 2.02,
+     "under": 1.53
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J1리그",
+     "home": "우라와 레드",
+     "away": "나고야 그램퍼스",
+     "win": 1.8,
+     "draw": null,
+     "lose": 1.8,
+     "status": "4",
+     "score": "0:0",
+     "betType": "일반 홀짝",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J1리그",
+     "home": "도쿄 베르디",
+     "away": "교토 상가FC",
+     "win": 2.75,
+     "draw": 2.85,
+     "lose": 2.23,
+     "status": "4",
+     "score": "1:0",
+     "betType": "승무패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J1리그",
+     "home": "도쿄 베르디",
+     "away": "교토 상가FC",
+     "win": 1.49,
+     "draw": 3.5,
+     "lose": 4.85,
+     "status": "4",
+     "score": "2:0",
+     "betType": "일반 정수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J1리그",
+     "home": "도쿄 베르디",
+     "away": "교토 상가FC",
+     "win": 1.52,
+     "draw": null,
+     "lose": 2.03,
+     "status": "4",
+     "score": "1:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.52,
+     "under": 2.03
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J1리그",
+     "home": "도쿄 베르디",
+     "away": "교토 상가FC",
+     "win": 1.81,
+     "draw": null,
+     "lose": 1.79,
+     "status": "4",
+     "score": "1:0",
+     "betType": "일반 홀짝",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J2리그",
+     "home": "콘사도레 삿포로",
+     "away": "알비렉스 니가타",
+     "win": 2.33,
+     "draw": 3.0,
+     "lose": 2.5,
+     "status": "4",
+     "score": "0:1",
+     "betType": "승무패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J2리그",
+     "home": "콘사도레 삿포로",
+     "away": "알비렉스 니가타",
+     "win": 4.6,
+     "draw": 3.7,
+     "lose": 1.48,
+     "status": "4",
+     "score": "-1:1",
+     "betType": "일반 정수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J2리그",
+     "home": "콘사도레 삿포로",
+     "away": "알비렉스 니가타",
+     "win": 1.69,
+     "draw": null,
+     "lose": 1.79,
+     "status": "4",
+     "score": "1:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.69,
+     "under": 1.79
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J2리그",
+     "home": "콘사도레 삿포로",
+     "away": "알비렉스 니가타",
+     "win": 1.81,
+     "draw": null,
+     "lose": 1.79,
+     "status": "4",
+     "score": "1:0",
+     "betType": "일반 홀짝",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J2리그",
+     "home": "도치기 시티FC",
+     "away": "테게바자로 미야자키",
+     "win": 4.1,
+     "draw": 3.65,
+     "lose": 1.55,
+     "status": "4",
+     "score": "0:1",
+     "betType": "승무패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J2리그",
+     "home": "도치기 시티FC",
+     "away": "테게바자로 미야자키",
+     "win": 2.1,
+     "draw": 3.3,
+     "lose": 2.6,
+     "status": "4",
+     "score": "1:1",
+     "betType": "일반 정수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J2리그",
+     "home": "도치기 시티FC",
+     "away": "테게바자로 미야자키",
+     "win": 1.98,
+     "draw": null,
+     "lose": 1.55,
+     "status": "4",
+     "score": "1:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.98,
+     "under": 1.55
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J2리그",
+     "home": "도치기 시티FC",
+     "away": "테게바자로 미야자키",
+     "win": 1.81,
+     "draw": null,
+     "lose": 1.79,
+     "status": "4",
+     "score": "1:0",
+     "betType": "일반 홀짝",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J2리그",
+     "home": "요코하마FC",
+     "away": "반라우레 하치노헤FC",
+     "win": 1.58,
+     "draw": 3.4,
+     "lose": 4.25,
+     "status": "4",
+     "score": "3:1",
+     "betType": "승무패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J2리그",
+     "home": "요코하마FC",
+     "away": "반라우레 하치노헤FC",
+     "win": 2.8,
+     "draw": 3.15,
+     "lose": 2.05,
+     "status": "4",
+     "score": "2:1",
+     "betType": "일반 정수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J2리그",
+     "home": "요코하마FC",
+     "away": "반라우레 하치노헤FC",
+     "win": 1.66,
+     "draw": null,
+     "lose": 1.83,
+     "status": "4",
+     "score": "4:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.66,
+     "under": 1.83
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J2리그",
+     "home": "요코하마FC",
+     "away": "반라우레 하치노헤FC",
+     "win": 1.81,
+     "draw": null,
+     "lose": 1.79,
+     "status": "4",
+     "score": "4:0",
+     "betType": "일반 홀짝",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J2리그",
+     "home": "반포레 고후",
+     "away": "사간 도스",
+     "win": 5.4,
+     "draw": 3.85,
+     "lose": 1.39,
+     "status": "4",
+     "score": "1:3",
+     "betType": "승무패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J2리그",
+     "home": "반포레 고후",
+     "away": "사간 도스",
+     "win": 2.5,
+     "draw": 3.15,
+     "lose": 2.25,
+     "status": "4",
+     "score": "2:3",
+     "betType": "일반 정수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J2리그",
+     "home": "반포레 고후",
+     "away": "사간 도스",
+     "win": 1.89,
+     "draw": null,
+     "lose": 1.61,
+     "status": "4",
+     "score": "4:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.89,
+     "under": 1.61
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J2리그",
+     "home": "반포레 고후",
+     "away": "사간 도스",
+     "win": 1.81,
+     "draw": null,
+     "lose": 1.79,
+     "status": "4",
+     "score": "4:0",
+     "betType": "일반 홀짝",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J2리그",
+     "home": "후지에다 MYFC",
+     "away": "블라우블리츠 아키타",
+     "win": 2.38,
+     "draw": 2.85,
+     "lose": 2.55,
+     "status": "4",
+     "score": "1:0",
+     "betType": "승무패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J2리그",
+     "home": "후지에다 MYFC",
+     "away": "블라우블리츠 아키타",
+     "win": 5.3,
+     "draw": 3.65,
+     "lose": 1.43,
+     "status": "4",
+     "score": "0:0",
+     "betType": "일반 정수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J2리그",
+     "home": "후지에다 MYFC",
+     "away": "블라우블리츠 아키타",
+     "win": 1.52,
+     "draw": null,
+     "lose": 2.03,
+     "status": "4",
+     "score": "1:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.52,
+     "under": 2.03
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J2리그",
+     "home": "후지에다 MYFC",
+     "away": "블라우블리츠 아키타",
+     "win": 1.81,
+     "draw": null,
+     "lose": 1.79,
+     "status": "4",
+     "score": "1:0",
+     "betType": "일반 홀짝",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J2리그",
+     "home": "도쿠시마 보르티스",
+     "away": "주빌로 이와타",
+     "win": 2.7,
+     "draw": 3.05,
+     "lose": 2.15,
+     "status": "4",
+     "score": "1:1",
+     "betType": "승무패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J2리그",
+     "home": "도쿠시마 보르티스",
+     "away": "주빌로 이와타",
+     "win": 1.51,
+     "draw": 3.55,
+     "lose": 4.55,
+     "status": "4",
+     "score": "2:1",
+     "betType": "일반 정수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J2리그",
+     "home": "도쿠시마 보르티스",
+     "away": "주빌로 이와타",
+     "win": 1.57,
+     "draw": null,
+     "lose": 1.95,
+     "status": "4",
+     "score": "2:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.57,
+     "under": 1.95
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "J2리그",
+     "home": "도쿠시마 보르티스",
+     "away": "주빌로 이와타",
+     "win": 1.81,
+     "draw": null,
+     "lose": 1.79,
+     "status": "4",
+     "score": "2:0",
+     "betType": "일반 홀짝",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "K리그1",
+     "home": "제주 SKFC",
+     "away": "부천FC 1995",
+     "win": 1.66,
+     "draw": 3.35,
+     "lose": 3.8,
+     "status": "4",
+     "score": "3:0",
+     "betType": "승무패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "K리그1",
+     "home": "제주 SKFC",
+     "away": "부천FC 1995",
+     "win": 3.2,
+     "draw": 3.1,
+     "lose": 1.9,
+     "status": "4",
+     "score": "2:0",
+     "betType": "일반 정수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "K리그1",
+     "home": "제주 SKFC",
+     "away": "부천FC 1995",
+     "win": 6.4,
+     "draw": 4.85,
+     "lose": 1.25,
+     "status": "4",
+     "score": "1:0",
+     "betType": "일반 정수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "K리그1",
+     "home": "제주 SKFC",
+     "away": "부천FC 1995",
+     "win": 1.71,
+     "draw": null,
+     "lose": 1.77,
+     "status": "4",
+     "score": "3:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.71,
+     "under": 1.77
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "K리그1",
+     "home": "제주 SKFC",
+     "away": "부천FC 1995",
+     "win": 1.81,
+     "draw": null,
+     "lose": 1.79,
+     "status": "4",
+     "score": "3:0",
+     "betType": "일반 홀짝",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "K리그1",
+     "home": "제주 SKFC",
+     "away": "부천FC 1995",
+     "win": 2.25,
+     "draw": 2.0,
+     "lose": 4.6,
+     "status": "4",
+     "score": "0:0",
+     "betType": "승무패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "K리그1",
+     "home": "제주 SKFC",
+     "away": "부천FC 1995",
+     "win": 6.1,
+     "draw": 3.3,
+     "lose": 1.44,
+     "status": "4",
+     "score": "-1:0",
+     "betType": "일반 정수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "K리그1",
+     "home": "제주 SKFC",
+     "away": "부천FC 1995",
+     "win": 1.34,
+     "draw": null,
+     "lose": 2.48,
+     "status": "4",
+     "score": "0:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.34,
+     "under": 2.48
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "K리그1",
+     "home": "FC안양",
+     "away": "광주FC",
+     "win": 1.68,
+     "draw": 3.35,
+     "lose": 3.7,
+     "status": "4",
+     "score": "1:0",
+     "betType": "승무패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "K리그1",
+     "home": "FC안양",
+     "away": "광주FC",
+     "win": 2.75,
+     "draw": 3.35,
+     "lose": 2.0,
+     "status": "4",
+     "score": "0:0",
+     "betType": "일반 정수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "K리그1",
+     "home": "FC안양",
+     "away": "광주FC",
+     "win": 5.2,
+     "draw": 4.8,
+     "lose": 1.31,
+     "status": "4",
+     "score": "-1:0",
+     "betType": "일반 정수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "K리그1",
+     "home": "FC안양",
+     "away": "광주FC",
+     "win": 1.98,
+     "draw": null,
+     "lose": 1.55,
+     "status": "4",
+     "score": "1:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.98,
+     "under": 1.55
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "K리그1",
+     "home": "FC안양",
+     "away": "광주FC",
+     "win": 1.81,
+     "draw": null,
+     "lose": 1.79,
+     "status": "4",
+     "score": "1:0",
+     "betType": "일반 홀짝",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "K리그1",
+     "home": "FC안양",
+     "away": "광주FC",
+     "win": 2.35,
+     "draw": 2.11,
+     "lose": 3.8,
+     "status": "4",
+     "score": "1:0",
+     "betType": "승무패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "K리그1",
+     "home": "FC안양",
+     "away": "광주FC",
+     "win": 6.1,
+     "draw": 3.45,
+     "lose": 1.41,
+     "status": "4",
+     "score": "0:0",
+     "betType": "일반 정수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "K리그1",
+     "home": "FC안양",
+     "away": "광주FC",
+     "win": 1.45,
+     "draw": null,
+     "lose": 2.18,
+     "status": "4",
+     "score": "1:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.45,
+     "under": 2.18
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "K리그1",
+     "home": "김천상무 프로축구단",
+     "away": "포항 스틸러스",
+     "win": 2.09,
+     "draw": 2.95,
+     "lose": 2.9,
+     "status": "4",
+     "score": "4:1",
+     "betType": "승무패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "K리그1",
+     "home": "김천상무 프로축구단",
+     "away": "포항 스틸러스",
+     "win": 4.25,
+     "draw": 3.55,
+     "lose": 1.55,
+     "status": "4",
+     "score": "3:1",
+     "betType": "일반 정수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "K리그1",
+     "home": "김천상무 프로축구단",
+     "away": "포항 스틸러스",
+     "win": 9.7,
+     "draw": 6.0,
+     "lose": 1.12,
+     "status": "4",
+     "score": "2:1",
+     "betType": "일반 정수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "K리그1",
+     "home": "김천상무 프로축구단",
+     "away": "포항 스틸러스",
+     "win": 1.62,
+     "draw": null,
+     "lose": 1.88,
+     "status": "4",
+     "score": "5:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.62,
+     "under": 1.88
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "K리그1",
+     "home": "김천상무 프로축구단",
+     "away": "포항 스틸러스",
+     "win": 1.81,
+     "draw": null,
+     "lose": 1.79,
+     "status": "4",
+     "score": "5:0",
+     "betType": "일반 홀짝",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "K리그1",
+     "home": "김천상무 프로축구단",
+     "away": "포항 스틸러스",
+     "win": 2.9,
+     "draw": 1.91,
+     "lose": 3.4,
+     "status": "4",
+     "score": "2:0",
+     "betType": "승무패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "K리그1",
+     "home": "김천상무 프로축구단",
+     "away": "포항 스틸러스",
+     "win": 9.1,
+     "draw": 3.85,
+     "lose": 1.26,
+     "status": "4",
+     "score": "1:0",
+     "betType": "일반 정수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "K리그1",
+     "home": "김천상무 프로축구단",
+     "away": "포항 스틸러스",
+     "win": 1.3,
+     "draw": null,
+     "lose": 2.63,
+     "status": "4",
+     "score": "2:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.3,
+     "under": 2.63
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "KBL",
+     "home": "고양소노 스카이거너스",
+     "away": "안양정관장 레드부스터스",
+     "win": 2.05,
+     "draw": null,
+     "lose": 1.51,
+     "status": "4",
+     "score": "68:91",
+     "betType": "일반 승패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "KBL",
+     "home": "고양소노 스카이거너스",
+     "away": "안양정관장 레드부스터스",
+     "win": 3.2,
+     "draw": 2.65,
+     "lose": 2.11,
+     "status": "4",
+     "score": "68:91",
+     "betType": "승N패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "KBL",
+     "home": "고양소노 스카이거너스",
+     "away": "안양정관장 레드부스터스",
+     "win": 1.77,
+     "draw": null,
+     "lose": 1.71,
+     "status": "4",
+     "score": "70.5:91",
+     "betType": "일반 소수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "KBL",
+     "home": "고양소노 스카이거너스",
+     "away": "안양정관장 레드부스터스",
+     "win": 1.76,
+     "draw": null,
+     "lose": 1.72,
+     "status": "4",
+     "score": "159:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.76,
+     "under": 1.72
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "KBL",
+     "home": "고양소노 스카이거너스",
+     "away": "안양정관장 레드부스터스",
+     "win": 1.8,
+     "draw": null,
+     "lose": 1.8,
+     "status": "4",
+     "score": "159:0",
+     "betType": "일반 홀짝",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "KBL",
+     "home": "창원LG 세이커스",
+     "away": "대구한국가스공사 페가수스",
+     "win": 1.45,
+     "draw": null,
+     "lose": 2.18,
+     "status": "4",
+     "score": "58:73",
+     "betType": "일반 승패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "KBL",
+     "home": "창원LG 세이커스",
+     "away": "대구한국가스공사 페가수스",
+     "win": 1.99,
+     "draw": 2.7,
+     "lose": 3.45,
+     "status": "4",
+     "score": "58:73",
+     "betType": "승N패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "KBL",
+     "home": "창원LG 세이커스",
+     "away": "대구한국가스공사 페가수스",
+     "win": 1.74,
+     "draw": null,
+     "lose": 1.74,
+     "status": "4",
+     "score": "54.5:73",
+     "betType": "일반 소수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "KBL",
+     "home": "창원LG 세이커스",
+     "away": "대구한국가스공사 페가수스",
+     "win": 1.76,
+     "draw": null,
+     "lose": 1.72,
+     "status": "4",
+     "score": "131:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.76,
+     "under": 1.72
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "KBL",
+     "home": "창원LG 세이커스",
+     "away": "대구한국가스공사 페가수스",
+     "win": 1.8,
+     "draw": null,
+     "lose": 1.8,
+     "status": "4",
+     "score": "131:0",
+     "betType": "일반 홀짝",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "WKBL",
+     "home": "신한은행 에스버드",
+     "away": "BNK 썸",
+     "win": 2.38,
+     "draw": null,
+     "lose": 1.37,
+     "status": "4",
+     "score": "74:56",
+     "betType": "일반 승패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "WKBL",
+     "home": "신한은행 에스버드",
+     "away": "BNK 썸",
+     "win": 4.25,
+     "draw": 2.4,
+     "lose": 1.96,
+     "status": "4",
+     "score": "74:56",
+     "betType": "승N패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "WKBL",
+     "home": "신한은행 에스버드",
+     "away": "BNK 썸",
+     "win": 1.8,
+     "draw": null,
+     "lose": 1.68,
+     "status": "4",
+     "score": "77.5:56",
+     "betType": "일반 소수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "WKBL",
+     "home": "신한은행 에스버드",
+     "away": "BNK 썸",
+     "win": 1.76,
+     "draw": null,
+     "lose": 1.72,
+     "status": "4",
+     "score": "130:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.76,
+     "under": 1.72
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "WKBL",
+     "home": "신한은행 에스버드",
+     "away": "BNK 썸",
+     "win": 1.8,
+     "draw": null,
+     "lose": 1.8,
+     "status": "4",
+     "score": "130:0",
+     "betType": "일반 홀짝",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "KOVO남",
+     "home": "우리카드 우리WON",
+     "away": "OK저축은행 읏맨",
+     "win": 1.54,
+     "draw": null,
+     "lose": 2.0,
+     "status": "4",
+     "score": "3:2",
+     "betType": "일반 승패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "KOVO남",
+     "home": "우리카드 우리WON",
+     "away": "OK저축은행 읏맨",
+     "win": 2.25,
+     "draw": null,
+     "lose": 1.42,
+     "status": "4",
+     "score": "1.5:2",
+     "betType": "일반 세트핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "KOVO남",
+     "home": "우리카드 우리WON",
+     "away": "OK저축은행 읏맨",
+     "win": 1.79,
+     "draw": null,
+     "lose": 1.69,
+     "status": "4",
+     "score": "204:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.79,
+     "under": 1.69
+    },
+    {
+     "kickoff": "2026-12-05T14:00:00+09:00",
+     "league": "KOVO남",
+     "home": "우리카드 우리WON",
+     "away": "OK저축은행 읏맨",
+     "win": 1.8,
+     "draw": null,
+     "lose": 1.8,
+     "status": "4",
+     "score": "204:0",
+     "betType": "일반 홀짝",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T15:00:00+09:00",
+     "league": "J1리그",
+     "home": "세레소 오사카",
+     "away": "미토 홀리호크",
+     "win": 1.72,
+     "draw": 3.45,
+     "lose": 3.45,
+     "status": "4",
+     "score": "1:1",
+     "betType": "승무패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T15:00:00+09:00",
+     "league": "J1리그",
+     "home": "세레소 오사카",
+     "away": "미토 홀리호크",
+     "win": 3.1,
+     "draw": 3.35,
+     "lose": 1.85,
+     "status": "4",
+     "score": "0:1",
+     "betType": "일반 정수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T15:00:00+09:00",
+     "league": "J1리그",
+     "home": "세레소 오사카",
+     "away": "미토 홀리호크",
+     "win": 1.89,
+     "draw": null,
+     "lose": 1.61,
+     "status": "4",
+     "score": "2:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.89,
+     "under": 1.61
+    },
+    {
+     "kickoff": "2026-12-05T15:00:00+09:00",
+     "league": "J1리그",
+     "home": "세레소 오사카",
+     "away": "미토 홀리호크",
+     "win": 1.81,
+     "draw": null,
+     "lose": 1.79,
+     "status": "4",
+     "score": "2:0",
+     "betType": "일반 홀짝",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T15:00:00+09:00",
+     "league": "J1리그",
+     "home": "V바렌 나가사키",
+     "away": "시미즈 에스펄스",
+     "win": 2.55,
+     "draw": 2.9,
+     "lose": 2.35,
+     "status": "4",
+     "score": "2:2",
+     "betType": "승무패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T15:00:00+09:00",
+     "league": "J1리그",
+     "home": "V바렌 나가사키",
+     "away": "시미즈 에스펄스",
+     "win": 1.43,
+     "draw": 3.75,
+     "lose": 5.1,
+     "status": "4",
+     "score": "3:2",
+     "betType": "일반 정수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T15:00:00+09:00",
+     "league": "J1리그",
+     "home": "V바렌 나가사키",
+     "away": "시미즈 에스펄스",
+     "win": 1.58,
+     "draw": null,
+     "lose": 1.94,
+     "status": "4",
+     "score": "4:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.58,
+     "under": 1.94
+    },
+    {
+     "kickoff": "2026-12-05T15:00:00+09:00",
+     "league": "J1리그",
+     "home": "V바렌 나가사키",
+     "away": "시미즈 에스펄스",
+     "win": 1.81,
+     "draw": null,
+     "lose": 1.79,
+     "status": "4",
+     "score": "4:0",
+     "betType": "일반 홀짝",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T16:00:00+09:00",
+     "league": "WKBL",
+     "home": "KB 스타즈",
+     "away": "하나은행",
+     "win": 1.18,
+     "draw": null,
+     "lose": 3.31,
+     "status": "4",
+     "score": "63:59",
+     "betType": "일반 승패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T16:00:00+09:00",
+     "league": "WKBL",
+     "home": "KB 스타즈",
+     "away": "하나은행",
+     "win": 1.48,
+     "draw": 2.95,
+     "lose": 6.7,
+     "status": "4",
+     "score": "63:59",
+     "betType": "승N패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T16:00:00+09:00",
+     "league": "WKBL",
+     "home": "KB 스타즈",
+     "away": "하나은행",
+     "win": 1.72,
+     "draw": null,
+     "lose": 1.76,
+     "status": "4",
+     "score": "55.5:59",
+     "betType": "일반 소수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T16:00:00+09:00",
+     "league": "WKBL",
+     "home": "KB 스타즈",
+     "away": "하나은행",
+     "win": 1.76,
+     "draw": null,
+     "lose": 1.72,
+     "status": "4",
+     "score": "122:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.76,
+     "under": 1.72
+    },
+    {
+     "kickoff": "2026-12-05T16:00:00+09:00",
+     "league": "WKBL",
+     "home": "KB 스타즈",
+     "away": "하나은행",
+     "win": 1.8,
+     "draw": null,
+     "lose": 1.8,
+     "status": "4",
+     "score": "122:0",
+     "betType": "일반 홀짝",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T16:00:00+09:00",
+     "league": "KOVO여",
+     "home": "정관장 레드스파크스",
+     "away": "현대건설 힐스테이트",
+     "win": 1.36,
+     "draw": null,
+     "lose": 2.41,
+     "status": "4",
+     "score": "0:3",
+     "betType": "일반 승패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T16:00:00+09:00",
+     "league": "KOVO여",
+     "home": "정관장 레드스파크스",
+     "away": "현대건설 힐스테이트",
+     "win": 1.79,
+     "draw": null,
+     "lose": 1.69,
+     "status": "4",
+     "score": "-1.5:3",
+     "betType": "일반 세트핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T16:00:00+09:00",
+     "league": "KOVO여",
+     "home": "정관장 레드스파크스",
+     "away": "현대건설 힐스테이트",
+     "win": 1.79,
+     "draw": null,
+     "lose": 1.69,
+     "status": "4",
+     "score": "125:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.79,
+     "under": 1.69
+    },
+    {
+     "kickoff": "2026-12-05T16:00:00+09:00",
+     "league": "KOVO여",
+     "home": "정관장 레드스파크스",
+     "away": "현대건설 힐스테이트",
+     "win": 1.8,
+     "draw": null,
+     "lose": 1.8,
+     "status": "4",
+     "score": "125:0",
+     "betType": "일반 홀짝",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T16:30:00+09:00",
+     "league": "K리그2",
+     "home": "서울 이랜드",
+     "away": "대구FC",
+     "win": 2.26,
+     "draw": 3.2,
+     "lose": 2.45,
+     "status": "4",
+     "score": "0:2",
+     "betType": "승무패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T16:30:00+09:00",
+     "league": "K리그2",
+     "home": "서울 이랜드",
+     "away": "대구FC",
+     "win": 4.3,
+     "draw": 3.85,
+     "lose": 1.49,
+     "status": "4",
+     "score": "-1:2",
+     "betType": "일반 정수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T16:30:00+09:00",
+     "league": "K리그2",
+     "home": "서울 이랜드",
+     "away": "대구FC",
+     "win": 1.38,
+     "draw": null,
+     "lose": 2.35,
+     "status": "4",
+     "score": "2:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.38,
+     "under": 2.35
+    },
+    {
+     "kickoff": "2026-12-05T16:30:00+09:00",
+     "league": "K리그2",
+     "home": "서울 이랜드",
+     "away": "대구FC",
+     "win": 1.8,
+     "draw": null,
+     "lose": 1.8,
+     "status": "4",
+     "score": "2:0",
+     "betType": "일반 홀짝",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T16:30:00+09:00",
+     "league": "KBL",
+     "home": "원주DB 프로미",
+     "away": "서울SK 나이츠",
+     "win": 1.46,
+     "draw": null,
+     "lose": 2.15,
+     "status": "4",
+     "score": "65:82",
+     "betType": "일반 승패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T16:30:00+09:00",
+     "league": "KBL",
+     "home": "원주DB 프로미",
+     "away": "서울SK 나이츠",
+     "win": 2.03,
+     "draw": 2.6,
+     "lose": 3.5,
+     "status": "4",
+     "score": "65:82",
+     "betType": "승N패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T16:30:00+09:00",
+     "league": "KBL",
+     "home": "원주DB 프로미",
+     "away": "서울SK 나이츠",
+     "win": 1.65,
+     "draw": null,
+     "lose": 1.84,
+     "status": "4",
+     "score": "62.5:82",
+     "betType": "일반 소수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T16:30:00+09:00",
+     "league": "KBL",
+     "home": "원주DB 프로미",
+     "away": "서울SK 나이츠",
+     "win": 1.75,
+     "draw": null,
+     "lose": 1.73,
+     "status": "4",
+     "score": "147:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.75,
+     "under": 1.73
+    },
+    {
+     "kickoff": "2026-12-05T16:30:00+09:00",
+     "league": "KBL",
+     "home": "원주DB 프로미",
+     "away": "서울SK 나이츠",
+     "win": 1.8,
+     "draw": null,
+     "lose": 1.8,
+     "status": "4",
+     "score": "147:0",
+     "betType": "일반 홀짝",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T17:40:00+09:00",
+     "league": "A리그",
+     "home": "웨스턴시드니 원더러스",
+     "away": "퍼스 글로리",
+     "win": 1.43,
+     "draw": 4.1,
+     "lose": 4.55,
+     "status": "4",
+     "score": "1:0",
+     "betType": "승무패",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T17:40:00+09:00",
+     "league": "A리그",
+     "home": "웨스턴시드니 원더러스",
+     "away": "퍼스 글로리",
+     "win": 2.24,
+     "draw": 3.45,
+     "lose": 2.35,
+     "status": "4",
+     "score": "0:0",
+     "betType": "일반 정수핸디캡",
+     "marketType": "h2h"
+    },
+    {
+     "kickoff": "2026-12-05T17:40:00+09:00",
+     "league": "A리그",
+     "home": "웨스턴시드니 원더러스",
+     "away": "퍼스 글로리",
+     "win": 1.57,
+     "draw": null,
+     "lose": 1.95,
+     "status": "4",
+     "score": "1:0",
+     "betType": "일반 언더오버",
+     "marketType": "totals",
+     "totalPoint": 9.0,
+     "over": 1.57,
+     "under": 1.95
+    },
+    {
+     "kickoff": "2026-12-05T17:40:00+09:00",
+     "league": "A리그",
+     "home": "웨스턴시드니 원더러스",
+     "away": "퍼스 글로리",
+     "win": 1.8,
+     "draw": null,
+     "lose": 1.8,
+     "status": "4",
+     "score": "1:0",
+     "betType": "일반 홀짝",
+     "marketType": "h2h"
     }
    ]
   }
  ],
  "marketSource": "the-odds-api.com",
- "marketFetchedAt": "2026-12-05T08:27:27.504701+09:00",
- "marketCreditsRemaining": 928,
+ "marketFetchedAt": "2026-12-05T20:36:48.293164+09:00",
+ "marketCreditsRemaining": 914,
  "marketRefreshIntervalMinutes": 630,
  "marketEstimatedCreditsPerRun": 14,
  "marketActiveLeagues": [
-  "NBA",
-  "J1리그",
-  "K리그1",
   "EFL챔",
   "라리가",
   "에레디비",
-  "MLS"
+  "MLS",
+  "NBA",
+  "K리그1",
+  "J1리그"
  ],
  "marketFetchedLeagues": [
-  "NBA",
-  "J1리그",
-  "K리그1",
   "EFL챔",
   "라리가",
   "에레디비",
-  "MLS"
+  "MLS",
+  "NBA",
+  "K리그1",
+  "J1리그"
  ]
 }
