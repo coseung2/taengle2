@@ -1,25 +1,28 @@
 {
  "source": "the-odds-api.com",
  "regions": "eu",
- "fetchedAt": "2026-12-15T12:56:33.680940+09:00",
+ "fetchedAt": "2026-12-16T16:13:50.115841+09:00",
  "accounts": 2,
- "accountOffset": 1,
- "creditsRemaining": 800,
+ "accountOffset": 0,
+ "creditsRemaining": 796,
  "creditsByAccount": {
-  "account-1": 400,
-  "account-2": 400
+  "account-1": 398,
+  "account-2": 398
  },
  "refreshIntervalMinutes": 630,
  "maxSportsPerRun": 7,
- "estimatedCreditsPerRun": 2,
+ "estimatedCreditsPerRun": 4,
  "activeLeagues": [
-  "J1리그"
+  "J1리그",
+  "NBA"
  ],
  "fetchedLeagues": [
-  "J1리그"
+  "J1리그",
+  "NBA"
  ],
  "leagueFetchedAt": {
-  "J1리그": "2026-12-15T12:56:33.680940+09:00"
+  "J1리그": "2026-12-16T16:13:50.115841+09:00",
+  "NBA": "2026-12-16T16:13:50.115841+09:00"
  },
  "leagues": {
   "J1리그": [
@@ -29,25 +32,25 @@
     "commenceUtc": "2026-12-16T10:00:00Z",
     "homeEn": "Kashima Antlers",
     "awayEn": "FC Machida Zelvia",
-    "books": 20,
+    "books": 21,
     "consensus": {
-     "home": 2.41,
-     "draw": 3.22,
-     "away": 2.81
+     "home": 2.52,
+     "draw": 3.25,
+     "away": 2.65
     },
     "pinnacle": {
-     "away": 2.91,
-     "home": 2.48,
-     "draw": 3.33
+     "away": 2.79,
+     "home": 2.66,
+     "draw": 3.38
     },
     "totals": {
      "point": 2.5,
      "consensus": {
-      "over": 1.99,
-      "under": 1.73
+      "over": 2.01,
+      "under": 1.75
      },
      "pinnacle": {},
-     "books": 10
+     "books": 11
     }
    },
    {
@@ -56,25 +59,25 @@
     "commenceUtc": "2026-12-16T10:00:00Z",
     "homeEn": "Gamba Osaka",
     "awayEn": "Kashiwa Reysol",
-    "books": 20,
+    "books": 21,
     "consensus": {
-     "home": 3.525,
+     "home": 3.7,
      "draw": 3.65,
-     "away": 1.9
+     "away": 1.85
     },
     "pinnacle": {
-     "home": 3.55,
-     "away": 1.95,
-     "draw": 3.9
+     "home": 3.97,
+     "away": 1.91,
+     "draw": 3.91
     },
     "totals": {
      "point": 2.5,
      "consensus": {
-      "over": 1.56,
-      "under": 2.2
+      "over": 1.72,
+      "under": 2.06
      },
      "pinnacle": {},
-     "books": 9
+     "books": 11
     }
    },
    {
@@ -83,9 +86,9 @@
     "commenceUtc": "2026-12-19T04:00:00Z",
     "homeEn": "JEF United Chiba",
     "awayEn": "Cerezo Osaka",
-    "books": 18,
+    "books": 19,
     "consensus": {
-     "home": 2.455,
+     "home": 2.5,
      "draw": 3.3,
      "away": 2.65
     },
@@ -113,22 +116,22 @@
     "commenceUtc": "2026-12-19T04:00:00Z",
     "homeEn": "Kyoto Purple Sanga",
     "awayEn": "Fagiano Okayama",
-    "books": 18,
+    "books": 19,
     "consensus": {
-     "home": 2.3,
-     "draw": 3.175,
-     "away": 2.95
+     "home": 2.38,
+     "draw": 3.15,
+     "away": 2.9
     },
     "pinnacle": {
-     "away": 3.21,
-     "home": 2.35,
-     "draw": 3.22
+     "away": 3.0,
+     "home": 2.5,
+     "draw": 3.19
     },
     "totals": {
      "point": 2.5,
      "consensus": {
       "over": 2.01,
-      "under": 1.715
+      "under": 1.7
      },
      "pinnacle": {},
      "books": 10
@@ -140,10 +143,10 @@
     "commenceUtc": "2026-12-19T05:00:00Z",
     "homeEn": "Mito HollyHock",
     "awayEn": "FC Tokyo",
-    "books": 18,
+    "books": 19,
     "consensus": {
      "home": 7.0,
-     "draw": 4.35,
+     "draw": 4.3,
      "away": 1.4
     },
     "pinnacle": {
@@ -170,10 +173,10 @@
     "commenceUtc": "2026-12-19T05:00:00Z",
     "homeEn": "Nagoya Grampus",
     "awayEn": "Hiroshima Sanfrecce FC",
-    "books": 18,
+    "books": 19,
     "consensus": {
-     "home": 3.575,
-     "draw": 3.725,
+     "home": 3.6,
+     "draw": 3.7,
      "away": 1.85
     },
     "pinnacle": {
@@ -184,11 +187,11 @@
     "totals": {
      "point": 2.5,
      "consensus": {
-      "over": 1.55,
-      "under": 2.27
+      "over": 1.565,
+      "under": 2.26
      },
      "pinnacle": {},
-     "books": 9
+     "books": 8
     }
    },
    {
@@ -197,7 +200,7 @@
     "commenceUtc": "2026-12-19T05:30:00Z",
     "homeEn": "Avispa Fukuoka",
     "awayEn": "Shimizu S Pulse",
-    "books": 18,
+    "books": 19,
     "consensus": {
      "home": 2.5,
      "draw": 2.95,
@@ -212,7 +215,7 @@
      "point": 2.5,
      "consensus": {
       "over": 2.32,
-      "under": 1.48
+      "under": 1.5
      },
      "pinnacle": {},
      "books": 7
@@ -224,7 +227,7 @@
     "commenceUtc": "2026-12-19T05:30:00Z",
     "homeEn": "V-Varen Nagasaki",
     "awayEn": "Urawa Red Diamonds",
-    "books": 18,
+    "books": 19,
     "consensus": {
      "home": 4.1,
      "draw": 3.6,
@@ -251,21 +254,21 @@
     "commenceUtc": "2026-12-19T06:00:00Z",
     "homeEn": "Kashima Antlers",
     "awayEn": "Tokyo Verdy",
-    "books": 4,
+    "books": 17,
     "consensus": {
-     "home": 1.44,
-     "draw": 4.1,
-     "away": 6.5
+     "home": 1.5,
+     "draw": 3.85,
+     "away": 5.7
     },
     "pinnacle": {},
     "totals": {
      "point": 2.5,
      "consensus": {
-      "over": 1.89,
-      "under": 1.79
+      "over": 1.895,
+      "under": 1.8
      },
      "pinnacle": {},
-     "books": 4
+     "books": 10
     }
    },
    {
@@ -274,11 +277,11 @@
     "commenceUtc": "2026-12-19T06:00:00Z",
     "homeEn": "Vissel Kobe",
     "awayEn": "Yokohama F Marinos",
-    "books": 18,
+    "books": 19,
     "consensus": {
-     "home": 1.9,
-     "draw": 3.55,
-     "away": 3.55
+     "home": 1.92,
+     "draw": 3.6,
+     "away": 3.6
     },
     "pinnacle": {
      "home": 1.97,
@@ -301,21 +304,21 @@
     "commenceUtc": "2026-12-19T07:00:00Z",
     "homeEn": "Gamba Osaka",
     "awayEn": "FC Machida Zelvia",
-    "books": 4,
+    "books": 16,
     "consensus": {
-     "home": 3.4,
+     "home": 3.475,
      "draw": 3.4,
-     "away": 2.0
+     "away": 1.935
     },
     "pinnacle": {},
     "totals": {
      "point": 2.5,
      "consensus": {
-      "over": 1.81,
-      "under": 1.88
+      "over": 1.8,
+      "under": 1.935
      },
      "pinnacle": {},
-     "books": 4
+     "books": 10
     }
    },
    {
@@ -324,10 +327,10 @@
     "commenceUtc": "2026-12-19T07:00:00Z",
     "homeEn": "Kawasaki Frontale",
     "awayEn": "Kashiwa Reysol",
-    "books": 4,
+    "books": 16,
     "consensus": {
-     "home": 2.88,
-     "draw": 3.65,
+     "home": 2.89,
+     "draw": 3.575,
      "away": 2.15
     },
     "pinnacle": {},
@@ -338,7 +341,358 @@
       "under": 1.56
      },
      "pinnacle": {},
-     "books": 4
+     "books": 6
+    }
+   }
+  ],
+  "NBA": [
+   {
+    "id": "049474ab261099ef149b8dd94d7668fa",
+    "sportKey": "basketball_nba",
+    "commenceUtc": "2026-12-17T00:10:00Z",
+    "homeEn": "Boston Celtics",
+    "awayEn": "Washington Wizards",
+    "books": 25,
+    "consensus": {
+     "home": 1.15,
+     "away": 5.5
+    },
+    "pinnacle": {
+     "home": 1.17,
+     "away": 5.38
+    },
+    "totals": {
+     "point": 218.5,
+     "consensus": {
+      "over": 1.905,
+      "under": 1.91
+     },
+     "pinnacle": {
+      "over": 1.91,
+      "under": 1.95
+     },
+     "books": 12
+    }
+   },
+   {
+    "id": "7cf4e4adc40a4d2ac7eeaae1ef52e091",
+    "sportKey": "basketball_nba",
+    "commenceUtc": "2026-12-17T00:10:00Z",
+    "homeEn": "Charlotte Hornets",
+    "awayEn": "Los Angeles Clippers",
+    "books": 25,
+    "consensus": {
+     "home": 1.65,
+     "away": 2.25
+    },
+    "pinnacle": {
+     "home": 1.67,
+     "away": 2.33
+    },
+    "totals": {
+     "point": 213.0,
+     "consensus": {
+      "over": 1.91,
+      "under": 1.91
+     },
+     "pinnacle": {
+      "over": 1.93,
+      "under": 1.93
+     },
+     "books": 6
+    }
+   },
+   {
+    "id": "f1c980f857dd11d640f972dc5a5f09e3",
+    "sportKey": "basketball_nba",
+    "commenceUtc": "2026-12-17T00:10:00Z",
+    "homeEn": "Orlando Magic",
+    "awayEn": "Cleveland Cavaliers",
+    "books": 21,
+    "consensus": {
+     "home": 1.61,
+     "away": 2.3
+    },
+    "pinnacle": {
+     "away": 2.37,
+     "home": 1.64
+    },
+    "totals": {
+     "point": 217.5,
+     "consensus": {
+      "over": 1.91,
+      "under": 1.89
+     },
+     "pinnacle": {
+      "over": 1.98,
+      "under": 1.88
+     },
+     "books": 7
+    }
+   },
+   {
+    "id": "2d35573021ca035b35bd0414818bedd9",
+    "sportKey": "basketball_nba",
+    "commenceUtc": "2026-12-17T00:10:00Z",
+    "homeEn": "Detroit Pistons",
+    "awayEn": "Phoenix Suns",
+    "books": 25,
+    "consensus": {
+     "home": 1.5,
+     "away": 2.6
+    },
+    "pinnacle": {
+     "home": 1.53,
+     "away": 2.64
+    },
+    "totals": {
+     "point": 216.5,
+     "consensus": {
+      "over": 1.91,
+      "under": 1.9
+     },
+     "pinnacle": {
+      "over": 2.02,
+      "under": 1.85
+     },
+     "books": 10
+    }
+   },
+   {
+    "id": "acd153129308ebf0636ee9f5f501fb72",
+    "sportKey": "basketball_nba",
+    "commenceUtc": "2026-12-17T00:10:00Z",
+    "homeEn": "Indiana Pacers",
+    "awayEn": "Golden State Warriors",
+    "books": 25,
+    "consensus": {
+     "home": 1.825,
+     "away": 1.99
+    },
+    "pinnacle": {
+     "away": 1.97,
+     "home": 1.92
+    },
+    "totals": {
+     "point": 233.0,
+     "consensus": {
+      "over": 1.91,
+      "under": 1.91
+     },
+     "pinnacle": {
+      "over": 1.94,
+      "under": 1.93
+     },
+     "books": 6
+    }
+   },
+   {
+    "id": "2b68e7dbac365b07cf0f50bb3b6ae033",
+    "sportKey": "basketball_nba",
+    "commenceUtc": "2026-12-17T00:40:00Z",
+    "homeEn": "Brooklyn Nets",
+    "awayEn": "Dallas Mavericks",
+    "books": 25,
+    "consensus": {
+     "home": 2.3,
+     "away": 1.62
+    },
+    "pinnacle": {
+     "home": 2.38,
+     "away": 1.64
+    },
+    "totals": {
+     "point": 225.5,
+     "consensus": {
+      "over": 1.91,
+      "under": 1.91
+     },
+     "pinnacle": {
+      "over": 1.93,
+      "under": 1.93
+     },
+     "books": 15
+    }
+   },
+   {
+    "id": "8f086ea69c49c3442192198a95bc79e8",
+    "sportKey": "basketball_nba",
+    "commenceUtc": "2026-12-17T00:40:00Z",
+    "homeEn": "Toronto Raptors",
+    "awayEn": "San Antonio Spurs",
+    "books": 21,
+    "consensus": {
+     "home": 2.0,
+     "away": 1.81
+    },
+    "pinnacle": {
+     "away": 1.88,
+     "home": 2.01
+    },
+    "totals": {
+     "point": 218.5,
+     "consensus": {
+      "over": 1.91,
+      "under": 1.91
+     },
+     "pinnacle": {},
+     "books": 7
+    }
+   },
+   {
+    "id": "e746cc4d682ab4de0e5f5f8d43e995c2",
+    "sportKey": "basketball_nba",
+    "commenceUtc": "2026-12-17T01:10:00Z",
+    "homeEn": "Chicago Bulls",
+    "awayEn": "Utah Jazz",
+    "books": 25,
+    "consensus": {
+     "home": 1.74,
+     "away": 2.1
+    },
+    "pinnacle": {
+     "home": 1.79,
+     "away": 2.13
+    },
+    "totals": {
+     "point": 235.5,
+     "consensus": {
+      "over": 1.91,
+      "under": 1.91
+     },
+     "pinnacle": {},
+     "books": 7
+    }
+   },
+   {
+    "id": "22473e82c56f0132a1d7b7f6a17369b2",
+    "sportKey": "basketball_nba",
+    "commenceUtc": "2026-12-17T01:10:00Z",
+    "homeEn": "Memphis Grizzlies",
+    "awayEn": "Miami Heat",
+    "books": 25,
+    "consensus": {
+     "home": 2.15,
+     "away": 1.72
+    },
+    "pinnacle": {
+     "home": 2.16,
+     "away": 1.76
+    },
+    "totals": {
+     "point": 228.5,
+     "consensus": {
+      "over": 1.83,
+      "under": 1.93
+     },
+     "pinnacle": {
+      "over": 1.93,
+      "under": 1.94
+     },
+     "books": 9
+    }
+   },
+   {
+    "id": "70168519507adc9713c8efb4db3d0947",
+    "sportKey": "basketball_nba",
+    "commenceUtc": "2026-12-17T01:10:00Z",
+    "homeEn": "New Orleans Pelicans",
+    "awayEn": "New York Knicks",
+    "books": 25,
+    "consensus": {
+     "home": 3.0,
+     "away": 1.4
+    },
+    "pinnacle": {
+     "home": 3.02,
+     "away": 1.42
+    },
+    "totals": {
+     "point": 223.5,
+     "consensus": {
+      "over": 1.83,
+      "under": 1.93
+     },
+     "pinnacle": {},
+     "books": 11
+    }
+   },
+   {
+    "id": "17d31bfbbb6873458ab165e698b20714",
+    "sportKey": "basketball_nba",
+    "commenceUtc": "2026-12-17T01:10:00Z",
+    "homeEn": "Oklahoma City Thunder",
+    "awayEn": "Sacramento Kings",
+    "books": 25,
+    "consensus": {
+     "home": 1.11,
+     "away": 6.55
+    },
+    "pinnacle": {
+     "home": 1.13,
+     "away": 6.39
+    },
+    "totals": {
+     "point": 227.5,
+     "consensus": {
+      "over": 1.91,
+      "under": 1.91
+     },
+     "pinnacle": {
+      "over": 1.95,
+      "under": 1.91
+     },
+     "books": 8
+    }
+   },
+   {
+    "id": "7e166451c3b8a399a026860b1dd00ab6",
+    "sportKey": "basketball_nba",
+    "commenceUtc": "2026-12-17T01:40:00Z",
+    "homeEn": "Houston Rockets",
+    "awayEn": "Milwaukee Bucks",
+    "books": 24,
+    "consensus": {
+     "home": 1.1,
+     "away": 7.2
+    },
+    "pinnacle": {
+     "home": 1.11,
+     "away": 7.34
+    },
+    "totals": {
+     "point": 228.5,
+     "consensus": {
+      "over": 1.88,
+      "under": 1.905
+     },
+     "pinnacle": {},
+     "books": 8
+    }
+   },
+   {
+    "id": "16f867fb5d297f5c60361395cdce6950",
+    "sportKey": "basketball_nba",
+    "commenceUtc": "2026-12-17T02:40:00Z",
+    "homeEn": "Minnesota Timberwolves",
+    "awayEn": "Los Angeles Lakers",
+    "books": 25,
+    "consensus": {
+     "home": 1.685,
+     "away": 2.2
+    },
+    "pinnacle": {
+     "away": 2.27,
+     "home": 1.69
+    },
+    "totals": {
+     "point": 225.5,
+     "consensus": {
+      "over": 1.91,
+      "under": 1.91
+     },
+     "pinnacle": {},
+     "books": 10
     }
    }
   ]
