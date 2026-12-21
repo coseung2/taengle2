@@ -1,321 +1,31 @@
 {
  "source": "the-odds-api.com",
  "regions": "eu",
- "fetchedAt": "2026-12-20T12:28:06.767811+09:00",
+ "fetchedAt": "2026-12-21T09:08:06.959337+09:00",
  "accounts": 2,
- "accountOffset": 0,
- "creditsRemaining": 770,
+ "accountOffset": 1,
+ "creditsRemaining": 766,
  "creditsByAccount": {
-  "account-1": 386,
-  "account-2": 384
+  "account-1": 384,
+  "account-2": 382
  },
  "refreshIntervalMinutes": 630,
  "maxSportsPerRun": 7,
  "estimatedCreditsPerRun": 4,
  "activeLeagues": [
-  "에레디비",
+  "NBA",
   "라리가"
  ],
  "fetchedLeagues": [
-  "에레디비",
+  "NBA",
   "라리가"
  ],
  "leagueFetchedAt": {
-  "에레디비": "2026-12-20T12:28:06.767811+09:00",
-  "라리가": "2026-12-20T12:28:06.767811+09:00"
+  "라리가": "2026-12-21T09:08:06.959337+09:00",
+  "NBA": "2026-12-21T09:08:06.959337+09:00"
  },
  "leagues": {
-  "에레디비": [
-   {
-    "id": "cfd920b2d2ab74a4aca0d260556fd330",
-    "sportKey": "soccer_netherlands_eredivisie",
-    "commenceUtc": "2026-12-20T11:15:00Z",
-    "homeEn": "NEC Nijmegen",
-    "awayEn": "ADO Den Haag",
-    "books": 22,
-    "consensus": {
-     "home": 1.445,
-     "draw": 4.8,
-     "away": 5.8
-    },
-    "pinnacle": {
-     "away": 5.97,
-     "home": 1.51,
-     "draw": 4.9
-    },
-    "totals": {
-     "point": 3.5,
-     "consensus": {
-      "over": 1.92,
-      "under": 1.83
-     },
-     "pinnacle": {
-      "over": 2.04,
-      "under": 1.85
-     },
-     "books": 13
-    }
-   },
-   {
-    "id": "9900b61fc793825ddc8148f9efeb34ea",
-    "sportKey": "soccer_netherlands_eredivisie",
-    "commenceUtc": "2026-12-20T13:30:00Z",
-    "homeEn": "Feyenoord",
-    "awayEn": "FC Twente Enschede",
-    "books": 22,
-    "consensus": {
-     "home": 2.02,
-     "draw": 3.865,
-     "away": 3.125
-    },
-    "pinnacle": {
-     "away": 3.25,
-     "home": 2.08,
-     "draw": 4.11
-    },
-    "totals": {
-     "point": 3.5,
-     "consensus": {
-      "over": 2.0,
-      "under": 1.79
-     },
-     "pinnacle": {
-      "over": 2.04,
-      "under": 1.85
-     },
-     "books": 13
-    }
-   },
-   {
-    "id": "f899fb2ee707e3a74b06585d50c49aab",
-    "sportKey": "soccer_netherlands_eredivisie",
-    "commenceUtc": "2026-12-20T13:30:00Z",
-    "homeEn": "SC Cambuur",
-    "awayEn": "Groningen",
-    "books": 22,
-    "consensus": {
-     "home": 2.64,
-     "draw": 3.69,
-     "away": 2.395
-    },
-    "pinnacle": {
-     "away": 2.43,
-     "home": 2.77,
-     "draw": 3.87
-    },
-    "totals": {
-     "point": 3.5,
-     "consensus": {
-      "over": 1.995,
-      "under": 1.775
-     },
-     "pinnacle": {},
-     "books": 12
-    }
-   },
-   {
-    "id": "bfcd460f28a448ec83a6fc205ec7164d",
-    "sportKey": "soccer_netherlands_eredivisie",
-    "commenceUtc": "2026-12-20T15:45:00Z",
-    "homeEn": "Go Ahead Eagles",
-    "awayEn": "Ajax",
-    "books": 22,
-    "consensus": {
-     "home": 4.87,
-     "draw": 4.5,
-     "away": 1.57
-    },
-    "pinnacle": {
-     "away": 1.58,
-     "home": 5.1,
-     "draw": 4.68
-    },
-    "totals": {
-     "point": 3.5,
-     "consensus": {
-      "over": 1.87,
-      "under": 1.9
-     },
-     "pinnacle": {
-      "over": 1.93,
-      "under": 1.93
-     },
-     "books": 13
-    }
-   },
-   {
-    "id": "64ebd69afb820c20cacf734c23e4325e",
-    "sportKey": "soccer_netherlands_eredivisie",
-    "commenceUtc": "2026-12-20T19:00:00Z",
-    "homeEn": "PSV Eindhoven",
-    "awayEn": "FC Zwolle",
-    "books": 22,
-    "consensus": {
-     "home": 1.11,
-     "draw": 9.915,
-     "away": 16.0
-    },
-    "pinnacle": {
-     "away": 18.96,
-     "home": 1.11,
-     "draw": 11.89
-    },
-    "totals": {
-     "point": 4.5,
-     "consensus": {
-      "over": 2.06,
-      "under": 1.725
-     },
-     "pinnacle": {},
-     "books": 10
-    }
-   }
-  ],
   "라리가": [
-   {
-    "id": "28bfbdee12aebdbb2d7447d3b355f1ef",
-    "sportKey": "soccer_spain_la_liga",
-    "commenceUtc": "2026-12-20T13:00:00Z",
-    "homeEn": "Rayo Vallecano",
-    "awayEn": "Málaga",
-    "books": 21,
-    "consensus": {
-     "home": 1.55,
-     "draw": 4.35,
-     "away": 5.79
-    },
-    "pinnacle": {
-     "away": 5.79,
-     "home": 1.56,
-     "draw": 4.52
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.64,
-      "under": 2.29
-     },
-     "pinnacle": {},
-     "books": 11
-    }
-   },
-   {
-    "id": "26db0f34cd9185b4ee432fa46b96cbcb",
-    "sportKey": "soccer_spain_la_liga",
-    "commenceUtc": "2026-12-20T15:15:00Z",
-    "homeEn": "Celta Vigo",
-    "awayEn": "Atlético Madrid",
-    "books": 20,
-    "consensus": {
-     "home": 3.645,
-     "draw": 3.37,
-     "away": 2.05
-    },
-    "pinnacle": {
-     "away": 2.14,
-     "home": 3.73,
-     "draw": 3.37
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 2.005,
-      "under": 1.805
-     },
-     "pinnacle": {
-      "over": 2.13,
-      "under": 1.79
-     },
-     "books": 14
-    }
-   },
-   {
-    "id": "b6df888a4e89e3e431437e7d5bc8c56b",
-    "sportKey": "soccer_spain_la_liga",
-    "commenceUtc": "2026-12-20T17:30:00Z",
-    "homeEn": "Alavés",
-    "awayEn": "Elche CF",
-    "books": 21,
-    "consensus": {
-     "home": 1.81,
-     "draw": 3.6,
-     "away": 4.4
-    },
-    "pinnacle": {
-     "home": 1.85,
-     "away": 4.6,
-     "draw": 3.65
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.87,
-      "under": 1.95
-     },
-     "pinnacle": {
-      "over": 1.88,
-      "under": 2.0
-     },
-     "books": 14
-    }
-   },
-   {
-    "id": "e37452b3e3fadd50727efd890672c99b",
-    "sportKey": "soccer_spain_la_liga",
-    "commenceUtc": "2026-12-20T17:30:00Z",
-    "homeEn": "Getafe",
-    "awayEn": "Levante",
-    "books": 21,
-    "consensus": {
-     "home": 2.35,
-     "draw": 3.1,
-     "away": 3.2
-    },
-    "pinnacle": {
-     "home": 2.37,
-     "away": 3.38,
-     "draw": 3.19
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 2.25,
-      "under": 1.64
-     },
-     "pinnacle": {},
-     "books": 12
-    }
-   },
-   {
-    "id": "f39ad3b2d7ee539f8c661ce41b931a29",
-    "sportKey": "soccer_spain_la_liga",
-    "commenceUtc": "2026-12-20T20:00:00Z",
-    "homeEn": "Deportivo La Coruña",
-    "awayEn": "Real Madrid",
-    "books": 21,
-    "consensus": {
-     "home": 12.25,
-     "draw": 7.1,
-     "away": 1.21
-    },
-    "pinnacle": {
-     "home": 12.71,
-     "away": 1.21,
-     "draw": 7.45
-    },
-    "totals": {
-     "point": 3.5,
-     "consensus": {
-      "over": 1.895,
-      "under": 1.955
-     },
-     "pinnacle": {
-      "over": 1.88,
-      "under": 2.0
-     },
-     "books": 12
-    }
-   },
    {
     "id": "757d17128db67ba3b3eb351149229ff8",
     "sportKey": "soccer_spain_la_liga",
@@ -324,20 +34,20 @@
     "awayEn": "Real Betis",
     "books": 21,
     "consensus": {
-     "home": 1.91,
-     "draw": 3.7,
-     "away": 3.75
+     "home": 1.9,
+     "draw": 3.75,
+     "away": 3.8
     },
     "pinnacle": {
-     "home": 1.92,
-     "away": 3.87,
+     "home": 1.93,
+     "away": 3.85,
      "draw": 3.96
     },
     "totals": {
      "point": 2.5,
      "consensus": {
-      "over": 1.665,
-      "under": 2.17
+      "over": 1.63,
+      "under": 2.22
      },
      "pinnacle": {},
      "books": 10
@@ -349,11 +59,11 @@
     "commenceUtc": "2027-01-02T13:00:00Z",
     "homeEn": "Rayo Vallecano",
     "awayEn": "Atlético Madrid",
-    "books": 15,
+    "books": 16,
     "consensus": {
-     "home": 4.4,
-     "draw": 3.9,
-     "away": 1.75
+     "home": 4.5,
+     "draw": 3.875,
+     "away": 1.74
     },
     "pinnacle": {
      "away": 1.76,
@@ -363,7 +73,7 @@
     "totals": {
      "point": 2.5,
      "consensus": {
-      "over": 1.7,
+      "over": 1.68,
       "under": 2.15
      },
      "pinnacle": {},
@@ -376,11 +86,11 @@
     "commenceUtc": "2027-01-02T15:15:00Z",
     "homeEn": "Levante",
     "awayEn": "Valencia",
-    "books": 16,
+    "books": 17,
     "consensus": {
      "home": 2.55,
      "draw": 3.35,
-     "away": 2.68
+     "away": 2.7
     },
     "pinnacle": {
      "home": 2.52,
@@ -390,14 +100,14 @@
     "totals": {
      "point": 2.5,
      "consensus": {
-      "over": 1.91,
+      "over": 1.9,
       "under": 1.87
      },
      "pinnacle": {
       "over": 1.95,
       "under": 1.88
      },
-     "books": 10
+     "books": 11
     }
    },
    {
@@ -406,11 +116,11 @@
     "commenceUtc": "2027-01-02T17:30:00Z",
     "homeEn": "Real Sociedad",
     "awayEn": "CA Osasuna",
-    "books": 16,
+    "books": 17,
     "consensus": {
      "home": 1.68,
-     "draw": 4.025,
-     "away": 4.6
+     "draw": 4.0,
+     "away": 4.67
     },
     "pinnacle": {
      "away": 4.74,
@@ -433,28 +143,28 @@
     "commenceUtc": "2027-01-02T20:00:00Z",
     "homeEn": "Espanyol",
     "awayEn": "Barcelona",
-    "books": 16,
+    "books": 17,
     "consensus": {
-     "home": 9.14,
-     "draw": 6.335,
+     "home": 10.0,
+     "draw": 6.5,
      "away": 1.24
     },
     "pinnacle": {
-     "away": 1.26,
-     "home": 9.28,
-     "draw": 6.37
+     "away": 1.24,
+     "home": 9.84,
+     "draw": 6.47
     },
     "totals": {
      "point": 3.5,
      "consensus": {
-      "over": 1.84,
-      "under": 1.92
+      "over": 1.81,
+      "under": 1.93
      },
      "pinnacle": {
-      "over": 1.91,
-      "under": 1.91
+      "over": 1.88,
+      "under": 1.93
      },
-     "books": 8
+     "books": 9
     }
    },
    {
@@ -463,22 +173,22 @@
     "commenceUtc": "2027-01-03T13:00:00Z",
     "homeEn": "Villarreal",
     "awayEn": "Sevilla",
-    "books": 16,
+    "books": 17,
     "consensus": {
      "home": 1.93,
-     "draw": 3.7,
-     "away": 3.71
+     "draw": 3.75,
+     "away": 3.7
     },
     "pinnacle": {
-     "away": 3.72,
-     "home": 1.94,
-     "draw": 3.78
+     "away": 3.71,
+     "home": 1.93,
+     "draw": 3.85
     },
     "totals": {
      "point": 2.5,
      "consensus": {
-      "over": 1.62,
-      "under": 2.22
+      "over": 1.58,
+      "under": 2.3
      },
      "pinnacle": {},
      "books": 9
@@ -490,28 +200,28 @@
     "commenceUtc": "2027-01-03T15:15:00Z",
     "homeEn": "Real Madrid",
     "awayEn": "Getafe",
-    "books": 16,
+    "books": 17,
     "consensus": {
      "home": 1.08,
-     "draw": 10.75,
+     "draw": 10.5,
      "away": 18.0
     },
     "pinnacle": {
-     "away": 22.88,
+     "away": 23.54,
      "home": 1.08,
-     "draw": 12.63
+     "draw": 12.75
     },
     "totals": {
      "point": 3.5,
      "consensus": {
       "over": 1.84,
-      "under": 1.9
+      "under": 1.91
      },
      "pinnacle": {
-      "over": 1.8,
-      "under": 2.03
+      "over": 1.84,
+      "under": 1.98
      },
-     "books": 8
+     "books": 9
     }
    },
    {
@@ -520,11 +230,11 @@
     "commenceUtc": "2027-01-03T17:30:00Z",
     "homeEn": "Real Racing Club de Santander",
     "awayEn": "Athletic Bilbao",
-    "books": 16,
+    "books": 17,
     "consensus": {
-     "home": 4.075,
-     "draw": 4.025,
-     "away": 1.73
+     "home": 4.2,
+     "draw": 4.05,
+     "away": 1.72
     },
     "pinnacle": {
      "away": 1.72,
@@ -534,8 +244,8 @@
     "totals": {
      "point": 3.5,
      "consensus": {
-      "over": 2.28,
-      "under": 1.6
+      "over": 2.25,
+      "under": 1.61
      },
      "pinnacle": {},
      "books": 7
@@ -547,28 +257,28 @@
     "commenceUtc": "2027-01-03T17:30:00Z",
     "homeEn": "Málaga",
     "awayEn": "Elche CF",
-    "books": 16,
+    "books": 17,
     "consensus": {
-     "home": 2.5,
+     "home": 2.55,
      "draw": 3.5,
      "away": 2.6
     },
     "pinnacle": {
-     "away": 2.69,
-     "home": 2.54,
+     "away": 2.61,
+     "home": 2.62,
      "draw": 3.56
     },
     "totals": {
      "point": 2.5,
      "consensus": {
-      "over": 1.75,
-      "under": 2.045
+      "over": 1.76,
+      "under": 2.05
      },
      "pinnacle": {
       "over": 1.77,
       "under": 2.1
      },
-     "books": 10
+     "books": 11
     }
    },
    {
@@ -577,11 +287,11 @@
     "commenceUtc": "2027-01-03T20:00:00Z",
     "homeEn": "Celta Vigo",
     "awayEn": "Deportivo La Coruña",
-    "books": 16,
+    "books": 17,
     "consensus": {
-     "home": 1.845,
-     "draw": 3.55,
-     "away": 4.275
+     "home": 1.85,
+     "draw": 3.5,
+     "away": 4.3
     },
     "pinnacle": {
      "home": 1.84,
@@ -591,14 +301,14 @@
     "totals": {
      "point": 2.5,
      "consensus": {
-      "over": 2.01,
-      "under": 1.785
+      "over": 2.02,
+      "under": 1.78
      },
      "pinnacle": {
       "over": 2.04,
       "under": 1.81
      },
-     "books": 10
+     "books": 11
     }
    },
    {
@@ -609,23 +319,162 @@
     "awayEn": "Alavés",
     "books": 16,
     "consensus": {
-     "home": 1.595,
-     "draw": 4.2,
-     "away": 4.935
+     "home": 1.65,
+     "draw": 4.115,
+     "away": 4.605
     },
     "pinnacle": {
-     "away": 5.1,
-     "home": 1.61,
-     "draw": 4.27
+     "away": 4.61,
+     "home": 1.69,
+     "draw": 4.13
     },
     "totals": {
      "point": 2.5,
      "consensus": {
-      "over": 1.62,
-      "under": 2.27
+      "over": 1.65,
+      "under": 2.22
      },
      "pinnacle": {},
      "books": 9
+    }
+   }
+  ],
+  "NBA": [
+   {
+    "id": "f619028bc3348673fa24593a827e1b4f",
+    "sportKey": "basketball_nba",
+    "commenceUtc": "2026-12-21T00:10:00Z",
+    "homeEn": "Atlanta Hawks",
+    "awayEn": "Oklahoma City Thunder",
+    "books": 24,
+    "consensus": {
+     "home": 1.9,
+     "away": 1.9
+    },
+    "pinnacle": {
+     "home": 1.95,
+     "away": 1.97
+    },
+    "totals": {
+     "point": 228.5,
+     "consensus": {
+      "over": 1.91,
+      "under": 1.9
+     },
+     "pinnacle": {},
+     "books": 9
+    }
+   },
+   {
+    "id": "7368856be3f6d4491e4926d982f05ff8",
+    "sportKey": "basketball_nba",
+    "commenceUtc": "2026-12-21T00:10:00Z",
+    "homeEn": "New Orleans Pelicans",
+    "awayEn": "San Antonio Spurs",
+    "books": 24,
+    "consensus": {
+     "home": 4.345,
+     "away": 1.23
+    },
+    "pinnacle": {
+     "home": 4.41,
+     "away": 1.25
+    },
+    "totals": {
+     "point": 225.0,
+     "consensus": {
+      "over": 1.91,
+      "under": 1.915
+     },
+     "pinnacle": {
+      "over": 1.94,
+      "under": 1.94
+     },
+     "books": 6
+    }
+   },
+   {
+    "id": "e58faf763286daa4529f08c169a0f70a",
+    "sportKey": "basketball_nba",
+    "commenceUtc": "2026-12-21T01:10:00Z",
+    "homeEn": "Boston Celtics",
+    "awayEn": "Detroit Pistons",
+    "books": 25,
+    "consensus": {
+     "home": 1.27,
+     "away": 3.8
+    },
+    "pinnacle": {
+     "home": 1.29,
+     "away": 3.91
+    },
+    "totals": {
+     "point": 214.5,
+     "consensus": {
+      "over": 1.91,
+      "under": 1.91
+     },
+     "pinnacle": {
+      "over": 1.91,
+      "under": 1.97
+     },
+     "books": 18
+    }
+   },
+   {
+    "id": "b1721a91fff98ad0e9ea93c9efdff72e",
+    "sportKey": "basketball_nba",
+    "commenceUtc": "2026-12-21T01:10:00Z",
+    "homeEn": "Milwaukee Bucks",
+    "awayEn": "Golden State Warriors",
+    "books": 25,
+    "consensus": {
+     "home": 3.1,
+     "away": 1.37
+    },
+    "pinnacle": {
+     "away": 1.41,
+     "home": 3.08
+    },
+    "totals": {
+     "point": 231.5,
+     "consensus": {
+      "over": 1.86,
+      "under": 1.88
+     },
+     "pinnacle": {
+      "over": 1.86,
+      "under": 2.01
+     },
+     "books": 9
+    }
+   },
+   {
+    "id": "0f149fbe9cee55717a879f879613bbc2",
+    "sportKey": "basketball_nba",
+    "commenceUtc": "2026-12-21T03:10:00Z",
+    "homeEn": "Los Angeles Clippers",
+    "awayEn": "Indiana Pacers",
+    "books": 25,
+    "consensus": {
+     "home": 2.55,
+     "away": 1.54
+    },
+    "pinnacle": {
+     "away": 1.55,
+     "home": 2.66
+    },
+    "totals": {
+     "point": 225.0,
+     "consensus": {
+      "over": 1.91,
+      "under": 1.91
+     },
+     "pinnacle": {
+      "over": 1.94,
+      "under": 1.94
+     },
+     "books": 7
     }
    }
   ]
