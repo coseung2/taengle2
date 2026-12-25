@@ -1,13 +1,13 @@
 {
  "source": "the-odds-api.com",
  "regions": "eu",
- "fetchedAt": "2026-12-25T08:40:53.264976+09:00",
+ "fetchedAt": "2026-12-25T21:51:00.216003+09:00",
  "accounts": 2,
- "accountOffset": 1,
- "creditsRemaining": 754,
+ "accountOffset": 0,
+ "creditsRemaining": 750,
  "creditsByAccount": {
-  "account-1": 376,
-  "account-2": 378
+  "account-1": 374,
+  "account-2": 376
  },
  "refreshIntervalMinutes": 630,
  "maxSportsPerRun": 7,
@@ -21,8 +21,8 @@
   "EFL챔"
  ],
  "leagueFetchedAt": {
-  "NBA": "2026-12-25T08:40:53.264976+09:00",
-  "EFL챔": "2026-12-25T08:40:53.264976+09:00"
+  "NBA": "2026-12-25T21:51:00.216003+09:00",
+  "EFL챔": "2026-12-25T21:51:00.216003+09:00"
  },
  "leagues": {
   "NBA": [
@@ -34,12 +34,12 @@
     "awayEn": "San Antonio Spurs",
     "books": 25,
     "consensus": {
-     "home": 2.75,
-     "away": 1.47
+     "home": 2.7,
+     "away": 1.49
     },
     "pinnacle": {
-     "home": 2.85,
-     "away": 1.47
+     "home": 2.7,
+     "away": 1.51
     },
     "totals": {
      "point": 213.5,
@@ -48,10 +48,10 @@
       "under": 1.91
      },
      "pinnacle": {
-      "over": 1.91,
-      "under": 1.96
+      "over": 1.88,
+      "under": 2.01
      },
-     "books": 17
+     "books": 14
     }
    },
    {
@@ -62,24 +62,21 @@
     "awayEn": "Miami Heat",
     "books": 25,
     "consensus": {
-     "home": 1.42,
-     "away": 2.9
+     "home": 1.43,
+     "away": 2.85
     },
     "pinnacle": {
-     "home": 1.45,
-     "away": 2.93
+     "home": 1.46,
+     "away": 2.87
     },
     "totals": {
      "point": 226.5,
      "consensus": {
-      "over": 1.865,
-      "under": 1.925
+      "over": 1.86,
+      "under": 1.92
      },
-     "pinnacle": {
-      "over": 1.93,
-      "under": 1.94
-     },
-     "books": 14
+     "pinnacle": {},
+     "books": 10
     }
    },
    {
@@ -90,21 +87,21 @@
     "awayEn": "Philadelphia 76ers",
     "books": 25,
     "consensus": {
-     "home": 1.62,
-     "away": 2.35
+     "home": 1.95,
+     "away": 1.87
     },
     "pinnacle": {
-     "home": 1.63,
-     "away": 2.4
+     "home": 1.93,
+     "away": 1.95
     },
     "totals": {
-     "point": 223.5,
+     "point": 219.5,
      "consensus": {
-      "over": 1.89,
-      "under": 1.9
+      "over": 1.905,
+      "under": 1.91
      },
      "pinnacle": {},
-     "books": 11
+     "books": 12
     }
    },
    {
@@ -115,21 +112,24 @@
     "awayEn": "Oklahoma City Thunder",
     "books": 25,
     "consensus": {
-     "home": 1.47,
-     "away": 2.74
+     "home": 1.5,
+     "away": 2.6
     },
     "pinnacle": {
-     "home": 1.51,
-     "away": 2.72
+     "home": 1.55,
+     "away": 2.58
     },
     "totals": {
-     "point": 224.5,
+     "point": 223.5,
      "consensus": {
       "over": 1.91,
-      "under": 1.895
+      "under": 1.91
      },
-     "pinnacle": {},
-     "books": 10
+     "pinnacle": {
+      "over": 1.9,
+      "under": 1.97
+     },
+     "books": 16
     }
    },
    {
@@ -140,21 +140,21 @@
     "awayEn": "Denver Nuggets",
     "books": 25,
     "consensus": {
-     "home": 2.33,
-     "away": 1.62
+     "home": 2.6,
+     "away": 1.5
     },
     "pinnacle": {
-     "away": 1.63,
-     "home": 2.39
+     "away": 1.52,
+     "home": 2.67
     },
     "totals": {
-     "point": 236.5,
+     "point": 234.5,
      "consensus": {
-      "over": 1.9,
+      "over": 1.91,
       "under": 1.91
      },
      "pinnacle": {},
-     "books": 11
+     "books": 15
     }
    }
   ],
@@ -169,18 +169,18 @@
     "consensus": {
      "home": 2.25,
      "draw": 3.59,
-     "away": 2.9
+     "away": 2.89
     },
     "pinnacle": {
-     "home": 2.29,
-     "away": 2.91,
-     "draw": 3.75
+     "home": 2.31,
+     "away": 2.94,
+     "draw": 3.8
     },
     "totals": {
      "point": 2.5,
      "consensus": {
-      "over": 1.62,
-      "under": 2.19
+      "over": 1.61,
+      "under": 2.2
      },
      "pinnacle": {},
      "books": 11
@@ -195,23 +195,23 @@
     "books": 22,
     "consensus": {
      "home": 3.15,
-     "draw": 3.48,
-     "away": 2.165
+     "draw": 3.475,
+     "away": 2.15
     },
     "pinnacle": {
      "away": 2.19,
-     "home": 3.21,
-     "draw": 3.58
+     "home": 3.29,
+     "draw": 3.63
     },
     "totals": {
      "point": 2.5,
      "consensus": {
       "over": 1.82,
-      "under": 1.94
+      "under": 1.93
      },
      "pinnacle": {
-      "over": 1.88,
-      "under": 1.95
+      "over": 1.9,
+      "under": 1.97
      },
      "books": 15
     }
@@ -236,7 +236,7 @@
     "totals": {
      "point": 2.5,
      "consensus": {
-      "over": 1.8,
+      "over": 1.82,
       "under": 1.93
      },
      "pinnacle": {},
@@ -257,8 +257,8 @@
     },
     "pinnacle": {
      "away": 4.9,
-     "home": 1.66,
-     "draw": 4.06
+     "home": 1.67,
+     "draw": 4.03
     },
     "totals": {
      "point": 2.5,
@@ -285,7 +285,7 @@
     "pinnacle": {
      "home": 2.11,
      "away": 3.1,
-     "draw": 3.97
+     "draw": 3.99
     },
     "totals": {
      "point": 3.5,
@@ -305,9 +305,9 @@
     "awayEn": "Southampton",
     "books": 22,
     "consensus": {
-     "home": 3.7,
-     "draw": 3.715,
-     "away": 1.88
+     "home": 3.695,
+     "draw": 3.675,
+     "away": 1.885
     },
     "pinnacle": {
      "home": 3.81,
@@ -332,24 +332,24 @@
     "awayEn": "Derby County",
     "books": 20,
     "consensus": {
-     "home": 2.415,
+     "home": 2.41,
      "draw": 3.28,
      "away": 2.88
     },
     "pinnacle": {
-     "away": 2.99,
-     "home": 2.43,
-     "draw": 3.33
+     "away": 2.94,
+     "home": 2.41,
+     "draw": 3.41
     },
     "totals": {
      "point": 2.5,
      "consensus": {
       "over": 1.93,
-      "under": 1.8
+      "under": 1.81
      },
      "pinnacle": {
-      "over": 2.01,
-      "under": 1.83
+      "over": 1.93,
+      "under": 1.92
      },
      "books": 15
     }
@@ -362,23 +362,23 @@
     "awayEn": "West Bromwich Albion",
     "books": 22,
     "consensus": {
-     "home": 3.9,
-     "draw": 3.36,
+     "home": 3.85,
+     "draw": 3.355,
      "away": 1.95
     },
     "pinnacle": {
-     "home": 4.09,
-     "away": 1.95,
-     "draw": 3.42
+     "home": 3.96,
+     "away": 1.99,
+     "draw": 3.4
     },
     "totals": {
      "point": 2.5,
      "consensus": {
-      "over": 2.09,
+      "over": 2.095,
       "under": 1.68
      },
      "pinnacle": {},
-     "books": 13
+     "books": 14
     }
    },
    {
@@ -390,13 +390,13 @@
     "books": 22,
     "consensus": {
      "home": 1.7,
-     "draw": 4.0,
+     "draw": 3.975,
      "away": 4.3
     },
     "pinnacle": {
-     "away": 4.31,
-     "home": 1.75,
-     "draw": 4.06
+     "away": 4.38,
+     "home": 1.73,
+     "draw": 4.08
     },
     "totals": {
      "point": 2.5,
@@ -416,14 +416,14 @@
     "awayEn": "Watford",
     "books": 22,
     "consensus": {
-     "home": 1.905,
-     "draw": 3.45,
-     "away": 3.895
+     "home": 1.9,
+     "draw": 3.4,
+     "away": 3.975
     },
     "pinnacle": {
-     "home": 1.9,
-     "away": 4.12,
-     "draw": 3.55
+     "home": 1.88,
+     "away": 4.17,
+     "draw": 3.6
     },
     "totals": {
      "point": 2.5,
@@ -455,7 +455,7 @@
     "totals": {
      "point": 2.5,
      "consensus": {
-      "over": 2.38,
+      "over": 2.4,
       "under": 1.53
      },
      "pinnacle": {},
@@ -470,14 +470,14 @@
     "awayEn": "Swansea City",
     "books": 22,
     "consensus": {
-     "home": 1.52,
-     "draw": 4.3,
-     "away": 5.775
+     "home": 1.51,
+     "draw": 4.275,
+     "away": 5.81
     },
     "pinnacle": {
-     "away": 5.76,
-     "home": 1.54,
-     "draw": 4.35
+     "away": 6.17,
+     "home": 1.5,
+     "draw": 4.45
     },
     "totals": {
      "point": 2.5,
@@ -543,7 +543,7 @@
     "awayEn": "Stoke City",
     "books": 11,
     "consensus": {
-     "home": 2.43,
+     "home": 2.45,
      "draw": 3.2,
      "away": 2.7
     },
@@ -589,9 +589,9 @@
     "awayEn": "Charlton Athletic",
     "books": 10,
     "consensus": {
-     "home": 1.43,
-     "draw": 4.2,
-     "away": 5.95
+     "home": 1.44,
+     "draw": 4.25,
+     "away": 6.0
     },
     "pinnacle": {},
     "totals": {
@@ -658,9 +658,9 @@
     "awayEn": "Preston North End",
     "books": 11,
     "consensus": {
-     "home": 1.41,
-     "draw": 4.25,
-     "away": 6.4
+     "home": 1.42,
+     "draw": 4.3,
+     "away": 6.5
     },
     "pinnacle": {},
     "totals": {
@@ -682,8 +682,8 @@
     "books": 11,
     "consensus": {
      "home": 2.2,
-     "draw": 3.3,
-     "away": 2.9
+     "draw": 3.4,
+     "away": 2.95
     },
     "pinnacle": {},
     "totals": {
@@ -704,9 +704,9 @@
     "awayEn": "Wolverhampton Wanderers",
     "books": 11,
     "consensus": {
-     "home": 5.5,
+     "home": 5.51,
      "draw": 4.0,
-     "away": 1.49
+     "away": 1.5
     },
     "pinnacle": {},
     "totals": {
@@ -727,9 +727,9 @@
     "awayEn": "Cardiff City",
     "books": 10,
     "consensus": {
-     "home": 1.7,
-     "draw": 3.875,
-     "away": 3.8
+     "home": 1.715,
+     "draw": 3.925,
+     "away": 3.85
     },
     "pinnacle": {},
     "totals": {
@@ -751,8 +751,8 @@
     "books": 11,
     "consensus": {
      "home": 2.5,
-     "draw": 3.5,
-     "away": 2.4
+     "draw": 3.6,
+     "away": 2.43
     },
     "pinnacle": {},
     "totals": {
