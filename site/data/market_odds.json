@@ -1,865 +1,95 @@
 {
  "source": "the-odds-api.com",
  "regions": "eu",
- "fetchedAt": "2026-12-29T21:52:45.328540+09:00",
+ "fetchedAt": "2026-12-31T03:55:05.596588+09:00",
  "accounts": 2,
- "accountOffset": 0,
- "creditsRemaining": 728,
+ "accountOffset": 1,
+ "creditsRemaining": 726,
  "creditsByAccount": {
   "account-1": 364,
-  "account-2": 364
+  "account-2": 362
  },
  "refreshIntervalMinutes": 630,
  "maxSportsPerRun": 7,
- "estimatedCreditsPerRun": 4,
+ "estimatedCreditsPerRun": 2,
  "activeLeagues": [
-  "EFL챔",
   "NBA"
  ],
  "fetchedLeagues": [
-  "EFL챔",
   "NBA"
  ],
  "leagueFetchedAt": {
-  "NBA": "2026-12-29T21:52:45.328540+09:00",
-  "EFL챔": "2026-12-29T21:52:45.328540+09:00"
+  "NBA": "2026-12-31T03:55:05.596588+09:00"
  },
  "leagues": {
-  "EFL챔": [
-   {
-    "id": "e071b095b2c65b9f2657cef50f475b7b",
-    "sportKey": "soccer_efl_champ",
-    "commenceUtc": "2026-12-29T18:00:00Z",
-    "homeEn": "Wrexham AFC",
-    "awayEn": "Blackburn Rovers",
-    "books": 22,
-    "consensus": {
-     "home": 1.8,
-     "draw": 3.495,
-     "away": 4.42
-    },
-    "pinnacle": {
-     "away": 4.65,
-     "home": 1.84,
-     "draw": 3.65
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 2.01,
-      "under": 1.74
-     },
-     "pinnacle": {},
-     "books": 13
-    }
-   },
-   {
-    "id": "1464e5b2d666925ef7cf20fdc9540e0e",
-    "sportKey": "soccer_efl_champ",
-    "commenceUtc": "2026-12-29T19:45:00Z",
-    "homeEn": "Middlesbrough",
-    "awayEn": "Bolton Wanderers",
-    "books": 22,
-    "consensus": {
-     "home": 1.395,
-     "draw": 5.0,
-     "away": 6.75
-    },
-    "pinnacle": {
-     "away": 6.67,
-     "home": 1.43,
-     "draw": 5.38
-    },
-    "totals": {
-     "point": 3.5,
-     "consensus": {
-      "over": 2.12,
-      "under": 1.68
-     },
-     "pinnacle": {},
-     "books": 12
-    }
-   },
-   {
-    "id": "d81204c5ccbb5c398f828485430bd212",
-    "sportKey": "soccer_efl_champ",
-    "commenceUtc": "2026-12-29T19:45:00Z",
-    "homeEn": "Bristol City",
-    "awayEn": "Stoke City",
-    "books": 22,
-    "consensus": {
-     "home": 3.04,
-     "draw": 3.28,
-     "away": 2.3
-    },
-    "pinnacle": {
-     "home": 3.05,
-     "away": 2.44,
-     "draw": 3.42
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 2.03,
-      "under": 1.73
-     },
-     "pinnacle": {},
-     "books": 14
-    }
-   },
-   {
-    "id": "99af2e7079e930122d2be1d425da4bb7",
-    "sportKey": "soccer_efl_champ",
-    "commenceUtc": "2026-12-29T19:45:00Z",
-    "homeEn": "Burnley",
-    "awayEn": "Lincoln City",
-    "books": 22,
-    "consensus": {
-     "home": 2.2,
-     "draw": 3.3,
-     "away": 3.15
-    },
-    "pinnacle": {
-     "home": 2.32,
-     "away": 3.3,
-     "draw": 3.37
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.86,
-      "under": 1.88
-     },
-     "pinnacle": {
-      "over": 1.96,
-      "under": 1.93
-     },
-     "books": 15
-    }
-   },
-   {
-    "id": "329f6584171248cf65e86ad42b7934fb",
-    "sportKey": "soccer_efl_champ",
-    "commenceUtc": "2026-12-29T19:45:00Z",
-    "homeEn": "Norwich City",
-    "awayEn": "Charlton Athletic",
-    "books": 22,
-    "consensus": {
-     "home": 1.525,
-     "draw": 4.3,
-     "away": 5.5
-    },
-    "pinnacle": {
-     "away": 5.81,
-     "home": 1.56,
-     "draw": 4.56
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.595,
-      "under": 2.26
-     },
-     "pinnacle": {},
-     "books": 12
-    }
-   },
-   {
-    "id": "052cf565c951029b5c3a3fb75ba31b62",
-    "sportKey": "soccer_efl_champ",
-    "commenceUtc": "2026-12-29T19:45:00Z",
-    "homeEn": "Derby County",
-    "awayEn": "Sheffield United",
-    "books": 22,
-    "consensus": {
-     "home": 3.25,
-     "draw": 3.24,
-     "away": 2.215
-    },
-    "pinnacle": {
-     "home": 3.49,
-     "away": 2.24,
-     "draw": 3.35
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.98,
-      "under": 1.785
-     },
-     "pinnacle": {},
-     "books": 14
-    }
-   },
-   {
-    "id": "4ab02caf3f250a3f93f2bef187c94082",
-    "sportKey": "soccer_efl_champ",
-    "commenceUtc": "2026-12-29T19:45:00Z",
-    "homeEn": "Millwall",
-    "awayEn": "Portsmouth",
-    "books": 22,
-    "consensus": {
-     "home": 1.85,
-     "draw": 3.45,
-     "away": 4.2
-    },
-    "pinnacle": {
-     "home": 1.88,
-     "away": 4.5,
-     "draw": 3.6
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.99,
-      "under": 1.76
-     },
-     "pinnacle": {},
-     "books": 13
-    }
-   },
-   {
-    "id": "9ff1eae910f9d622906b6d019f1a6569",
-    "sportKey": "soccer_efl_champ",
-    "commenceUtc": "2026-12-29T19:45:00Z",
-    "homeEn": "West Bromwich Albion",
-    "awayEn": "Preston North End",
-    "books": 22,
-    "consensus": {
-     "home": 1.4,
-     "draw": 4.6,
-     "away": 7.1
-    },
-    "pinnacle": {
-     "away": 7.67,
-     "home": 1.43,
-     "draw": 4.91
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.68,
-      "under": 2.08
-     },
-     "pinnacle": {},
-     "books": 13
-    }
-   },
-   {
-    "id": "4e17fad141a9395cd652d186d98607ea",
-    "sportKey": "soccer_efl_champ",
-    "commenceUtc": "2026-12-29T19:45:00Z",
-    "homeEn": "Swansea City",
-    "awayEn": "Queens Park Rangers",
-    "books": 22,
-    "consensus": {
-     "home": 1.97,
-     "draw": 3.64,
-     "away": 3.5
-    },
-    "pinnacle": {
-     "away": 3.69,
-     "home": 2.0,
-     "draw": 3.84
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.62,
-      "under": 2.21
-     },
-     "pinnacle": {},
-     "books": 12
-    }
-   },
-   {
-    "id": "dd1720cb77d181b17fd0b9da9685f471",
-    "sportKey": "soccer_efl_champ",
-    "commenceUtc": "2026-12-29T19:45:00Z",
-    "homeEn": "Watford",
-    "awayEn": "Wolverhampton Wanderers",
-    "books": 22,
-    "consensus": {
-     "home": 4.9,
-     "draw": 4.045,
-     "away": 1.635
-    },
-    "pinnacle": {
-     "home": 5.06,
-     "away": 1.68,
-     "draw": 4.18
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.65,
-      "under": 2.15
-     },
-     "pinnacle": {},
-     "books": 13
-    }
-   },
-   {
-    "id": "da614c397d7e606863247ea98b998b13",
-    "sportKey": "soccer_efl_champ",
-    "commenceUtc": "2026-12-29T20:00:00Z",
-    "homeEn": "Birmingham City",
-    "awayEn": "Cardiff City",
-    "books": 22,
-    "consensus": {
-     "home": 1.895,
-     "draw": 4.075,
-     "away": 3.415
-    },
-    "pinnacle": {
-     "home": 1.94,
-     "away": 3.51,
-     "draw": 4.28
-    },
-    "totals": {
-     "point": 3.5,
-     "consensus": {
-      "over": 1.88,
-      "under": 1.88
-     },
-     "pinnacle": {
-      "over": 1.93,
-      "under": 1.96
-     },
-     "books": 13
-    }
-   },
-   {
-    "id": "3cbc4bf7f4501bec1088b15aa1fd19e7",
-    "sportKey": "soccer_efl_champ",
-    "commenceUtc": "2026-12-29T20:15:00Z",
-    "homeEn": "Southampton",
-    "awayEn": "West Ham United",
-    "books": 22,
-    "consensus": {
-     "home": 2.505,
-     "draw": 3.6,
-     "away": 2.54
-    },
-    "pinnacle": {
-     "home": 2.58,
-     "away": 2.66,
-     "draw": 3.74
-    },
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.565,
-      "under": 2.25
-     },
-     "pinnacle": {},
-     "books": 10
-    }
-   },
-   {
-    "id": "3db4d9ab526996b32653b5a59ab623f0",
-    "sportKey": "soccer_efl_champ",
-    "commenceUtc": "2027-01-01T12:30:00Z",
-    "homeEn": "Millwall",
-    "awayEn": "Wolverhampton Wanderers",
-    "books": 17,
-    "consensus": {
-     "home": 4.0,
-     "draw": 3.6,
-     "away": 1.77
-    },
-    "pinnacle": {},
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.77,
-      "under": 1.955
-     },
-     "pinnacle": {},
-     "books": 10
-    }
-   },
-   {
-    "id": "0fa2c3a662fc40fbde07bccb020dac70",
-    "sportKey": "soccer_efl_champ",
-    "commenceUtc": "2027-01-01T15:00:00Z",
-    "homeEn": "Birmingham City",
-    "awayEn": "Portsmouth",
-    "books": 17,
-    "consensus": {
-     "home": 1.75,
-     "draw": 3.45,
-     "away": 4.5
-    },
-    "pinnacle": {},
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 2.065,
-      "under": 1.725
-     },
-     "pinnacle": {},
-     "books": 10
-    }
-   },
-   {
-    "id": "9db614aa2f2d00917bc7e7b8f09b820c",
-    "sportKey": "soccer_efl_champ",
-    "commenceUtc": "2027-01-01T15:00:00Z",
-    "homeEn": "Derby County",
-    "awayEn": "Blackburn Rovers",
-    "books": 17,
-    "consensus": {
-     "home": 2.12,
-     "draw": 3.3,
-     "away": 3.2
-    },
-    "pinnacle": {},
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.89,
-      "under": 1.84
-     },
-     "pinnacle": {},
-     "books": 10
-    }
-   },
-   {
-    "id": "f965485de2969e890fa437e73a1855f3",
-    "sportKey": "soccer_efl_champ",
-    "commenceUtc": "2027-01-01T15:00:00Z",
-    "homeEn": "Wrexham AFC",
-    "awayEn": "Bolton Wanderers",
-    "books": 14,
-    "consensus": {
-     "home": 1.75,
-     "draw": 3.475,
-     "away": 4.2
-    },
-    "pinnacle": {},
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.895,
-      "under": 1.825
-     },
-     "pinnacle": {},
-     "books": 8
-    }
-   },
-   {
-    "id": "8cc0bbc69d1a1b718352a3202ab8fee9",
-    "sportKey": "soccer_efl_champ",
-    "commenceUtc": "2027-01-01T15:00:00Z",
-    "homeEn": "Bristol City",
-    "awayEn": "West Ham United",
-    "books": 17,
-    "consensus": {
-     "home": 4.8,
-     "draw": 3.8,
-     "away": 1.64
-    },
-    "pinnacle": {},
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.755,
-      "under": 1.99
-     },
-     "pinnacle": {},
-     "books": 10
-    }
-   },
-   {
-    "id": "5b81cd2df3e19c274d7ffdd0519c5c16",
-    "sportKey": "soccer_efl_champ",
-    "commenceUtc": "2027-01-01T15:00:00Z",
-    "homeEn": "Southampton",
-    "awayEn": "Cardiff City",
-    "books": 16,
-    "consensus": {
-     "home": 1.765,
-     "draw": 4.05,
-     "away": 3.675
-    },
-    "pinnacle": {},
-    "totals": {
-     "point": 3.5,
-     "consensus": {
-      "over": 1.81,
-      "under": 1.92
-     },
-     "pinnacle": {},
-     "books": 8
-    }
-   },
-   {
-    "id": "5fb2429c81f14e98a729e6f7f5019f53",
-    "sportKey": "soccer_efl_champ",
-    "commenceUtc": "2027-01-01T15:00:00Z",
-    "homeEn": "Swansea City",
-    "awayEn": "Charlton Athletic",
-    "books": 15,
-    "consensus": {
-     "home": 1.6,
-     "draw": 3.8,
-     "away": 4.8
-    },
-    "pinnacle": {},
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.735,
-      "under": 1.97
-     },
-     "pinnacle": {},
-     "books": 8
-    }
-   },
-   {
-    "id": "464abd87432358deb60b0523b305bb33",
-    "sportKey": "soccer_efl_champ",
-    "commenceUtc": "2027-01-01T15:00:00Z",
-    "homeEn": "Norwich City",
-    "awayEn": "Lincoln City",
-    "books": 17,
-    "consensus": {
-     "home": 1.55,
-     "draw": 4.0,
-     "away": 5.2
-    },
-    "pinnacle": {},
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.61,
-      "under": 2.195
-     },
-     "pinnacle": {},
-     "books": 10
-    }
-   },
-   {
-    "id": "f94ca803c14a81b25a10017e849d67d4",
-    "sportKey": "soccer_efl_champ",
-    "commenceUtc": "2027-01-01T15:00:00Z",
-    "homeEn": "Middlesbrough",
-    "awayEn": "Preston North End",
-    "books": 17,
-    "consensus": {
-     "home": 1.2,
-     "draw": 6.1,
-     "away": 10.5
-    },
-    "pinnacle": {},
-    "totals": {
-     "point": 3.5,
-     "consensus": {
-      "over": 1.99,
-      "under": 1.715
-     },
-     "pinnacle": {},
-     "books": 8
-    }
-   },
-   {
-    "id": "876fa4d62384387aca6823494816dd84",
-    "sportKey": "soccer_efl_champ",
-    "commenceUtc": "2027-01-01T15:00:00Z",
-    "homeEn": "Watford",
-    "awayEn": "Queens Park Rangers",
-    "books": 16,
-    "consensus": {
-     "home": 3.3,
-     "draw": 3.425,
-     "away": 1.985
-    },
-    "pinnacle": {},
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.77,
-      "under": 1.965
-     },
-     "pinnacle": {},
-     "books": 10
-    }
-   },
-   {
-    "id": "1bc2adecf74f1d68e8e32c5d96fdba5b",
-    "sportKey": "soccer_efl_champ",
-    "commenceUtc": "2027-01-01T15:00:00Z",
-    "homeEn": "West Bromwich Albion",
-    "awayEn": "Stoke City",
-    "books": 16,
-    "consensus": {
-     "home": 1.83,
-     "draw": 3.3,
-     "away": 4.175
-    },
-    "pinnacle": {},
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 2.225,
-      "under": 1.6
-     },
-     "pinnacle": {},
-     "books": 10
-    }
-   },
-   {
-    "id": "034a89f890744ec2a0a8d455e3990c1f",
-    "sportKey": "soccer_efl_champ",
-    "commenceUtc": "2027-01-01T17:30:00Z",
-    "homeEn": "Burnley",
-    "awayEn": "Sheffield United",
-    "books": 14,
-    "consensus": {
-     "home": 2.56,
-     "draw": 3.3,
-     "away": 2.435
-    },
-    "pinnacle": {},
-    "totals": {
-     "point": 2.5,
-     "consensus": {
-      "over": 1.815,
-      "under": 1.89
-     },
-     "pinnacle": {},
-     "books": 8
-    }
-   }
-  ],
   "NBA": [
    {
-    "id": "4e44986e2a5932d1265491ca01915564",
+    "id": "9a72878e17a23550f37b45ef493181a6",
     "sportKey": "basketball_nba",
-    "commenceUtc": "2026-12-30T00:10:00Z",
-    "homeEn": "Atlanta Hawks",
-    "awayEn": "Chicago Bulls",
+    "commenceUtc": "2026-12-31T00:10:00Z",
+    "homeEn": "Detroit Pistons",
+    "awayEn": "New Orleans Pelicans",
     "books": 25,
     "consensus": {
-     "home": 1.48,
-     "away": 2.675
+     "home": 1.25,
+     "away": 4.0
     },
     "pinnacle": {
-     "home": 1.5,
-     "away": 2.73
-    },
-    "totals": {
-     "point": 232.5,
-     "consensus": {
-      "over": 1.91,
-      "under": 1.91
-     },
-     "pinnacle": {},
-     "books": 13
-    }
-   },
-   {
-    "id": "e8c2d04da871e5407475648c46072552",
-    "sportKey": "basketball_nba",
-    "commenceUtc": "2026-12-30T00:10:00Z",
-    "homeEn": "Charlotte Hornets",
-    "awayEn": "Orlando Magic",
-    "books": 25,
-    "consensus": {
-     "home": 1.86,
-     "away": 1.95
-    },
-    "pinnacle": {
-     "home": 1.9,
-     "away": 1.99
-    },
-    "totals": {
-     "point": 204.5,
-     "consensus": {
-      "over": 1.9,
-      "under": 1.88
-     },
-     "pinnacle": {},
-     "books": 11
-    }
-   },
-   {
-    "id": "0282962cfa784857a9b7ca32edb5a172",
-    "sportKey": "basketball_nba",
-    "commenceUtc": "2026-12-30T00:10:00Z",
-    "homeEn": "Indiana Pacers",
-    "awayEn": "Los Angeles Clippers",
-    "books": 25,
-    "consensus": {
-     "home": 1.36,
-     "away": 3.15
-    },
-    "pinnacle": {
-     "home": 1.38,
-     "away": 3.21
-    },
-    "totals": {
-     "point": 224.5,
-     "consensus": {
-      "over": 1.91,
-      "under": 1.91
-     },
-     "pinnacle": {
-      "over": 1.95,
-      "under": 1.92
-     },
-     "books": 18
-    }
-   },
-   {
-    "id": "b219621a6cfcc507d0aaf8290c2600e0",
-    "sportKey": "basketball_nba",
-    "commenceUtc": "2026-12-30T01:10:00Z",
-    "homeEn": "Dallas Mavericks",
-    "awayEn": "Miami Heat",
-    "books": 25,
-    "consensus": {
-     "home": 2.0,
-     "away": 1.83
-    },
-    "pinnacle": {
-     "home": 1.98,
-     "away": 1.91
-    },
-    "totals": {
-     "point": 232.5,
-     "consensus": {
-      "over": 1.86,
-      "under": 1.91
-     },
-     "pinnacle": {},
-     "books": 9
-    }
-   },
-   {
-    "id": "0fbfb5212bfa372cab98c23f8177d015",
-    "sportKey": "basketball_nba",
-    "commenceUtc": "2026-12-30T01:10:00Z",
-    "homeEn": "Memphis Grizzlies",
-    "awayEn": "San Antonio Spurs",
-    "books": 25,
-    "consensus": {
-     "home": 2.535,
-     "away": 1.53
-    },
-    "pinnacle": {
-     "home": 2.6,
-     "away": 1.55
+     "home": 1.27,
+     "away": 4.15
     },
     "totals": {
      "point": 217.5,
      "consensus": {
-      "over": 1.91,
-      "under": 1.91
-     },
-     "pinnacle": {},
-     "books": 17
-    }
-   },
-   {
-    "id": "0e023bf1f7ff2a61820cef4bd15c82ba",
-    "sportKey": "basketball_nba",
-    "commenceUtc": "2026-12-30T01:10:00Z",
-    "homeEn": "Oklahoma City Thunder",
-    "awayEn": "Milwaukee Bucks",
-    "books": 25,
-    "consensus": {
-     "home": 1.15,
-     "away": 5.55
-    },
-    "pinnacle": {
-     "away": 5.76,
-     "home": 1.16
-    },
-    "totals": {
-     "point": 224.5,
-     "consensus": {
-      "over": 1.91,
-      "under": 1.91
-     },
-     "pinnacle": {
-      "over": 1.89,
-      "under": 1.98
-     },
-     "books": 16
-    }
-   },
-   {
-    "id": "aac71b496263ce2637259cbac589d7bd",
-    "sportKey": "basketball_nba",
-    "commenceUtc": "2026-12-30T03:10:00Z",
-    "homeEn": "Portland Trail Blazers",
-    "awayEn": "Brooklyn Nets",
-    "books": 25,
-    "consensus": {
-     "home": 1.38,
-     "away": 3.1
-    },
-    "pinnacle": {
-     "away": 3.15,
-     "home": 1.4
-    },
-    "totals": {
-     "point": 221.5,
-     "consensus": {
-      "over": 1.91,
-      "under": 1.91
-     },
-     "pinnacle": {
-      "over": 1.91,
+      "over": 1.83,
       "under": 1.95
      },
-     "books": 16
+     "pinnacle": {
+      "over": 1.91,
+      "under": 1.98
+     },
+     "books": 8
     }
    },
    {
-    "id": "c8bd3a929fd86a39fe412323fdc811af",
+    "id": "4e10de9a396f152d6bb6b718c7a30d2f",
     "sportKey": "basketball_nba",
-    "commenceUtc": "2026-12-30T03:10:00Z",
-    "homeEn": "Sacramento Kings",
-    "awayEn": "Philadelphia 76ers",
+    "commenceUtc": "2026-12-31T00:40:00Z",
+    "homeEn": "Toronto Raptors",
+    "awayEn": "Washington Wizards",
     "books": 25,
     "consensus": {
-     "home": 3.7,
-     "away": 1.29
+     "home": 1.32,
+     "away": 3.5
     },
     "pinnacle": {
-     "away": 1.29,
-     "home": 3.82
+     "home": 1.33,
+     "away": 3.6
     },
     "totals": {
-     "point": 227.5,
+     "point": 218.5,
      "consensus": {
-      "over": 1.895,
-      "under": 1.91
+      "over": 1.865,
+      "under": 1.905
      },
-     "pinnacle": {
-      "over": 1.88,
-      "under": 2.0
-     },
-     "books": 14
+     "pinnacle": {},
+     "books": 8
     }
    },
    {
-    "id": "d71e6cdb6fb61191229763c7fbf314cb",
+    "id": "79a6bc9f88e9fe5c3bd2da5b741ff0b6",
     "sportKey": "basketball_nba",
-    "commenceUtc": "2026-12-30T03:40:00Z",
-    "homeEn": "Los Angeles Lakers",
-    "awayEn": "Houston Rockets",
+    "commenceUtc": "2026-12-31T01:10:00Z",
+    "homeEn": "Chicago Bulls",
+    "awayEn": "Boston Celtics",
     "books": 25,
     "consensus": {
-     "home": 2.2,
-     "away": 1.68
+     "home": 5.25,
+     "away": 1.17
     },
     "pinnacle": {
-     "away": 1.7,
-     "home": 2.26
+     "away": 1.18,
+     "home": 5.48
     },
     "totals": {
      "point": 226.5,
@@ -867,11 +97,86 @@
       "over": 1.91,
       "under": 1.91
      },
-     "pinnacle": {
-      "over": 1.95,
+     "pinnacle": {},
+     "books": 15
+    }
+   },
+   {
+    "id": "3a1916abebfd93832e2e4509c09135a8",
+    "sportKey": "basketball_nba",
+    "commenceUtc": "2026-12-31T02:10:00Z",
+    "homeEn": "Utah Jazz",
+    "awayEn": "New York Knicks",
+    "books": 25,
+    "consensus": {
+     "home": 2.7,
+     "away": 1.49
+    },
+    "pinnacle": {
+     "away": 1.49,
+     "home": 2.8
+    },
+    "totals": {
+     "point": 225.5,
+     "consensus": {
+      "over": 1.91,
+      "under": 1.91
+     },
+     "pinnacle": {},
+     "books": 17
+    }
+   },
+   {
+    "id": "2067f17f6f4960ab53cebd83111bac60",
+    "sportKey": "basketball_nba",
+    "commenceUtc": "2026-12-31T02:10:00Z",
+    "homeEn": "Phoenix Suns",
+    "awayEn": "Philadelphia 76ers",
+    "books": 25,
+    "consensus": {
+     "home": 1.67,
+     "away": 2.25
+    },
+    "pinnacle": {
+     "away": 2.31,
+     "home": 1.69
+    },
+    "totals": {
+     "point": 221.5,
+     "consensus": {
+      "over": 1.83,
       "under": 1.92
      },
-     "books": 17
+     "pinnacle": {},
+     "books": 9
+    }
+   },
+   {
+    "id": "9391e1cfef8d16e9f36568a37301f825",
+    "sportKey": "basketball_nba",
+    "commenceUtc": "2026-12-31T03:10:00Z",
+    "homeEn": "Golden State Warriors",
+    "awayEn": "Houston Rockets",
+    "books": 25,
+    "consensus": {
+     "home": 3.6,
+     "away": 1.3
+    },
+    "pinnacle": {
+     "home": 3.59,
+     "away": 1.33
+    },
+    "totals": {
+     "point": 222.5,
+     "consensus": {
+      "over": 1.905,
+      "under": 1.9
+     },
+     "pinnacle": {
+      "over": 1.97,
+      "under": 1.92
+     },
+     "books": 6
     }
    }
   ]
